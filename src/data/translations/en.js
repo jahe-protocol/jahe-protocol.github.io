@@ -1,7 +1,7 @@
 export const en = {
-  metaTitle: 'JAHE — Visual Privacy & Compliance Infrastructure',
+  metaTitle: 'JAHE — Embodied Multimodal Privacy & Compliance Infrastructure',
   brandDisplay: 'JAHE',
-  brandSub: 'Visual Compliance',
+  brandSub: 'Multimodal Compliance',
   location: 'Multi-Jurisdiction · EU / US / APAC',
   nav: [
     { label: 'Value', href: '#manifesto' },
@@ -541,8 +541,8 @@ export const en = {
   },
 
   footer: {
-    tagline: 'Compliant, verifiable, and leak-proof visual data for autonomous fleets, robotics, and cloud AI.',
-    bottomRight: 'PROPRIETARY VISUAL COMPLIANCE IP PORTFOLIO',
+    tagline: 'Compliant, verifiable, and leak-proof multimodal data (RGB, 3D depth, IMU & VLA features) for embodied AI, robotics, and autonomous fleets.',
+    bottomRight: 'PROPRIETARY EMBODIED MULTIMODAL COMPLIANCE IP',
     copyright: '© 2026 JAHE. ALL RIGHTS RESERVED.',
   },
 };

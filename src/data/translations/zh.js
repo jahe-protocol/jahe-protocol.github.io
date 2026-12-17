@@ -10,9 +10,9 @@ import {
 
 export const zh = {
   ...en,
-  metaTitle: 'JAHE 视觉合规 — 新一代视觉数据合规与防泄密基础设施',
+  metaTitle: 'JAHE 具身多模态合规 — 具身智能多模态隐私与合规基础设施',
   brandDisplay: 'JAHE',
-  brandSub: '视觉合规',
+  brandSub: '具身多模态合规',
   location: '中国 · 武汉',
   nav: [
     { label: '核心价值', href: '#manifesto' },
@@ -196,8 +196,8 @@ export const zh = {
   },
 
   footer: {
-    tagline: '让自动驾驶、具身智能与多模态大模型的视觉数据安全出境、合规上云、全程可验。',
-    bottomRight: '全栈自主知识产权底座 · 零原图视觉合规',
+    tagline: '直击具身智能 RGB、3D 深度点云、IMU 与端云多模态特征隐私风险，让数据安全出境、合规上云、全程可验。',
+    bottomRight: '全栈自主知识产权底座 · 具身智能多模态合规',
     copyright: '© 2026 JAHE. ALL RIGHTS RESERVED.',
   },
 };

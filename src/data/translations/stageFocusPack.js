@@ -1,11 +1,11 @@
 export const stageFocusPack = {
   en: {
     navLabel: 'By Product Stage',
-    heroEyebrow: 'OPEN, MODULAR VISUAL COMPLIANCE FOR GLOBAL HARDWARE & AI TEAMS',
-    heroLine1: 'Independent visual compliance',
-    heroLine2: 'Modular for every product stage',
+    heroEyebrow: 'OPEN, MODULAR MULTIMODAL PRIVACY INFRASTRUCTURE FOR EMBODIED AI',
+    heroLine1: 'Embodied multimodal privacy,',
+    heroLine2: 'modular for every product stage',
     heroSub:
-      'An open, cloud- and silicon-agnostic compliance foundation for robotics, smart-hardware, and AI teams expanding globally. Retain full data ownership on commodity CPUs, and deploy modular or bespoke packages tailored to your stack.',
+      'Built for the unique privacy risks of embodied AI and multimodal perception—spanning RGB cameras, 3D depth/point clouds, IMU streams, and edge-cloud VLA features. Cloud- and silicon-agnostic on commodity CPUs, deployable by stage or customized to your stack.',
     heroCtaPrimary: 'Match My Product Stage',
     heroCtaSecondary: 'Request a Briefing',
     heroMetrics: [
@@ -15,9 +15,9 @@ export const stageFocusPack = {
       { value: '100%', unit: 'Self-Verify', label: 'Overseas buyers & regulators verify without raw video' },
     ],
     selector: {
-      exportCalloutTitle: 'Hardware ready for global markets—stalled by diverging privacy laws?',
+      exportCalloutTitle: 'Embodied hardware ready to ship globally—stalled by multimodal privacy risks?',
       exportCalloutBody:
-        'No 20-person cryptography team. No extra GPU clusters. Plug in a single lightweight SDK or Docker module in days—and clear European distributor, EU AI Act, GDPR, or North American buyer audits right away.',
+        'Embodied devices don’t just record 2D video—3D depth, IMU kinematics, and cloud VLA features all leak identity. No 20-person cryptography team or GPU cluster needed: plug in a single lightweight SDK or Docker module in days to clear EU AI Act, GDPR, and North American buyer audits.',
       eyebrow: '01 / Modular & Bespoke Export Compliance',
       title: 'Pick your product stage or customize to fit',
       subtitle:
@@ -134,11 +134,11 @@ export const stageFocusPack = {
 
   zh: {
     navLabel: '按环节选方案',
-    heroEyebrow: '面向全球化智能硬件与 AI 企业的开放式中立合规底座',
-    heroLine1: '独立可验证的视觉合规',
+    heroEyebrow: '面向具身智能多模态感知隐私风险的开放式合规底座',
+    heroLine1: '具身智能多模态隐私合规',
     heroLine2: '按产品环节灵活接入',
     heroSub:
-      '为有出海与跨区域合规需求的机器人、智能硬件及 AI 企业打造。开放兼容任意云平台与芯片生态，原始数据留存自有边界、普通 CPU 即可运行；支持按产品环节灵活选配，亦提供深度个性化定制。',
+      '直击具身智能多模态感知（RGB 视觉、3D 深度点云、IMU 姿态与端云 VLA 大模型特征流）带来的全新隐私泄密风险。开放兼容任意云平台与芯片生态，原始数据留存自有边界、普通 CPU 即可运行；支持按环节选配与深度定制。',
     heroCtaPrimary: '按产品环节选配方案',
     heroCtaSecondary: '预约交流',
     heroMetrics: [
@@ -148,9 +148,9 @@ export const stageFocusPack = {
       { value: '100%', unit: '独立自证', label: '海外客户与监管不看原图即可完成验收' },
     ],
     selector: {
-      exportCalloutTitle: '硬件已准备好出海，却卡在各国隐私合规的最后一公里？',
+      exportCalloutTitle: '具身硬件已准备好出海，却卡在多模态感知隐私合规的最后一公里？',
       exportCalloutBody:
-        '不需要养 20 人密码学团队，不需要额外采购 GPU。单模块轻量 SDK / Docker 几天即可接入，帮您直接通过欧洲渠道商、EU AI Act / GDPR、北美市场及大甲方合规验收。',
+        '具身智能绝非单纯的 2D 画面——3D 深度点云、高速运动拖影与端云多模态特征都在暗中泄露身份。不需要养 20 人密码学团队，不需要额外采购 GPU，单模块 SDK / Docker 几天即可接入，直接通过欧美及大甲方合规验收。',
       eyebrow: '01 / 按需选配与个性化定制方案',
       title: '按产品环节即插即用 · 支持深度个性化定制',
       subtitle:
@@ -268,7 +268,7 @@ export const stageFocusPack = {
   fr: {
     navLabel: 'Par étape produit',
     heroEyebrow: 'CONFORMITÉ VISUELLE OUVERTE ET MODULAIRE POUR L’INTERNATIONAL',
-    heroLine1: 'Conformité visuelle indépendante',
+    heroLine1: 'Confidentialité multimodale embarquée',
     heroLine2: 'Modulaire à chaque étape produit',
     heroSub:
       'Une infrastructure ouverte et neutre vis-à-vis des clouds et des puces, pensée pour les équipes robotiques, matérielles et IA qui s’exportent. Gardez la maîtrise de vos données sur CPU standard, en mode modulaire ou sur mesure.',
@@ -304,7 +304,7 @@ export const stageFocusPack = {
   es: {
     navLabel: 'Por etapa de producto',
     heroEyebrow: 'CUMPLIMIENTO VISUAL ABIERTO Y MODULAR PARA EQUIPOS GLOBALES',
-    heroLine1: 'Cumplimiento visual independiente',
+    heroLine1: 'Privacidad multimodal encarnada',
     heroLine2: 'Modular para cada etapa del producto',
     heroSub:
       'Una base abierta e independiente de nubes y chips para equipos de robótica, hardware inteligente e IA con proyección internacional. Mantenga la propiedad de sus datos en CPU estándar, con módulos listos o desarrollo a medida.',
@@ -340,7 +340,7 @@ export const stageFocusPack = {
   ru: {
     navLabel: 'По этапам продукта',
     heroEyebrow: 'ОТКРЫТАЯ МОДУЛЬНАЯ ИНФРАСТРУКТУРА КОМПЛАЕНСА ДЛЯ ЭКСПОРТА',
-    heroLine1: 'Независимый видеокомплаенс',
+    heroLine1: 'Мультимодальная приватность ИИ',
     heroLine2: 'Модульно для каждого этапа продукта',
     heroSub:
       'Открытая, нейтральная к облакам и чипам основа для команд робототехники, умных устройств и ИИ на мировых рынках. Полный контроль над данными на обычных CPU — готовые модули и индивидуальная кастомизация.',
@@ -376,7 +376,7 @@ export const stageFocusPack = {
   ar: {
     navLabel: 'حسب مرحلة المنتج',
     heroEyebrow: 'بنية امتثال مرئي مفتوحة ومرنة لفرق الأجهزة والذكاء الاصطناعي العالمية',
-    heroLine1: 'امتثال مرئي مستقل',
+    heroLine1: 'خصوصية الذكاء المجسّد متعدد الوسائط',
     heroLine2: 'مرن لكل مرحلة من مراحل منتجك',
     heroSub:
       'أساس مفتوح ومحايد تجاه السحابات والشرائح لفرق الروبوتات والأجهزة الذكية والذكاء الاصطناعي. احتفظ بملكية بياناتك على معالجات CPU قياسية، مع وحدات جاهزة أو تخصيص كامل حسب الطلب.',
