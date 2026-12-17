@@ -2,9 +2,9 @@ import { en } from './en';
 
 export const fr = {
   ...en,
-  metaTitle: 'JAHE — Infrastructure de Conformité & Confidentialité Visuelle',
+  metaTitle: 'JAHE — Infrastructure de Confidentialité Multimodale pour l’IA Incarnée',
   brandDisplay: 'JAHE',
-  brandSub: 'Souveraineté Visuelle',
+  brandSub: 'Conformité Multimodale',
   location: 'Multi-juridictions · UE / US / APAC',
   nav: [
     { label: 'Valeur', href: '#manifesto' },
@@ -195,7 +195,7 @@ export const fr = {
   },
 
   footer: {
-    tagline: 'Des données visuelles conformes, vérifiables et sans fuite pour les flottes autonomes, la robotique et le cloud IA.',
+    tagline: 'Des données multimodales (RGB, profondeur 3D, IMU et flux VLA) conformes, vérifiables et sans fuite pour l’IA incarnée et les flottes autonomes.',
     bottomRight: 'PORTEFEUILLE DE BREVETS PROPRIÉTAIRES',
     copyright: '© 2026 JAHE. TOUS DROITS RÉSERVÉS.',
   },

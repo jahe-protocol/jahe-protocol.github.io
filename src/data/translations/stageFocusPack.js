@@ -267,23 +267,23 @@ export const stageFocusPack = {
 
   fr: {
     navLabel: 'Par étape produit',
-    heroEyebrow: 'CONFORMITÉ VISUELLE OUVERTE ET MODULAIRE POUR L’INTERNATIONAL',
+    heroEyebrow: 'CONFIDENTIALITÉ MULTIMODALE OUVERTE POUR L’IA INCARNÉE',
     heroLine1: 'Confidentialité multimodale embarquée',
     heroLine2: 'Modulaire à chaque étape produit',
     heroSub:
-      'Une infrastructure ouverte et neutre vis-à-vis des clouds et des puces, pensée pour les équipes robotiques, matérielles et IA qui s’exportent. Gardez la maîtrise de vos données sur CPU standard, en mode modulaire ou sur mesure.',
+      'Conçu pour les risques de confidentialité propres à l’IA incarnée et à la perception multimodale (RGB, profondeur 3D/nuages de points, IMU et caractéristiques VLA edge-cloud). Neutre sur CPU standard, en mode modulaire ou sur mesure.',
     heroCtaPrimary: 'Choisir mon étape produit',
     heroCtaSecondary: 'Planifier un échange',
     heroMetrics: [
       { value: 'Ouvert', unit: 'Neutre', label: 'Compatible avec tout cloud ou architecture matérielle' },
       { value: 'CPU', unit: 'Standard', label: 'Fonctionne sans cluster GPU coûteux' },
       { value: '4 + 1', unit: 'Modulaire', label: '4 étapes standard + développement sur mesure' },
-      { value: '100%', unit: 'Auto-vérifiable', label: 'Auditable à l’étranger sans vidéos brutes' },
+      { value: '100%', unit: 'Auto-vérifiable', label: 'Auditable à l’étranger sans données brutes' },
     ],
     selector: {
-      exportCalloutTitle: 'Matériel prêt pour l’export, bloqué par les lois sur la vie privée ?',
+      exportCalloutTitle: 'Matériel incarné prêt pour l’export, freiné par les risques multimodaux ?',
       exportCalloutBody:
-        'Les distributeurs européens exigent des preuves RGPD et AI Act, l’Amérique du Nord contrôle les flux vidéo bruts et l’audit interdit la conservation d’originaux. Déployez uniquement le module nécessaire à votre étape produit.',
+        'Un appareil incarné ne capture pas que de la vidéo 2D : profondeur 3D, cinématique IMU et flux VLA exposent aussi les identités. Sans équipe cryptographique de 20 personnes ni GPU, déployez un module SDK/Docker en quelques jours pour valider l’EU AI Act et le RGPD.',
       eyebrow: '01 / Conformité Modulaire & Sur Mesure',
       title: 'Choisissez votre étape produit ou le sur-mesure',
       subtitle: 'Sélectionnez le stade actuel de votre produit pour un module prêt à l’emploi, ou choisissez l’option Sur Mesure pour vos capteurs et protocoles spécifiques.',
@@ -303,11 +303,11 @@ export const stageFocusPack = {
 
   es: {
     navLabel: 'Por etapa de producto',
-    heroEyebrow: 'CUMPLIMIENTO VISUAL ABIERTO Y MODULAR PARA EQUIPOS GLOBALES',
+    heroEyebrow: 'PRIVACIDAD MULTIMODAL ABIERTA PARA IA ENCARNADA',
     heroLine1: 'Privacidad multimodal encarnada',
     heroLine2: 'Modular para cada etapa del producto',
     heroSub:
-      'Una base abierta e independiente de nubes y chips para equipos de robótica, hardware inteligente e IA con proyección internacional. Mantenga la propiedad de sus datos en CPU estándar, con módulos listos o desarrollo a medida.',
+      'Diseñado para los riesgos de privacidad de la IA encarnada y la percepción multimodal (RGB, profundidad 3D/nubes de puntos, IMU y rasgos VLA edge-cloud). Neutral en CPU estándar, con módulos listos o desarrollo a medida.',
     heroCtaPrimary: 'Elegir mi etapa de producto',
     heroCtaSecondary: 'Solicitar reunión',
     heroMetrics: [
@@ -317,9 +317,9 @@ export const stageFocusPack = {
       { value: '100%', unit: 'Autoverificable', label: 'Clientes y reguladores auditan sin originales' },
     ],
     selector: {
-      exportCalloutTitle: '¿Hardware listo para exportar pero frenado por leyes de privacidad?',
+      exportCalloutTitle: '¿Hardware encarnado listo para exportar pero frenado por riesgos multimodales?',
       exportCalloutBody:
-        'Europa exige pruebas verificables de RGPD y AI Act, Norteamérica vigila los vídeos brutos de calles y hogares, y los clientes rechazan retener originales. Integre solo el módulo de su etapa actual.',
+        'Los dispositivos encarnados no solo graban vídeo 2D: la profundidad 3D, los datos IMU y los rasgos VLA en la nube también filtran identidades. Sin grandes equipos ni GPUs, integre un módulo SDK/Docker en días y supere auditorías de EU AI Act y RGPD.',
       eyebrow: '01 / Cumplimiento Modular y a Medida',
       title: 'Seleccione su etapa o personalice a medida',
       subtitle: 'Elija la etapa actual de su producto para integrar un módulo ligero, o seleccione Personalización a Medida para sensores y protocolos propios.',
@@ -339,23 +339,23 @@ export const stageFocusPack = {
 
   ru: {
     navLabel: 'По этапам продукта',
-    heroEyebrow: 'ОТКРЫТАЯ МОДУЛЬНАЯ ИНФРАСТРУКТУРА КОМПЛАЕНСА ДЛЯ ЭКСПОРТА',
+    heroEyebrow: 'ОТКРЫТАЯ ИНФРАСТРУКТУРА МУЛЬТИМОДАЛЬНОЙ ПРИВАТНОСТИ ДЛЯ ВОПЛОЩЁННОГО ИИ',
     heroLine1: 'Мультимодальная приватность ИИ',
     heroLine2: 'Модульно для каждого этапа продукта',
     heroSub:
-      'Открытая, нейтральная к облакам и чипам основа для команд робототехники, умных устройств и ИИ на мировых рынках. Полный контроль над данными на обычных CPU — готовые модули и индивидуальная кастомизация.',
+      'Создано для рисков приватности мультимодального восприятия воплощённого ИИ (RGB-видео, 3D-глубина и облака точек, IMU и признаки VLA). Нейтрально к облакам и чипам на обычных CPU — готовые модули и кастомизация.',
     heroCtaPrimary: 'Выбрать этап продукта',
     heroCtaSecondary: 'Запросить встречу',
     heroMetrics: [
       { value: 'Открыто', unit: 'Нейтрально', label: 'Совместимость с любыми облаками и чипами' },
       { value: 'CPU', unit: 'Обычный', label: 'Без дорогих GPU-кластеров' },
       { value: '4 + 1', unit: 'Модульно', label: '4 стандартных этапа + кастомизация' },
-      { value: '100%', unit: 'Автоаудит', label: 'Зарубежная проверка без исходных видео' },
+      { value: '100%', unit: 'Автоаудит', label: 'Зарубежная проверка без исходных данных' },
     ],
     selector: {
-      exportCalloutTitle: 'Продукт готов к экспорту, но упирается в законы о приватности?',
+      exportCalloutTitle: 'Устройство готово к экспорту, но упирается в риски мультимодальной приватности?',
       exportCalloutBody:
-        'Европа требует доказательства по GDPR и AI Act, Северная Америка проверяет утечки исходного видео, а аудит запрещает хранить оригиналы. Подключите только нужный модуль под ваш этап.',
+        'Воплощённый ИИ — это не только 2D-видео: 3D-глубина, IMU и облачные VLA-признаки также раскрывают личность. Без большой команды криптографов и GPU подключите лёгкий SDK/Docker за несколько дней для соответствия EU AI Act и GDPR.',
       eyebrow: '01 / Модульный и индивидуальный комплаенс',
       title: 'Выберите этап продукта или кастомизацию',
       subtitle: 'Подключите готовый лёгкий модуль для вашего этапа или выберите индивидуальную разработку под нестандартные сенсоры и протоколы.',
@@ -375,23 +375,23 @@ export const stageFocusPack = {
 
   ar: {
     navLabel: 'حسب مرحلة المنتج',
-    heroEyebrow: 'بنية امتثال مرئي مفتوحة ومرنة لفرق الأجهزة والذكاء الاصطناعي العالمية',
+    heroEyebrow: 'بنية خصوصية متعددة الوسائط مفتوحة للذكاء الاصطناعي المجسّد',
     heroLine1: 'خصوصية الذكاء المجسّد متعدد الوسائط',
     heroLine2: 'مرن لكل مرحلة من مراحل منتجك',
     heroSub:
-      'أساس مفتوح ومحايد تجاه السحابات والشرائح لفرق الروبوتات والأجهزة الذكية والذكاء الاصطناعي. احتفظ بملكية بياناتك على معالجات CPU قياسية، مع وحدات جاهزة أو تخصيص كامل حسب الطلب.',
+      'مصمم خصيصاً لمخاطر خصوصية الإدراك متعدد الوسائط في الذكاء المجسّد (كاميرات RGB، عمق 3D وسحب النقاط، مستشعرات IMU وسمات VLA السحابية). محايد ويعمل على معالجات CPU قياسية بوحدات جاهزة أو تخصيص كامل.',
     heroCtaPrimary: 'اختر مرحلة منتجك',
     heroCtaSecondary: 'احجز لقاءً',
     heroMetrics: [
       { value: 'مفتوح', unit: 'محايد', label: 'متوافق مع أي سحابة أو بنية شرائح' },
       { value: 'CPU', unit: 'قياسي', label: 'يعمل دون الحاجة لمزارع GPU مكلفة' },
       { value: '4 + 1', unit: 'مرونة', label: '4 مراحل قياسية + تخصيص حسب الطلب' },
-      { value: '100%', unit: 'تحقق ذاتي', label: 'تدقيق عالمي دون كشف الفيديو الأصلي' },
+      { value: '100%', unit: 'تحقق ذاتي', label: 'تدقيق عالمي دون كشف البيانات الأصلية' },
     ],
     selector: {
-      exportCalloutTitle: 'هل أجهزتك جاهزة للتصدير لكن قوانين الخصوصية العالمية تعيقك؟',
+      exportCalloutTitle: 'هل أجهزتك المجسّدة جاهزة للتصدير لكن مخاطر الخصوصية متعددة الوسائط تعيقك؟',
       exportCalloutBody:
-        'يطلب الموزعون في أوروبا إثباتات GDPR و AI Act، وتشدد أمريكا الشمالية الرقابة على مقاطع المنازل والطرق، بينما ترفض المراجعات الاحتفاظ بالأصول. أضف الوحدة المناسبة لمرحلة منتجك فقط.',
+        'الذكاء المجسّد لا يلتقط فيديو 2D فحسب؛ بل تكشف بيانات عمق 3D وحركة IMU وسمات VLA الهوية أيضاً. دون فريق تشفير ضخم أو مزارع GPU، ادمج وحدة SDK أو Docker خفيفة خلال أيام لاجتياز تدقيق EU AI Act و GDPR.',
       eyebrow: '01 / حلول مرنة حسب المرحلة أو مخصصة بالكامل',
       title: 'اختر مرحلة منتجك أو اطلب حلاً مخصصاً',
       subtitle: 'اختر المرحلة الحالية لمنتجك لإدماج وحدة خفيفة فوراً، أو اختر التخصيص الكامل للمستشعرات والبروتوكولات الخاصة.',

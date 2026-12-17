@@ -2,9 +2,9 @@ import { en } from './en';
 
 export const es = {
   ...en,
-  metaTitle: 'JAHE — Infraestructura de Privacidad y Cumplimiento Visual',
+  metaTitle: 'JAHE — Infraestructura de Privacidad Multimodal para IA Encarnada',
   brandDisplay: 'JAHE',
-  brandSub: 'Soberanía Visual',
+  brandSub: 'Cumplimiento Multimodal',
   location: 'Multijurisdicción · UE / EE. UU. / APAC',
   nav: [
     { label: 'Valor', href: '#manifesto' },
@@ -195,7 +195,7 @@ export const es = {
   },
 
   footer: {
-    tagline: 'Datos visuales conformes, verificables y sin fugas para flotas autónomas, robótica e IA en la nube.',
+    tagline: 'Datos multimodales (RGB, profundidad 3D, IMU y rasgos VLA) conformes, verificables y sin fugas para IA encarnada y flotas autónomas.',
     bottomRight: 'CARTERA DE PROPIEDAD INTELECTUAL PROPIA',
     copyright: '© 2026 JAHE. TODOS LOS DERECHOS RESERVADOS.',
   },
