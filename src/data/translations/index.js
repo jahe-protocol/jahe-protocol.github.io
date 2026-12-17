@@ -1,0 +1,58 @@
+import { en } from './en';
+import { zh } from './zh';
+import { fr } from './fr';
+import { es } from './es';
+import { ru } from './ru';
+import { ar } from './ar';
+import { resourcesPack } from './resourcesPack';
+import { stageFocusPack } from './stageFocusPack';
+import { contactChannelsPack } from './contactChannels';
+
+export const UN_LANGUAGES = [
+  { code: 'en', short: 'EN', nativeName: 'English' },
+  { code: 'zh', short: '中文', nativeName: '简体中文' },
+  { code: 'fr', short: 'FR', nativeName: 'Français' },
+  { code: 'es', short: 'ES', nativeName: 'Español' },
+  { code: 'ru', short: 'RU', nativeName: 'Русский' },
+  { code: 'ar', short: 'AR', nativeName: 'العربية' },
+];
+
+const buildPack = (pack, code) => {
+  const focus = stageFocusPack[code] || stageFocusPack.en;
+  const stages = focus.selector.stages || stageFocusPack.en.selector.stages;
+
+  return {
+    ...pack,
+    nav: [
+      { label: focus.navLabel, href: '#stages' },
+      ...pack.nav.slice(1, 5),
+      { label: resourcesPack[code].navLabel, href: '#resources' },
+      ...pack.nav.slice(5),
+    ],
+    hero: {
+      ...pack.hero,
+      eyebrow: focus.heroEyebrow,
+      headlineLine1: focus.heroLine1,
+      headlineLine2: focus.heroLine2,
+      subheadline: focus.heroSub,
+      ctaPrimary: focus.heroCtaPrimary,
+      ctaSecondary: focus.heroCtaSecondary,
+      metrics: focus.heroMetrics,
+    },
+    stageSelector: {
+      ...focus.selector,
+      stages,
+    },
+    resources: resourcesPack[code],
+    contactChannels: contactChannelsPack[code] || contactChannelsPack.en,
+  };
+};
+
+export const translations = {
+  en: buildPack(en, 'en'),
+  zh: buildPack(zh, 'zh'),
+  fr: buildPack(fr, 'fr'),
+  es: buildPack(es, 'es'),
+  ru: buildPack(ru, 'ru'),
+  ar: buildPack(ar, 'ar'),
+};

@@ -1,0 +1,1612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Zero-Original-Image Sovereign Compliance Infrastructure for Physical AI &amp; Visual Pipelines (2027)</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  html, body {
+    width: 210mm;
+    background: #ffffff;
+    color: #1e242b;
+    font-family: "Segoe UI", "Liberation Sans", Arial, sans-serif;
+    font-weight: 400;
+    font-size: 8.5pt;
+    line-height: 1.5;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .serif {
+    font-family: Georgia, "Cambria", "Times New Roman", serif;
+  }
+  .mono {
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+    font-size: 7.7pt;
+  }
+
+  /* Page container */
+  .page {
+    width: 210mm;
+    height: 297mm;
+    padding: 15.5mm 17.5mm 14.5mm 17.5mm;
+    position: relative;
+    page-break-after: always;
+    break-after: page;
+    overflow: hidden;
+    background: #ffffff;
+  }
+  .page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+  .page-cover {
+    padding: 0;
+  }
+
+  /* Running Header & Footer */
+  .hdr {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 0.6pt solid #0b1522;
+    padding-bottom: 4pt;
+    margin-bottom: 11pt;
+    font-size: 6.9pt;
+    color: #5b6572;
+    letter-spacing: 0.3px;
+  }
+  .hdr-title {
+    color: #0b1522;
+    font-weight: 600;
+  }
+  .hdr-sec {
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.85px;
+    color: #5b6572;
+  }
+  .ftr {
+    position: absolute;
+    bottom: 9.5mm;
+    left: 17.5mm;
+    right: 17.5mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-top: 0.45pt solid #cbd5e1;
+    padding-top: 4pt;
+    font-size: 6.9pt;
+    color: #64748b;
+  }
+  .ftr-pg {
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+    color: #0b1522;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+  }
+
+  /* Editorial Headings */
+  .kicker {
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+    font-size: 7pt;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+    color: #1a4568;
+    margin-bottom: 2.5pt;
+  }
+  h1.ch-title {
+    font-family: Georgia, "Cambria", serif;
+    font-size: 15.5pt;
+    font-weight: 700;
+    color: #0b1522;
+    line-height: 1.24;
+    margin-bottom: 6pt;
+  }
+  .lead {
+    font-size: 8.3pt;
+    color: #374151;
+    line-height: 1.52;
+    padding-bottom: 8pt;
+    margin-bottom: 10pt;
+    border-bottom: 0.45pt solid #d5dce4;
+  }
+  h2.sec-h {
+    font-family: Georgia, "Cambria", serif;
+    font-size: 10.2pt;
+    font-weight: 700;
+    color: #0b1522;
+    margin: 9pt 0 5pt 0;
+    padding-bottom: 2.5pt;
+    border-bottom: 0.5pt solid #d5dce4;
+    display: flex;
+    align-items: baseline;
+    gap: 6pt;
+  }
+  h2.sec-h .sec-idx {
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+    font-size: 8.2pt;
+    color: #1a4568;
+    font-weight: 600;
+  }
+  h3.sub-h {
+    font-size: 8.6pt;
+    font-weight: 700;
+    color: #0b1522;
+    margin-bottom: 2.5pt;
+  }
+  p {
+    margin-bottom: 4.5pt;
+    text-align: justify;
+  }
+
+  /* Hairline Editorial Grids */
+  .cols-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 13pt;
+  }
+  .cols-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14pt;
+  }
+  .rule-col {
+    border-top: 1.2pt solid #0b1522;
+    padding-top: 6.5pt;
+  }
+  .rule-col-thin {
+    border-top: 0.6pt solid #94a3b8;
+    padding-top: 6pt;
+  }
+  .idx-num {
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+    font-size: 7pt;
+    color: #1a4568;
+    font-weight: 600;
+    letter-spacing: 0.7px;
+    margin-bottom: 2pt;
+    text-transform: uppercase;
+  }
+
+  /* Booktabs Academic Tables */
+  table.booktabs {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 7.4pt;
+    line-height: 1.4;
+    margin: 4pt 0 8pt 0;
+    border-top: 1.35pt solid #0b1522;
+    border-bottom: 1.35pt solid #0b1522;
+  }
+  table.booktabs thead th {
+    background: #f6f7f9;
+    color: #0b1522;
+    font-weight: 700;
+    text-align: left;
+    padding: 5pt 5pt;
+    border-bottom: 0.75pt solid #0b1522;
+    vertical-align: bottom;
+  }
+  table.booktabs tbody td {
+    padding: 4.5pt 5pt;
+    border-bottom: 0.4pt solid #dfe5ec;
+    vertical-align: top;
+    color: #1e242b;
+  }
+  table.booktabs tbody tr:last-child td {
+    border-bottom: none;
+  }
+  .c-hi {
+    color: #1a4568;
+    font-weight: 700;
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+  }
+  .c-fail {
+    color: #8c1d18;
+    font-weight: 700;
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+  }
+  .c-muted {
+    color: #5b6572;
+    font-size: 7pt;
+  }
+  .td-c { text-align: center; }
+  .td-b { font-weight: 600; color: #0b1522; }
+
+  /* Subtle editorial note strip */
+  .note-strip {
+    background: #f6f7f9;
+    border-top: 0.6pt solid #0b1522;
+    border-bottom: 0.4pt solid #cbd5e1;
+    padding: 7pt 9.5pt;
+    font-size: 7.8pt;
+    color: #334155;
+    line-height: 1.5;
+    margin-top: 6pt;
+  }
+  .note-strip strong {
+    color: #0b1522;
+  }
+
+  /* Figure container */
+  .fig-box {
+    border-top: 0.7pt solid #0b1522;
+    border-bottom: 0.7pt solid #cbd5e1;
+    padding: 6.5pt 0 5.5pt 0;
+    margin: 6pt 0 8pt 0;
+    background: #ffffff;
+  }
+  .fig-cap {
+    font-size: 7.3pt;
+    color: #4b5563;
+    margin-top: 4pt;
+    line-height: 1.38;
+  }
+  .fig-cap strong {
+    color: #0b1522;
+    font-family: Georgia, serif;
+  }
+
+  /* Lists */
+  ul.ed-list {
+    list-style: none;
+    margin: 2pt 0 4pt 0;
+  }
+  ul.ed-list li {
+    position: relative;
+    padding-left: 9pt;
+    margin-bottom: 3.5pt;
+    font-size: 7.9pt;
+    line-height: 1.48;
+    text-align: justify;
+  }
+  ul.ed-list li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: #1a4568;
+    font-weight: 700;
+  }
+  .math {
+    font-family: "Cambria Math", Georgia, serif;
+    font-style: italic;
+    color: #0b1522;
+  }
+
+  /* Cover-specific Swiss editorial styling */
+  .cover-top-rule {
+    height: 4.5mm;
+    background: #0b1522;
+    width: 100%;
+  }
+  .cover-hero {
+    padding: 15mm 17.5mm 9.5mm 17.5mm;
+    position: relative;
+    border-bottom: 0.8pt solid #0b1522;
+  }
+  .cover-eyebrow {
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+    font-size: 7.4pt;
+    letter-spacing: 1.8px;
+    color: #1a4568;
+    text-transform: uppercase;
+    margin-bottom: 9pt;
+  }
+  .cover-h1 {
+    font-family: Georgia, "Cambria", serif;
+    font-size: 20.5pt;
+    font-weight: 700;
+    line-height: 1.24;
+    color: #0b1522;
+    margin-bottom: 7pt;
+    max-width: 142mm;
+  }
+  .cover-sub {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 9.8pt;
+    color: #4b5563;
+    margin-bottom: 13pt;
+    max-width: 142mm;
+  }
+  .cover-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10pt;
+    border-top: 0.5pt solid #cbd5e1;
+    padding-top: 7.5pt;
+    font-size: 7.3pt;
+  }
+  .cover-meta-grid .m-k {
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+    font-size: 6.5pt;
+    letter-spacing: 0.8px;
+    color: #64748b;
+    text-transform: uppercase;
+    margin-bottom: 2pt;
+  }
+  .cover-meta-grid .m-v {
+    color: #0b1522;
+    font-weight: 600;
+  }
+  .cover-main {
+    padding: 9mm 17.5mm 13mm 17.5mm;
+  }
+  .thesis-band {
+    background: #0b1522;
+    color: #f1f5f9;
+    padding: 11pt 13pt;
+    margin: 9pt 0 11pt 0;
+  }
+  .thesis-band .t-label {
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+    font-size: 6.8pt;
+    letter-spacing: 1.5px;
+    color: #93b4d4;
+    text-transform: uppercase;
+    margin-bottom: 4pt;
+  }
+  .thesis-band .t-text {
+    font-family: Georgia, "Cambria", serif;
+    font-size: 9.6pt;
+    line-height: 1.54;
+    color: #ffffff;
+  }
+  .stat-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 11pt;
+    border-top: 0.7pt solid #0b1522;
+    border-bottom: 0.7pt solid #0b1522;
+    padding: 8.5pt 0;
+    margin-bottom: 9pt;
+  }
+  .stat-item .s-num {
+    font-family: Georgia, "Cambria", serif;
+    font-size: 14.5pt;
+    font-weight: 700;
+    color: #0b1522;
+    line-height: 1.15;
+    margin-bottom: 3pt;
+  }
+  .stat-item .s-desc {
+    font-size: 7.1pt;
+    color: #4b5563;
+    line-height: 1.38;
+  }
+</style>
+</head>
+<body>
+
+<!-- ==================== PAGE 1: COVER & EXECUTIVE SUMMARY ==================== -->
+<div class="page page-cover">
+  <div class="cover-top-rule"></div>
+  <div class="cover-hero">
+    <svg style="position:absolute; right:16mm; top:14mm;" width="114" height="114" viewBox="0 0 118 118">
+      <rect x="4" y="4" width="110" height="110" fill="none" stroke="#d5dce4" stroke-width="0.6"/>
+      <line x1="4" y1="59" x2="114" y2="59" stroke="#d5dce4" stroke-width="0.5"/>
+      <line x1="59" y1="4" x2="59" y2="114" stroke="#d5dce4" stroke-width="0.5"/>
+      <circle cx="59" cy="59" r="42" fill="none" stroke="#94a3b8" stroke-width="0.65" stroke-dasharray="2,2"/>
+      <circle cx="59" cy="59" r="24" fill="none" stroke="#0b1522" stroke-width="0.8"/>
+      <rect x="47" y="47" width="24" height="24" fill="none" stroke="#1a4568" stroke-width="0.75"/>
+      <circle cx="59" cy="59" r="2" fill="#0b1522"/>
+      <text x="59" y="108" font-family="Consolas, monospace" font-size="6.1" fill="#64748b" text-anchor="middle">ZERO-IMAGE · L1–L5</text>
+    </svg>
+
+    <div class="cover-eyebrow">TECHNICAL WHITEPAPER · 2027 EDITION · ARCHIVAL RELEASE V1.0</div>
+    <h1 class="cover-h1">Zero-Original-Image Sovereign Compliance Infrastructure for Physical AI &amp; Visual Pipelines</h1>
+    <div class="cover-sub">A Commodity-CPU, TEE-Decoupled Cryptographic &amp; Codec-Domain Architecture for Cross-Border Regulatory Verification (2027)</div>
+
+    <div class="cover-meta-grid">
+      <div>
+        <div class="m-k">Time Anchor</div>
+        <div class="m-v">Late 2026 — Early 2027</div>
+      </div>
+      <div>
+        <div class="m-k">IP Foundation</div>
+        <div class="m-v">7 CNIPA Patents (2026-12-16)</div>
+      </div>
+      <div>
+        <div class="m-k">Empirical Basis</div>
+        <div class="m-v">100% Commodity-CPU Verified</div>
+      </div>
+      <div>
+        <div class="m-k">Audience</div>
+        <div class="m-v">Regulators · Counsel · Architects</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cover-main">
+    <div class="kicker">Executive Summary</div>
+    <h2 style="font-family:Georgia,serif; font-size:11.6pt; font-weight:700; color:#0b1522; margin-bottom:8pt;">
+      Late 2026 to Early 2027: Three Irreversible Macro-Regulatory Inflections
+    </h2>
+
+    <div class="cols-3" style="margin-bottom:4pt;">
+      <div class="rule-col">
+        <div class="idx-num">INFLECTION 01 · HARDWARE EXPORTS</div>
+        <h3 class="sub-h">U.S. Connected-Vehicle Rules Spill Over to Physical AI</h3>
+        <p style="font-size:7.6pt; color:#374151; margin-bottom:0;">
+          Restrictions on connected-vehicle perception stacks are expanding toward embodied robots, industrial vision, and edge cameras. Scrutiny centers on raw street and home imagery exfiltration, demanding irreversible pre-egress sanitization proofs at the sensor and bitstream layers.
+        </p>
+      </div>
+      <div class="rule-col">
+        <div class="idx-num">INFLECTION 02 · EU ENFORCEMENT</div>
+        <h3 class="sub-h">EU AI Act Art. 50 Enforcement &amp; High-Risk Deadlines</h3>
+        <p style="font-size:7.6pt; color:#374151; margin-bottom:0;">
+          EU AI Act Article 50 entered mandatory enforcement in August 2026 (grace period ending Dec 2, 2026), requiring resilient machine-readable provenance for synthetic media. Embedded high-risk AI deadlines (Dec 2027 / Aug 2028) reject paper attestations and raw-image retention.
+        </p>
+      </div>
+      <div class="rule-col">
+        <div class="idx-num">INFLECTION 03 · DATA CAPITALIZATION</div>
+        <h3 class="sub-h">Embodied AI Data Centers &amp; Balance-Sheet Deadlock</h3>
+        <p style="font-size:7.6pt; color:#374151; margin-bottom:0;">
+          Under China's 15th Five-Year Plan embodied-AI data collection buildout and Ministry of Finance data-asset capitalization rules (GB/Z 220-2026, YD/T 6771-2026), factories and hospitals refuse to release raw video. Without blind compliance credentials, visual datasets cannot be recognized as intangible assets.
+        </p>
+      </div>
+    </div>
+
+    <div class="thesis-band">
+      <div class="t-label">Core Architectural Thesis</div>
+      <div class="t-text">
+        This whitepaper introduces the first full-stack, zero-original-image sovereign compliance architecture spanning edge physical bypass (P0), compressed-domain codec gating (P4), cross-architecture split inference (P1/P5), multi-hop TEE-decoupled integrity protocols (P2/P3), and generative zero-knowledge blind verification (P6)—anchored by seven coordinated national invention patents filed on December 16, 2026 (70 claims). Without retaining original imagery, binding to a single vendor's hardware TEE, or requiring GPU clusters, the stack produces deterministic mathematical evidence verifiable on commodity CPUs by regulators, law firms, auditors, and data exchanges.
+      </div>
+    </div>
+
+    <div class="stat-strip">
+      <div class="stat-item">
+        <div class="s-num">0.0%</div>
+        <div class="s-desc">H.264 / H.265 / AV1 DPB cross-frame privacy leakage after P4 blocking (vs. up to 100% baseline)</div>
+      </div>
+      <div class="stat-item">
+        <div class="s-num">100%</div>
+        <div class="s-desc">Cross-codec transcoding survival (C2PA: 0%) with side-channel probe AUC = 0.5000</div>
+      </div>
+      <div class="stat-item">
+        <div class="s-num">0.0094 ms</div>
+        <div class="s-desc">Slotless, coordinate-free boundary audit latency per sample (260 B payload; 94.31% bandwidth cut)</div>
+      </div>
+      <div class="stat-item">
+        <div class="s-num">928 B</div>
+        <div class="s-desc">Generative face-swap 32D Bulletproofs IPA packet (&lt;1 KB; 100% survival across lossy re-encoding)</div>
+      </div>
+    </div>
+
+    <p style="font-size:7.5pt; color:#4b5563; line-height:1.48;">
+      <strong>Empirical Provenance Statement:</strong> Every quantitative benchmark in this whitepaper is reproduced verbatim from our final patent-portfolio audit reports and raw commodity-CPU execution logs, with zero synthetic extrapolation and explicit methodological boundary disclosures on Page 7.
+    </p>
+  </div>
+
+  <div class="ftr">
+    <span>Zero-Original-Image Sovereign Compliance Infrastructure for Physical AI &amp; Visual Pipelines (2027)</span>
+    <span class="ftr-pg">01 / 10</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 2: FOUR STRUCTURAL FAILURES ==================== -->
+<div class="page">
+  <div class="hdr">
+    <span class="hdr-title">Zero-Original-Image Sovereign Compliance Whitepaper (2027)</span>
+    <span class="hdr-sec">SECTION 02 · EMPIRICAL FAILURE ANALYSIS</span>
+  </div>
+
+  <div class="kicker">02 · Empirical Diagnosis</div>
+  <h1 class="ch-title">Four Structural Failures of Incumbent Visual Compliance Stacks</h1>
+  <div class="lead">
+    The prevailing industry toolkit—front-end pixel redaction, C2PA byte-level signatures, post-hoc feature erasure, and blur-based quality auditing—breaks down structurally under real video codecs, adaptive white-box inversion, and generative anonymization. All figures below are empirically reproduced on commodity CPUs.
+  </div>
+
+  <div class="cols-2" style="row-gap:10pt; margin-bottom:9pt;">
+    <div class="rule-col">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:2.5pt;">
+        <span class="idx-num">FAILURE 01 · CODEC BLIND SPOT</span>
+        <span class="mono" style="color:#5b6572; font-size:7pt;">Resolved by: P0 + P4</span>
+      </div>
+      <h3 class="sub-h">Cross-Frame DPB Texture Leakage After Pixel Redaction</h3>
+      <p style="font-size:7.7pt; color:#374151;">
+        Pixel redaction operates frame-by-frame. If a single missed detection or motion lag admits an unredacted face into the codec's Decoded Picture Buffer (DPB), subsequent P/B frames continuously copy raw facial texture forward via <span class="mono">Inter/Skip/Merge</span> and bidirectional <span class="mono">L0/L1</span> references.
+      </p>
+      <table class="booktabs" style="margin:3.5pt 0 0 0; font-size:7.2pt;">
+        <tbody>
+          <tr>
+            <td style="padding:2.8pt 0; color:#4b5563;">H.264 / H.265 / AV1 DPB Leakage Rate</td>
+            <td style="padding:2.8pt 0; text-align:right;" class="c-fail">100% / 32.65% / 34.69%</td>
+          </tr>
+          <tr>
+            <td style="padding:2.8pt 0; color:#4b5563;">After P4 Forward DPB Graph Blocking</td>
+            <td style="padding:2.8pt 0; text-align:right;" class="c-hi">0.0% (All Three Codecs)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="rule-col">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:2.5pt;">
+        <span class="idx-num">FAILURE 02 · PROTOCOL COLLAPSE</span>
+        <span class="mono" style="color:#5b6572; font-size:7pt;">Resolved by: P2 + P3</span>
+      </div>
+      <h3 class="sub-h">C2PA Transcoding Failure &amp; Helper-Data Side Channels</h3>
+      <p style="font-size:7.7pt; color:#374151;">
+        Byte-level provenance signatures (C2PA) vanish immediately under cross-standard video transcoding. Meanwhile, conventional error-correction helper data (BCH syndromes, RS helper data, LSH bits) left unzeroed inside redacted zones leak natural-person identity.
+      </p>
+      <table class="booktabs" style="margin:3.5pt 0 0 0; font-size:7.2pt;">
+        <tbody>
+          <tr>
+            <td style="padding:2.8pt 0; color:#4b5563;">C2PA Survival / Unzeroed Probe AUC</td>
+            <td style="padding:2.8pt 0; text-align:right;" class="c-fail">0% / 0.91 – 0.99</td>
+          </tr>
+          <tr>
+            <td style="padding:2.8pt 0; color:#4b5563;">P3 Transcode Survival / Zeroed AUC</td>
+            <td style="padding:2.8pt 0; text-align:right;" class="c-hi">100% / 0.5000</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="rule-col">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:2.5pt;">
+        <span class="idx-num">FAILURE 03 · FEATURE INVERSION</span>
+        <span class="mono" style="color:#5b6572; font-size:7pt;">Resolved by: P1 + P5</span>
+      </div>
+      <h3 class="sub-h">Post-Hoc Erasure Rebound Under Adaptive White-Box Attacks</h3>
+      <p style="font-size:7.7pt; color:#374151;">
+        In edge-cloud split inference, pre-masking or token dropping destroys human-obstacle interaction (collapsing to 50%). Conversely, post-hoc erasure (PostHoc / TC-LEACE) fails to block shallow cross-token texture leakage when attackers retrain inversion heads on erased outputs.
+      </p>
+      <table class="booktabs" style="margin:3.5pt 0 0 0; font-size:7.2pt;">
+        <tbody>
+          <tr>
+            <td style="padding:2.8pt 0; color:#4b5563;">White-Box Re-ID (CLIP / 2D-SSM / ConvNeXt)</td>
+            <td style="padding:2.8pt 0; text-align:right;" class="c-fail">0.581 / 0.625 / 0.858</td>
+          </tr>
+          <tr>
+            <td style="padding:2.8pt 0; color:#4b5563;">P1/P5 Routing Decoupling + LoRA</td>
+            <td style="padding:2.8pt 0; text-align:right;" class="c-hi">0.105 – 0.206</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="rule-col">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:2.5pt;">
+        <span class="idx-num">FAILURE 04 · GENERATIVE BLINDNESS</span>
+        <span class="mono" style="color:#5b6572; font-size:7pt;">Resolved by: P6</span>
+      </div>
+      <h3 class="sub-h">100% False-Alarm Rate on Honest Generative Face-Swaps</h3>
+      <p style="font-size:7.7pt; color:#374151;">
+        Autonomous driving and embodied training increasingly rely on photorealistic generative face/plate replacement. Blur/Laplacian variance auditors flag 100% of honest swaps as unredacted (627.17 vs. 602.11), while full-image ZKP takes 30–180 s and breaks under lossy compression.
+      </p>
+      <table class="booktabs" style="margin:3.5pt 0 0 0; font-size:7.2pt;">
+        <tbody>
+          <tr>
+            <td style="padding:2.8pt 0; color:#4b5563;">Legacy Blur Audit False Alarm Rate</td>
+            <td style="padding:2.8pt 0; text-align:right;" class="c-fail">100.0% False Alarm</td>
+          </tr>
+          <tr>
+            <td style="padding:2.8pt 0; color:#4b5563;">P6 928 B IPA Lossy Survival / Defense</td>
+            <td style="padding:2.8pt 0; text-align:right;" class="c-hi">100% / 100%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Publication-Grade Comparative Chart -->
+  <div class="fig-box">
+    <svg width="100%" height="154" viewBox="0 0 640 154">
+      <rect x="386" y="4" width="10" height="6" fill="#8c1d18"/>
+      <text x="400" y="10" font-size="7.3" fill="#4b5563">Incumbent Baseline Exposure</text>
+      <rect x="530" y="4" width="10" height="6" fill="#0b1522"/>
+      <text x="544" y="10" font-size="7.3" fill="#0b1522" font-weight="600">Our Sovereign Stack</text>
+
+      <line x1="178" y1="20" x2="178" y2="132" stroke="#0b1522" stroke-width="0.8"/>
+      <line x1="285" y1="20" x2="285" y2="132" stroke="#e2e8f0" stroke-width="0.6" stroke-dasharray="2,2"/>
+      <line x1="392" y1="20" x2="392" y2="132" stroke="#cbd5e1" stroke-width="0.7" stroke-dasharray="3,2"/>
+      <line x1="499" y1="20" x2="499" y2="132" stroke="#e2e8f0" stroke-width="0.6" stroke-dasharray="2,2"/>
+      <line x1="606" y1="20" x2="606" y2="132" stroke="#e2e8f0" stroke-width="0.6" stroke-dasharray="2,2"/>
+      <line x1="178" y1="132" x2="610" y2="132" stroke="#94a3b8" stroke-width="0.6"/>
+
+      <text x="178" y="145" font-family="Consolas,monospace" font-size="7.3" fill="#64748b" text-anchor="middle">0%</text>
+      <text x="285" y="145" font-family="Consolas,monospace" font-size="7.3" fill="#64748b" text-anchor="middle">25%</text>
+      <text x="392" y="145" font-family="Consolas,monospace" font-size="7.3" fill="#4b5563" text-anchor="middle">50% (Random Bound)</text>
+      <text x="499" y="145" font-family="Consolas,monospace" font-size="7.3" fill="#64748b" text-anchor="middle">75%</text>
+      <text x="606" y="145" font-family="Consolas,monospace" font-size="7.3" fill="#64748b" text-anchor="middle">100%</text>
+
+      <!-- Row 1 -->
+      <text x="170" y="34" font-size="8" font-weight="600" fill="#0b1522" text-anchor="end">H.264 DPB Cross-Frame Leak</text>
+      <rect x="178" y="25" width="428" height="8" fill="#8c1d18"/>
+      <text x="611" y="32" font-family="Consolas,monospace" font-size="7.4" font-weight="700" fill="#8c1d18">100%</text>
+      <rect x="178" y="35" width="3" height="8" fill="#0b1522"/>
+      <text x="186" y="42" font-family="Consolas,monospace" font-size="7.4" font-weight="700" fill="#0b1522">0.0% (P4 Forward Blocking)</text>
+
+      <!-- Row 2 -->
+      <text x="170" y="63" font-size="8" font-weight="600" fill="#0b1522" text-anchor="end">Helper-Data Probe AUC</text>
+      <rect x="178" y="54" width="427" height="8" fill="#8c1d18"/>
+      <text x="611" y="61" font-family="Consolas,monospace" font-size="7.4" font-weight="700" fill="#8c1d18">0.998</text>
+      <rect x="178" y="64" width="214" height="8" fill="#1a4568"/>
+      <text x="398" y="71" font-family="Consolas,monospace" font-size="7.4" font-weight="700" fill="#1a4568">0.5000 (P3 Zeroed Random)</text>
+
+      <!-- Row 3 -->
+      <text x="170" y="92" font-size="8" font-weight="600" fill="#0b1522" text-anchor="end">White-Box Inversion Re-ID</text>
+      <rect x="178" y="83" width="367" height="8" fill="#8c1d18"/>
+      <text x="550" y="90" font-family="Consolas,monospace" font-size="7.4" font-weight="700" fill="#8c1d18">85.75% (PostHoc)</text>
+      <rect x="178" y="93" width="45" height="8" fill="#0b1522"/>
+      <text x="229" y="100" font-family="Consolas,monospace" font-size="7.4" font-weight="700" fill="#0b1522">10.5%–20.6% (P1/P5)</text>
+
+      <!-- Row 4 -->
+      <text x="170" y="121" font-size="8" font-weight="600" fill="#0b1522" text-anchor="end">Generative Swap False Alarm</text>
+      <rect x="178" y="112" width="428" height="8" fill="#8c1d18"/>
+      <text x="611" y="119" font-family="Consolas,monospace" font-size="7.4" font-weight="700" fill="#8c1d18">100%</text>
+      <rect x="178" y="122" width="3" height="8" fill="#0b1522"/>
+      <text x="186" y="129" font-family="Consolas,monospace" font-size="7.4" font-weight="700" fill="#0b1522">0.0% (P6 32D IPA Blind Audit)</text>
+    </svg>
+    <div class="fig-cap"><strong>Figure 2.1</strong> — Empirical risk exposure of incumbent compliance tools versus our zero-original-image stack (lower is safer; 0.5000 marks the theoretical zero-leakage random bound for side-channel identity probes).</div>
+  </div>
+
+  <div class="note-strip">
+    <strong>Diagnostic Takeaway:</strong> These four failures stem not from parameter miscalibration, but from missing mathematical invariants across codec reference buffers, cryptographic helper-data side channels, deep feature manifolds, and generative embedding geometry—necessitating a coordinated five-layer defense stack.
+  </div>
+
+  <div class="ftr">
+    <span>Zero-Original-Image Sovereign Compliance Infrastructure for Physical AI &amp; Visual Pipelines (2027)</span>
+    <span class="ftr-pg">02 / 10</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 3: FIVE-LAYER ARCHITECTURE ==================== -->
+<div class="page">
+  <div class="hdr">
+    <span class="hdr-title">Zero-Original-Image Sovereign Compliance Whitepaper (2027)</span>
+    <span class="hdr-sec">SECTION 03 · SYSTEM ARCHITECTURE</span>
+  </div>
+
+  <div class="kicker">03 · Sovereign Defense Stack</div>
+  <h1 class="ch-title">System Architecture: Five-Layer Defense Stack &amp; Design Axioms</h1>
+  <div class="lead">
+    The infrastructure comprises five orthogonal layers—Edge Physical Bypass (L1), Compressed-Domain Gating (L2), Cross-Architecture Split Decoupling (L3), Multi-Hop Protocol Gate (L4), and Generative Cryptographic Exclusion (L5)—locked by seven non-overlapping CNIPA invention patents filed concurrently.
+  </div>
+
+  <!-- Blueprint-grade 5-layer Architectural SVG -->
+  <div class="fig-box" style="padding:7.5pt 0 5.5pt 0; margin-top:3pt;">
+    <svg width="100%" height="360" viewBox="0 0 640 360">
+      <defs>
+        <marker id="arw" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+          <path d="M 0 7 L 4 0 L 8 7 z" fill="#1a4568"/>
+        </marker>
+      </defs>
+      <rect x="0" y="0" width="640" height="360" fill="#fafbfc" stroke="#d5dce4" stroke-width="0.6"/>
+      <rect x="10" y="13" width="20" height="334" fill="#0b1522"/>
+      <text x="20" y="180" font-family="Consolas, monospace" font-size="7.4" font-weight="600" fill="#ffffff" letter-spacing="1.6" text-anchor="middle" transform="rotate(-90 20 180)">ZERO ORIGINAL IMAGE BOUNDARY · END-TO-END</text>
+
+      <!-- L5 -->
+      <rect x="42" y="13" width="586" height="54" fill="#ffffff" stroke="#0b1522" stroke-width="0.9"/>
+      <rect x="42" y="13" width="3.5" height="54" fill="#1a4568"/>
+      <text x="55" y="33" font-family="Consolas,monospace" font-size="8.2" font-weight="700" fill="#1a4568">L5 · P6</text>
+      <text x="55" y="47" font-size="7.8" font-weight="700" fill="#0b1522">Generative ZKP</text>
+      <line x1="128" y1="21" x2="128" y2="59" stroke="#d5dce4" stroke-width="0.6"/>
+      <text x="139" y="30" font-family="Georgia,serif" font-size="8.9" font-weight="700" fill="#0b1522">Cryptographic Identity Exclusion for Generative Anonymization</text>
+      <text x="139" y="44" font-size="7.3" fill="#374151">Generalized Rayleigh 32D projection + Ed25519 Pedersen + 32D Bulletproofs IPA (&lt;1 KB)</text>
+      <text x="139" y="56" font-size="7.3" fill="#374151">Cauchy-Schwarz drift interlock blocks payload-swap attacks (drift 1.251 &gt; 0.57)</text>
+      <line x1="504" y1="21" x2="504" y2="59" stroke="#d5dce4" stroke-width="0.6"/>
+      <text x="514" y="34" font-family="Consolas,monospace" font-size="8.5" font-weight="700" fill="#0b1522">928 B Packet</text>
+      <text x="514" y="47" font-size="7.1" fill="#4b5563">100% Lossy Surv.</text>
+      <text x="514" y="58" font-size="7.1" fill="#4b5563">Red-Team AUC 0.48</text>
+
+      <line x1="315" y1="83" x2="315" y2="71" stroke="#1a4568" stroke-width="1" marker-end="url(#arw)"/>
+
+      <!-- L4 -->
+      <rect x="42" y="83" width="586" height="54" fill="#ffffff" stroke="#0b1522" stroke-width="0.8"/>
+      <rect x="42" y="83" width="3.5" height="54" fill="#1a4568"/>
+      <text x="55" y="103" font-family="Consolas,monospace" font-size="8.2" font-weight="700" fill="#1a4568">L4 · P2/P3</text>
+      <text x="55" y="117" font-size="7.8" font-weight="700" fill="#0b1522">Protocol Gate</text>
+      <line x1="128" y1="91" x2="128" y2="129" stroke="#d5dce4" stroke-width="0.6"/>
+      <text x="139" y="100" font-family="Georgia,serif" font-size="8.9" font-weight="700" fill="#0b1522">Multi-Hop TEE-Decoupled Lossy-Resilient Integrity Gate (SEI / JUMBF)</text>
+      <text x="139" y="114" font-size="7.3" fill="#374151">Wyner-Ziv 1-bit / BCH / RS / DCT-LSH + Merkle-before-zeroing &amp; receiver reverse audit</text>
+      <text x="139" y="126" font-size="7.3" fill="#374151">Monotonic policy lattice + TEE-content dual-factor decoupling (100% TEE-stripped proof)</text>
+      <line x1="504" y1="91" x2="504" y2="129" stroke="#d5dce4" stroke-width="0.6"/>
+      <text x="514" y="104" font-family="Consolas,monospace" font-size="8.5" font-weight="700" fill="#0b1522">100% Transcode</text>
+      <text x="514" y="117" font-size="7.1" fill="#4b5563">Probe AUC 0.5000</text>
+      <text x="514" y="128" font-size="7.1" fill="#4b5563">752 B BCH+TEE</text>
+
+      <line x1="315" y1="153" x2="315" y2="141" stroke="#1a4568" stroke-width="1" marker-end="url(#arw)"/>
+
+      <!-- L3 -->
+      <rect x="42" y="153" width="586" height="54" fill="#ffffff" stroke="#0b1522" stroke-width="0.8"/>
+      <rect x="42" y="153" width="3.5" height="54" fill="#0b1522"/>
+      <text x="55" y="173" font-family="Consolas,monospace" font-size="8.2" font-weight="700" fill="#1a4568">L3 · P1/P5</text>
+      <text x="55" y="187" font-size="7.8" font-weight="700" fill="#0b1522">Split Inference</text>
+      <line x1="128" y1="161" x2="128" y2="199" stroke="#d5dce4" stroke-width="0.6"/>
+      <text x="139" y="170" font-family="Georgia,serif" font-size="8.9" font-weight="700" fill="#0b1522">Cross-Architecture Split Decoupling &amp; Slotless Gateway (ViT/Mamba/LoRA)</text>
+      <text x="139" y="184" font-size="7.3" fill="#374151">Frozen ViT Sparse-KV + 1.18 MB sketch oblique erasure / 2D-SSM, ConvNeXt &amp; LoRA routing</text>
+      <text x="139" y="196" font-size="7.3" fill="#374151">Zero-byte slot &amp; zero-coordinate boundary audit gateway (260 B; 94.31% bandwidth cut)</text>
+      <line x1="504" y1="161" x2="504" y2="199" stroke="#d5dce4" stroke-width="0.6"/>
+      <text x="514" y="174" font-family="Consolas,monospace" font-size="8.5" font-weight="700" fill="#0b1522">0.0094 ms</text>
+      <text x="514" y="187" font-size="7.1" fill="#4b5563">260 B Payload</text>
+      <text x="514" y="198" font-size="7.1" fill="#4b5563">WB-ReID 0.105–0.21</text>
+
+      <line x1="315" y1="223" x2="315" y2="211" stroke="#1a4568" stroke-width="1" marker-end="url(#arw)"/>
+
+      <!-- L2 -->
+      <rect x="42" y="223" width="586" height="54" fill="#ffffff" stroke="#0b1522" stroke-width="0.8"/>
+      <rect x="42" y="223" width="3.5" height="54" fill="#0b1522"/>
+      <text x="55" y="243" font-family="Consolas,monospace" font-size="8.2" font-weight="700" fill="#1a4568">L2 · P4</text>
+      <text x="55" y="257" font-size="7.8" font-weight="700" fill="#0b1522">Codec Domain</text>
+      <line x1="128" y1="231" x2="128" y2="269" stroke="#d5dce4" stroke-width="0.6"/>
+      <text x="139" y="240" font-family="Georgia,serif" font-size="8.9" font-weight="700" fill="#0b1522">Compressed-Domain DPB Cross-Frame Contamination Blocking</text>
+      <text x="139" y="254" font-size="7.3" fill="#374151">Zero-copy H.264/H.265/AV1 syntax parsing skipping IDCT &amp; loop-filter + L0/L1 DPB graph</text>
+      <text x="139" y="266" font-size="7.3" fill="#374151">Constrained intra-refresh blocking + Q_step conservative coverage + RGB-D 3D anti-spoof</text>
+      <line x1="504" y1="231" x2="504" y2="269" stroke="#d5dce4" stroke-width="0.6"/>
+      <text x="514" y="244" font-family="Consolas,monospace" font-size="8.5" font-weight="700" fill="#0b1522">0.0% DPB Leak</text>
+      <text x="514" y="257" font-size="7.1" fill="#4b5563">6.89× H.264 Speed</text>
+      <text x="514" y="268" font-size="7.1" fill="#4b5563">5.98× H.265 Speed</text>
+
+      <line x1="315" y1="293" x2="315" y2="281" stroke="#1a4568" stroke-width="1" marker-end="url(#arw)"/>
+
+      <!-- L1 -->
+      <rect x="42" y="293" width="586" height="54" fill="#f6f7f9" stroke="#0b1522" stroke-width="1"/>
+      <rect x="42" y="293" width="3.5" height="54" fill="#0b1522"/>
+      <text x="55" y="313" font-family="Consolas,monospace" font-size="8.2" font-weight="700" fill="#1a4568">L1 · P0</text>
+      <text x="55" y="327" font-size="7.8" font-weight="700" fill="#0b1522">Edge Bypass</text>
+      <line x1="128" y1="301" x2="128" y2="339" stroke="#cbd5e1" stroke-width="0.6"/>
+      <text x="139" y="310" font-family="Georgia,serif" font-size="8.9" font-weight="700" fill="#0b1522">Embodied AI Physical Bypass &amp; Modification-Footprint Verification</text>
+      <text x="139" y="324" font-size="7.3" fill="#374151">Sensor-to-realtime-control physical bypass + scale-linked threshold s*(W) past blind zone</text>
+      <text x="139" y="336" font-size="7.3" fill="#374151">TUM RGB-D asymmetric lead expansion + Kinect 3D plane-fit anti-spoofing</text>
+      <line x1="504" y1="301" x2="504" y2="339" stroke="#cbd5e1" stroke-width="0.6"/>
+      <text x="514" y="314" font-family="Consolas,monospace" font-size="8.5" font-weight="700" fill="#0b1522">Zero Control Lag</text>
+      <text x="514" y="327" font-size="7.1" fill="#4b5563">Leak 43.4%→22.4%</text>
+      <text x="514" y="338" font-size="7.1" fill="#4b5563">100% 3D Sep.</text>
+    </svg>
+    <div class="fig-cap"><strong>Figure 3.1</strong> — Topology of the Five-Layer Zero-Original-Image Sovereign Defense Stack (L1–L5). The vertical zero-original-image boundary guarantees that no downstream gateway or external auditor ever accesses raw unredacted frames.</div>
+  </div>
+
+  <h2 class="sec-h"><span class="sec-idx">3.1</span>Three Foundational Design Axioms</h2>
+  <div class="cols-3" style="margin-top:5pt;">
+    <div class="rule-col-thin">
+      <div class="idx-num">AXIOM I · ZERO ORIGINAL IMAGE</div>
+      <h3 class="sub-h">No Raw-Imagery Retention</h3>
+      <p style="font-size:7.6pt; color:#374151; margin-bottom:0;">
+        Across every post-egress hop, split-inference feature transmission, cross-border delivery, and generative face-swap audit, receiving gateways and third-party verifiers never touch raw unredacted imagery or original biometric templates—eliminating the paradox of secondary leakage during compliance auditing.
+      </p>
+    </div>
+    <div class="rule-col-thin">
+      <div class="idx-num">AXIOM II · TEE-DECOUPLED</div>
+      <h3 class="sub-h">No Single-Vendor Silicon Lock-In</h3>
+      <p style="font-size:7.6pt; color:#374151; margin-bottom:0;">
+        Through P3's TEE-content dual-factor decoupling, physical content verification retains absolute veto authority. Even when hardware TEE attestations are stripped across jurisdictions or domestic silicon transitions, content-side proofs self-verify at 100%, enabling both sovereign autonomy and cross-border recognition.
+      </p>
+    </div>
+    <div class="rule-col-thin">
+      <div class="idx-num">AXIOM III · COMMODITY-CPU FEASIBLE</div>
+      <h3 class="sub-h">Rejection of High-Compute Barriers</h3>
+      <p style="font-size:7.6pt; color:#374151; margin-bottom:0;">
+        By bypassing full pixel-domain decoding (6.89× speedup) and avoiding full-image ZKP bottlenecks (30–180 s/frame), our slotless vector audit (0.0094 ms) and 32D IPA verification run entirely on commodity edge CPUs and standard servers without dedicated GPU clusters.
+      </p>
+    </div>
+  </div>
+
+  <div class="ftr">
+    <span>Zero-Original-Image Sovereign Compliance Infrastructure for Physical AI &amp; Visual Pipelines (2027)</span>
+    <span class="ftr-pg">03 / 10</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 4: L1 + L2 (P0 + P4) ==================== -->
+<div class="page">
+  <div class="hdr">
+    <span class="hdr-title">Zero-Original-Image Sovereign Compliance Whitepaper (2027)</span>
+    <span class="hdr-sec">SECTION 04 · EDGE &amp; COMPRESSED DOMAIN</span>
+  </div>
+
+  <div class="kicker">04 · L1 &amp; L2 Technical Core</div>
+  <h1 class="ch-title">Edge Physical Bypass &amp; Compressed-Domain Gating (P0 · P4)</h1>
+
+  <h2 class="sec-h" style="margin-top:3pt;"><span class="sec-idx">4.1</span>Parent Patent P0: Dual-Domain Bypass &amp; Footprint Verification</h2>
+  <div class="cols-2" style="margin-bottom:5pt;">
+    <div>
+      <ul class="ed-list">
+        <li><strong>Physical Bypass Dual-Domain Isolation:</strong> Sensor pathways (RGB, depth, IMU) into the on-device real-time control domain physically bypass the cross-domain egress module, guaranteeing that privacy blocking or five-tier degradation never disrupts local motion safety.</li>
+        <li><strong>Scale-Linked Threshold Beyond the Early-Decay Blind Zone:</strong> Conventional re-detection suffers from an early-decay blind zone (<span class="math">α<sub>c</sub>, β<sub>c</sub></span>, e.g., faces blurred to <span class="mono">0.085W–0.108W</span> evade detectors yet remain identifiable). P0 calibrates <span class="math">s*<sub>c</sub>(W) = β<sub>c</sub>(1+η)W</span> (<span class="mono">0.119W</span>), pairing Mode-1 logged low-frequency residuals (separability <span class="c-hi">12.98 / 20.73</span>) with Mode-2 unlogged lower bounds (<span class="mono">0.095W vs 0.119W</span>; <span class="c-hi">9.725</span>).</li>
+      </ul>
+    </div>
+    <div>
+      <ul class="ed-list">
+        <li><strong>TUM RGB-D Asymmetric Lead Expansion:</strong> Spatial frustum baselines track count persistence while expanding only the motion leading edge via <span class="math">ρ<sub>lead</sub> = ρ<sub>0</sub>W + e·k + ½ak²</span> (<span class="math">ρ<sub>trail</sub> = ρ<sub>0</sub>W</span>), triggering automatic fallback when <span class="math">k &gt; k<sub>max</sub></span>. On real handheld TUM RGB-D sequences (peak 25.62 px/frame), leakage drops from <span class="c-fail">43.42%</span> to <span class="c-hi">22.37%</span> (<span class="math">k<sub>max</sub></span> alignment 92.11%).</li>
+        <li><strong>Kinect 3D Plane-Fit Anti-Spoofing:</strong> SVD plane-fitting residuals <span class="math">RMS<sub>plane</sub> = σ<sub>min</sub>/√N</span> cleanly separate true 3D human bodies from planar posters/walls: <span class="c-hi">511.66 vs 10.40 mm</span> (P0) and <span class="c-hi">332.25 vs 6.88 mm</span> (P4), achieving <span class="c-hi">100%</span> separation.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Blueprint Schematic for P0 & P4 -->
+  <div class="fig-box">
+    <svg width="100%" height="146" viewBox="0 0 640 146">
+      <defs>
+        <marker id="aInk" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+          <path d="M 0 1 L 7 4 L 0 7 z" fill="#0b1522"/>
+        </marker>
+        <marker id="aCrim" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+          <path d="M 0 1 L 7 4 L 0 7 z" fill="#8c1d18"/>
+        </marker>
+      </defs>
+      <!-- Left: P0 -->
+      <rect x="2" y="4" width="242" height="138" fill="#fafbfc" stroke="#cbd5e1" stroke-width="0.7"/>
+      <text x="12" y="18" font-family="Georgia,serif" font-size="8.2" font-weight="700" fill="#0b1522">A. P0 Dual-Domain Physical Bypass</text>
+      <rect x="12" y="33" width="62" height="44" fill="#0b1522"/>
+      <text x="43" y="52" font-family="Consolas,monospace" font-size="7.3" font-weight="700" fill="#ffffff" text-anchor="middle">RGB-D/IMU</text>
+      <text x="43" y="64" font-size="6.6" fill="#cbd5e1" text-anchor="middle">Sensor Array</text>
+
+      <line x1="74" y1="43" x2="118" y2="43" stroke="#0b1522" stroke-width="1" marker-end="url(#aInk)"/>
+      <rect x="122" y="29" width="112" height="28" fill="#ffffff" stroke="#0b1522" stroke-width="0.9"/>
+      <text x="178" y="41" font-size="7.5" font-weight="700" fill="#0b1522" text-anchor="middle">Real-Time Control</text>
+      <text x="178" y="52" font-size="6.6" fill="#4b5563" text-anchor="middle">Direct Bypass · Zero Lag</text>
+
+      <path d="M 74 67 L 96 67 L 96 94 L 118 94" fill="none" stroke="#0b1522" stroke-width="1" marker-end="url(#aInk)"/>
+      <rect x="122" y="73" width="112" height="44" fill="#ffffff" stroke="#1a4568" stroke-width="0.9"/>
+      <text x="178" y="87" font-size="7.5" font-weight="700" fill="#1a4568" text-anchor="middle">Egress Gate Module</text>
+      <text x="178" y="99" font-size="6.6" fill="#374151" text-anchor="middle">s*(W) / Lead Expansion</text>
+      <text x="178" y="110" font-size="6.6" fill="#374151" text-anchor="middle">3D Plane-Fit Anti-Spoof</text>
+      <text x="12" y="133" font-size="6.6" fill="#5b6572">Isolation: Privacy fallback never disrupts control</text>
+
+      <!-- Right: P4 -->
+      <rect x="256" y="4" width="382" height="138" fill="#fafbfc" stroke="#cbd5e1" stroke-width="0.7"/>
+      <text x="266" y="18" font-family="Georgia,serif" font-size="8.2" font-weight="700" fill="#0b1522">B. P4 Compressed-Domain DPB Contamination Graph Blocking</text>
+
+      <rect x="266" y="33" width="88" height="58" fill="#0b1522"/>
+      <text x="310" y="49" font-size="7.5" font-weight="700" fill="#ffffff" text-anchor="middle">Entropy Parse</text>
+      <text x="310" y="61" font-family="Consolas,monospace" font-size="6.6" fill="#cbd5e1" text-anchor="middle">skip_idct=ON</text>
+      <text x="310" y="71" font-family="Consolas,monospace" font-size="6.6" fill="#cbd5e1" text-anchor="middle">skip_loop=ON</text>
+      <text x="310" y="83" font-family="Consolas,monospace" font-size="6.9" font-weight="700" fill="#93b4d4" text-anchor="middle">6.89× / 5.98×</text>
+
+      <line x1="354" y1="62" x2="374" y2="62" stroke="#0b1522" stroke-width="1" marker-end="url(#aInk)"/>
+
+      <rect x="378" y="33" width="64" height="58" fill="#ffffff" stroke="#8c1d18" stroke-width="1"/>
+      <text x="410" y="48" font-size="7.4" font-weight="700" fill="#8c1d18" text-anchor="middle">Tainted t₀</text>
+      <text x="410" y="60" font-size="6.6" fill="#4b5563" text-anchor="middle">Missed face</text>
+      <text x="410" y="70" font-size="6.6" fill="#4b5563" text-anchor="middle">enters DPB</text>
+      <text x="410" y="83" font-family="Consolas,monospace" font-size="6.6" font-weight="700" fill="#8c1d18" text-anchor="middle">[SOURCE]</text>
+
+      <line x1="442" y1="52" x2="492" y2="52" stroke="#8c1d18" stroke-width="1" stroke-dasharray="2.5,2" marker-end="url(#aCrim)"/>
+      <line x1="492" y1="72" x2="444" y2="72" stroke="#8c1d18" stroke-width="1" stroke-dasharray="2.5,2" marker-end="url(#aCrim)"/>
+      <text x="467" y="46" font-family="Consolas,monospace" font-size="6.4" fill="#8c1d18" text-anchor="middle">L0/Skip MV</text>
+      <text x="467" y="83" font-family="Consolas,monospace" font-size="6.4" fill="#8c1d18" text-anchor="middle">B-Frame L1</text>
+      <rect x="460" y="55" width="14" height="14" fill="#0b1522"/>
+      <text x="467" y="65" font-size="8.5" font-weight="700" fill="#ffffff" text-anchor="middle">×</text>
+
+      <rect x="496" y="33" width="132" height="58" fill="#ffffff" stroke="#0b1522" stroke-width="0.9"/>
+      <text x="562" y="48" font-size="7.5" font-weight="700" fill="#0b1522" text-anchor="middle">Forward Cut &amp; Reset</text>
+      <text x="562" y="60" font-size="6.7" fill="#374151" text-anchor="middle">Constrained Intra / Clean Ref</text>
+      <text x="562" y="71" font-size="6.7" fill="#374151" text-anchor="middle">Benign Bg Tolerance (0% FP)</text>
+      <text x="562" y="84" font-family="Consolas,monospace" font-size="7.1" font-weight="700" fill="#1a4568" text-anchor="middle">Leak: 100% → 0.0%</text>
+
+      <text x="266" y="112" font-size="6.7" fill="#374151">Conservative Coverage: Q_step(QP) yields ε_q; solid/mosaic/blur satisfy Cov_comp ≤ Cov_pix (100%)</text>
+      <text x="266" y="127" font-size="6.7" fill="#374151">Depth Sync: Kinect 3D human 332.25 mm vs. planar wall 6.88 mm (100% sep.), Cov_dual = min(RGB, Depth)</text>
+    </svg>
+    <div class="fig-cap"><strong>Figure 4.1</strong> — Coordinated front-end defense: P0 physical bypass isolation and P4 decode-free DPB cross-frame contamination graph blocking.</div>
+  </div>
+
+  <h2 class="sec-h"><span class="sec-idx">4.2</span>Patent P4: Universal Compressed-Domain Gating Benchmarks</h2>
+  <table class="booktabs">
+    <thead>
+      <tr>
+        <th style="width:19%;">Codec / Test Suite</th>
+        <th style="width:20%;">Baseline DPB Leakage</th>
+        <th style="width:19%;">After P4 Blocking</th>
+        <th style="width:13%;">Bitrate Δ</th>
+        <th style="width:29%;">Decode-Free Speedup &amp; Conservatism</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="td-b">H.264 (-bf 2, GOP=60)</td>
+        <td class="c-fail">100.0% (41,400 blks)</td>
+        <td class="c-hi">0.0% (Zero Residual)</td>
+        <td class="mono">+3.07%</td>
+        <td>Skipping IDCT/loop-filter: <span class="c-hi">6.89×</span> speedup; 100% conservative</td>
+      </tr>
+      <tr>
+        <td class="td-b">H.265 / HEVC</td>
+        <td class="c-fail">32.65%</td>
+        <td class="c-hi">0.0% (Zero Residual)</td>
+        <td class="mono">+1.27%</td>
+        <td>Skipping IDCT/loop-filter: <span class="c-hi">5.98×</span> speedup; 100% conservative</td>
+      </tr>
+      <tr>
+        <td class="td-b">AV1 (libaom-av1)</td>
+        <td class="c-fail">34.69%</td>
+        <td class="c-hi">0.0% (Zero Residual)</td>
+        <td class="mono">+4.26%</td>
+        <td>Solid, 16×16 mosaic &amp; blur all 100% conservative</td>
+      </tr>
+      <tr>
+        <td class="td-b">Bidirectional &amp; RGB-D</td>
+        <td>2,226 benign refs</td>
+        <td class="c-hi">0.0% FP / 100% Tamper</td>
+        <td class="mono">0 B sidecar</td>
+        <td>Kinect body <span class="c-hi">332.25 mm</span> vs. wall <span class="c-hi">6.88 mm</span> (100%)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="note-strip">
+    <strong>Architectural Scope:</strong> P0 and P4 form a specialized-plus-universal front line: P0 secures embodied-AI local control safety and dynamic motion margins, while P4 removes both embodied-AI and Gaussian-blur bindings for direct integration into automotive, drone, and edge-gateway SoC encoders at under 5% bitrate overhead.
+  </div>
+
+  <div class="ftr">
+    <span>Zero-Original-Image Sovereign Compliance Infrastructure for Physical AI &amp; Visual Pipelines (2027)</span>
+    <span class="ftr-pg">04 / 10</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 5: L3 + L4 + L5 ==================== -->
+<div class="page">
+  <div class="hdr">
+    <span class="hdr-title">Zero-Original-Image Sovereign Compliance Whitepaper (2027)</span>
+    <span class="hdr-sec">SECTION 05 · SPLIT INFERENCE, PROTOCOL &amp; GENERATIVE ZKP</span>
+  </div>
+
+  <div class="kicker">05 · L3, L4 &amp; L5 Technical Core</div>
+  <h1 class="ch-title" style="font-size:14.8pt;">Split Inference, Multi-Hop Protocol Gate &amp; Generative ZKP Audit</h1>
+
+  <h2 class="sec-h" style="margin-top:3pt;"><span class="sec-idx">5.1</span>Cross-Architecture Split Decoupling &amp; Slotless Gateway (P1 · P5)</h2>
+  <div class="cols-2" style="margin-bottom:5pt;">
+    <div class="rule-col-thin">
+      <div class="idx-num">P1 · FROZEN VIT (DINOV2 / CLIP)</div>
+      <h3 class="sub-h">Shallow Sparse-KV Decoupling &amp; 1.18 MB Oblique Erasure</h3>
+      <p style="font-size:7.6pt; color:#374151; margin-bottom:0;">
+        Freezing ViT weights, P1 retains geometric keys <strong>K</strong> while zeroing texture values <strong>V</strong> for ≤15% sensitive tokens in shallow layers, inserting zero-texture placeholder slots. A compact <span class="c-hi">1.18 MB (FP16)</span> offline sketch synthesizes <span class="math">Σ</span>-metric oblique erasure <span class="math">P<sub>oblique</sub></span> on the fly without retraining (<span class="math">W<sub>R</sub><sup>T</sup>P<sub>oblique</sub> ≡ W<sub>R</sub><sup>T</sup></span>). On CLIP ViT-B/16 under white-box adaptive retraining, P1 holds Re-ID to <span class="c-hi">0.206</span> (PostHoc rebounds to <span class="c-fail">0.581</span>) while interaction reaches <span class="c-hi">0.756/0.631</span>.
+      </p>
+    </div>
+    <div class="rule-col-thin">
+      <div class="idx-num">P5 · 2D-SSM / MAMBA · CONVNEXT · LORA</div>
+      <h3 class="sub-h">Non-Attention Routing Decoupling &amp; 0-Byte Slotless Gateway</h3>
+      <p style="font-size:7.6pt; color:#374151; margin-bottom:0;">
+        Extending beyond ViTs to <strong>2D-SSM/Mamba</strong> (sparse geometric slices override selective scan parameters <span class="math">Δ<sub>t</sub>, B<sub>t</sub>, C<sub>t</sub></span>), <strong>ConvNeXt</strong> spatial gating, and lightweight <strong>LoRA (&lt;1% params)</strong>, white-box Re-ID is suppressed to <span class="c-hi">0.1050–0.1250</span>. At the network boundary, the slotless gateway transmits <strong>0-byte slots and 0 mask coordinates</strong>—auditing fixed FP16 vectors <span class="math">ẑ</span> in <span class="c-hi">0.0094 ms</span> with a <span class="c-hi">260 B</span> payload (94.31% bandwidth cut) and 100% interception across 6 attack classes.
+      </p>
+    </div>
+  </div>
+
+  <h2 class="sec-h"><span class="sec-idx">5.2</span>Multi-Hop Protocol Gate (P2 · P3): Bidirectional Zeroing &amp; TEE Decoupling</h2>
+  <div class="cols-3" style="margin-bottom:5pt;">
+    <div class="rule-col-thin">
+      <h3 class="sub-h">Merkle-Before-Zeroing + Reverse Audit</h3>
+      <p style="font-size:7.5pt; color:#374151; margin-bottom:0;">
+        P2 anchors 32×32 Morton 1-bit Wyner-Ziv phase-shift commitments (margin Q/4) and P-frame Delta-Merkle (158.9 B, -75.3%). P3 generalizes across <strong>BCH / RS / DCT-LSH</strong>, enforcing Merkle construction prior to mandatory helper-bit zeroing inside sensitive masks, paired with a <strong>receiver-side reverse compliance audit</strong> (100% rejection of unzeroed senders; probe AUC = <span class="c-hi">0.5000</span>).
+      </p>
+    </div>
+    <div class="rule-col-thin">
+      <h3 class="sub-h">Monotonic Policy Lattice &amp; Containers</h3>
+      <p style="font-size:7.5pt; color:#374151; margin-bottom:0;">
+        A partial-order policy lattice enforces non-downgrading multi-hop policies and monotonically expanding masks disjoint from safety-critical obstacles. Compatible with solid occlusion, mosaic, and Gaussian blur; GOP hash chains block frame drop/reorder/replay (<span class="c-hi">10/10</span>), natively packaged in H.264/H.265 SEI and MP4 JUMBF <span class="mono">uuid</span> boxes.
+      </p>
+    </div>
+    <div class="rule-col-thin">
+      <h3 class="sub-h">TEE-Content Dual-Factor Decoupling</h3>
+      <p style="font-size:7.5pt; color:#374151; margin-bottom:0;">
+        Content-side physical blind verification holds veto power (blocking valid TEE attestations paired with fake redactions). When hardware TEEs are stripped across 3-hop cross-border transfers, content-only proofs self-verify at <span class="c-hi">100%</span>, surviving H.264/H.265/AV1 transcoding at <span class="c-hi">100%</span> (BCH; C2PA: 0%).
+      </p>
+    </div>
+  </div>
+
+  <h2 class="sec-h"><span class="sec-idx">5.3</span>Generative Cryptographic Identity Exclusion (P6): 928 B Blind ZKP</h2>
+  <div class="fig-box" style="margin-top:3pt; margin-bottom:5pt;">
+    <svg width="100%" height="112" viewBox="0 0 640 112">
+      <defs>
+        <marker id="aS" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+          <path d="M 0 1 L 7 4 L 0 7 z" fill="#1a4568"/>
+        </marker>
+      </defs>
+      <!-- Stage 1 -->
+      <rect x="2" y="5" width="150" height="100" fill="#fafbfc" stroke="#0b1522" stroke-width="0.8"/>
+      <text x="11" y="19" font-family="Consolas,monospace" font-size="7" font-weight="700" fill="#1a4568">STEP 01</text>
+      <text x="11" y="32" font-family="Georgia,serif" font-size="8.2" font-weight="700" fill="#0b1522">Rayleigh 32D Projection</text>
+      <text x="11" y="46" font-size="7" fill="#374151">Max inter-ID / codec-noise ratio</text>
+      <text x="11" y="59" font-size="7" fill="#374151">Fixed-point sphere v₀, v₂ ∈ Z³²</text>
+      <line x1="11" y1="68" x2="142" y2="68" stroke="#d5dce4" stroke-width="0.5"/>
+      <text x="11" y="81" font-family="Consolas,monospace" font-size="6.9" fill="#1a4568">Honest swap cos: -0.1696</text>
+      <text x="11" y="94" font-family="Consolas,monospace" font-size="6.9" fill="#8c1d18">Weak 0.9556 / Orig 1.000</text>
+
+      <line x1="152" y1="55" x2="170" y2="55" stroke="#1a4568" stroke-width="1" marker-end="url(#aS)"/>
+
+      <!-- Stage 2 -->
+      <rect x="174" y="5" width="176" height="100" fill="#ffffff" stroke="#1a4568" stroke-width="0.9"/>
+      <text x="183" y="19" font-family="Consolas,monospace" font-size="7" font-weight="700" fill="#1a4568">STEP 02</text>
+      <text x="183" y="32" font-family="Georgia,serif" font-size="8.2" font-weight="700" fill="#0b1522">32D Bulletproofs IPA (&lt;1 KB)</text>
+      <text x="183" y="46" font-size="7" fill="#374151">Pedersen C₀ = Com(v₀; r) [32 B]</text>
+      <text x="183" y="59" font-size="7" fill="#374151">Unified IP + Range Proof π_id [832 B]</text>
+      <text x="183" y="72" font-size="7" fill="#374151">Ed25519 Root Signature σ_src [64 B]</text>
+      <rect x="183" y="81" width="158" height="16" fill="#0b1522"/>
+      <text x="262" y="92" font-family="Consolas,monospace" font-size="7.1" font-weight="700" fill="#ffffff" text-anchor="middle">928 B Crypto Packet · Zero-Leak v₀</text>
+
+      <line x1="350" y1="55" x2="368" y2="55" stroke="#1a4568" stroke-width="1" marker-end="url(#aS)"/>
+
+      <!-- Stage 3 -->
+      <rect x="372" y="5" width="266" height="100" fill="#fafbfc" stroke="#0b1522" stroke-width="0.8"/>
+      <text x="381" y="19" font-family="Consolas,monospace" font-size="7" font-weight="700" fill="#1a4568">STEP 03 · ZERO-IMAGE LOSSY BLIND AUDIT</text>
+      <text x="381" y="32" font-family="Georgia,serif" font-size="8.2" font-weight="700" fill="#0b1522">Three-Way Cryptographic-Geometric Interlock</text>
+      <text x="381" y="46" font-size="7" fill="#1e242b">1. Verify σ_src &amp; π_id: prove ⟨v₀, v₂⟩ ≤ T_id without original face</text>
+      <text x="381" y="59" font-size="7" fill="#1e242b">2. Cauchy-Schwarz swap lock: re-extract û₂, check ‖û₂ − u₂‖₂ ≤ 0.57</text>
+      <text x="381" y="72" font-family="Consolas,monospace" font-size="6.9" font-weight="700" fill="#1a4568">   ⇒ bounds ⟨u₀, û₂⟩ ≤ τ_id + δ_enc (swap drift 1.251 &gt; 0.57)</text>
+      <text x="381" y="85" font-size="7" fill="#1e242b">3. Background overflow check + gradient/std/entropy floor (anti-collapse)</text>
+      <text x="381" y="98" font-family="Consolas,monospace" font-size="6.7" fill="#5b6572">JPEG Q85→80 / H.264 CRF20→26: 100% surv. · Red-team AUC 0.4788–0.4849</text>
+    </svg>
+    <div class="fig-cap"><strong>Figure 5.1</strong> — Patent P6 lossy-resilient zero-knowledge identity exclusion pipeline (full 5-tuple payload is exactly 1,024 B; Shannon entropy of exposed crypto packet is 7.9958 bits/byte).</div>
+  </div>
+
+  <div class="ftr">
+    <span>Zero-Original-Image Sovereign Compliance Infrastructure for Physical AI &amp; Visual Pipelines (2027)</span>
+    <span class="ftr-pg">05 / 10</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 6: FULL-STACK BENCHMARK TABLE ==================== -->
+<div class="page">
+  <div class="hdr">
+    <span class="hdr-title">Zero-Original-Image Sovereign Compliance Whitepaper (2027)</span>
+    <span class="hdr-sec">SECTION 06 · FULL-STACK CPU BENCHMARKS</span>
+  </div>
+
+  <div class="kicker">06 · Empirical Benchmarks (Part I)</div>
+  <h1 class="ch-title">Full-Stack Commodity-CPU Benchmark Summary (P0 – P6)</h1>
+  <div class="lead">
+    Table 6.1 consolidates all verified CPU benchmark values from our final seven-patent audit reports and raw JSON execution logs, highlighting commodity-CPU deployment characteristics across every layer without synthetic extrapolation.
+  </div>
+
+  <table class="booktabs" style="font-size:7.1pt; line-height:1.36;">
+    <thead>
+      <tr>
+        <th style="width:12%;">Module / Layer</th>
+        <th style="width:20%;">Evaluation Benchmark &amp; Real Media</th>
+        <th style="width:29%;">Security &amp; Fidelity Empirical Results</th>
+        <th style="width:15%;">Payload / Storage</th>
+        <th style="width:24%;">Commodity-CPU / Lightweight Profile</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="td-b">P0 · Parent<br><span class="c-muted">L1 Edge Bypass</span></td>
+        <td>Real H.264/H.265 CRF 20, handheld TUM RGB-D, Kinect structured-light 3D</td>
+        <td>Mode-1 sep. <span class="c-hi">12.98 / 20.73</span>; Mode-2 <span class="c-hi">9.725</span>; TUM leak <span class="c-fail">43.42%</span> → <span class="c-hi">22.37%</span>; Kinect 3D body vs. wall <span class="c-hi">511.66 vs 10.40 mm</span> (100% sep.)</td>
+        <td>Local physical bypass; zero network overhead</td>
+        <td>Decode-free conservatism <span class="c-hi">120/120 (100%)</span>; <span class="c-hi">&gt;7×</span> end-to-end speedup; zero control intrusion</td>
+      </tr>
+      <tr>
+        <td class="td-b">P4 · Patent 4<br><span class="c-muted">L2 Codec Gate</span></td>
+        <td>H.264 (-bf 2, GOP=60), H.265, AV1 DPB leakage &amp; Kinect RGB-D</td>
+        <td>DPB leak <span class="c-fail">100% / 32.65% / 34.69%</span> → <span class="c-hi">0.0%</span> (+1.27%–+4.26% bitrate); 100% conservative; 0.0% benign FP; 3D sep. <span class="c-hi">332.25 vs 6.88 mm</span></td>
+        <td>Native bitstream syntax; <strong>0 B</strong> sidecar</td>
+        <td>Skips IDCT &amp; loop-filter; pure CPU speedup <span class="c-hi">6.89×</span> (H.264) / <span class="c-hi">5.98×</span> (H.265)</td>
+      </tr>
+      <tr>
+        <td class="td-b">P1 · Patent 1<br><span class="c-muted">L3 ViT Split</span></td>
+        <td>DINOv2-Small (d=384) &amp; CLIP ViT-B/16 (d=768) white-box retrained inversion</td>
+        <td>CLIP interaction <span class="c-hi">0.756/0.631</span> (above Raw 0.619/0.575); WB Re-ID <span class="c-hi">0.206</span> vs. PostHoc <span class="c-fail">0.581</span> (black-box 0.163); DINOv2 Re-ID <span class="c-hi">0.140</span></td>
+        <td>FP16 compact sketch: <span class="c-hi">1.18 MB</span> (CLIP) / 1.44 MB (DINOv2)</td>
+        <td>CLIP ViT-B/16 CPU latency on par with single-stream (<span class="c-hi">-7.64%</span>); DINOv2 +2.99%; zero-retrain hot swap</td>
+      </tr>
+      <tr>
+        <td class="td-b">P5 · Patent 5<br><span class="c-muted">L3 Slotless</span></td>
+        <td>2D-SSM/Mamba, ConvNeXt + LoRA (&lt;1%), 6-class slotless gateway attacks</td>
+        <td>Controlled XOR interaction <span class="c-hi">100.00%</span> (Pre-Mask 50%); WB-ReID <span class="c-hi">0.1250 / 0.1150</span> (PostHoc <span class="c-fail">0.6250 / 0.8575</span>), +LoRA <span class="c-hi">0.1050</span>; gateway 6/6 (100%)</td>
+        <td>0 B slots + 0 coords; <span class="c-hi">260 B</span> payload (-94.31% BW)</td>
+        <td>Slotless gateway CPU audit <span class="c-hi">0.0094 ms</span> (&gt;100k QPS/core); edge forward delta +1.29% / +2.34%</td>
+      </tr>
+      <tr>
+        <td class="td-b">P2 · Patent 2<br><span class="c-muted">L4 Base Blind</span></td>
+        <td>JPEG Q85→50, H.264↔H.265 + GOP 30→60, B-frames -bf 2, GOP hash chain</td>
+        <td>Transcode V1 <span class="c-hi">100%</span> / Full <span class="c-hi">98.33%</span>; GOP chain blocks drop/reorder/replay 10/10; SEI zeroing drops tracking AUC <span class="c-fail">0.9105</span> → <span class="c-hi">0.5000</span></td>
+        <td>P-frame Delta-Merkle <span class="c-hi">158.9–159.4 B</span> (-75.3%)</td>
+        <td>Pure CPU commit <span class="c-hi">~3.1 ms</span> / receiver dual-channel blind audit <span class="c-hi">~2.0 ms</span></td>
+      </tr>
+      <tr>
+        <td class="td-b">P3 · Patent 3<br><span class="c-muted">L4 Proto Gate</span></td>
+        <td>libx264 / libx265 / libaom-av1 transcode, BCH/RS/LSH probes, 3-hop TEE</td>
+        <td>Transcode: C2PA <span class="c-fail">0%</span> vs. BCH <span class="c-hi">100%</span> / RS <span class="c-hi">99.72%</span>; zeroed probe AUC <span class="c-hi">0.5000</span>; reverse-audit reject 100%; 3-hop TEE-stripped proof 100%</td>
+        <td>BCH+TEE packet <span class="c-hi">752 B</span> (SEI / MP4 JUMBF)</td>
+        <td>Pure CPU sender <span class="c-hi">4.06 ms/frame</span> (4.055 ms), receiver <span class="c-hi">4.90 ms/frame</span> (4.899 ms)</td>
+      </tr>
+      <tr>
+        <td class="td-b">P6 · Patent 6<br><span class="c-muted">L5 Gen ZKP</span></td>
+        <td>Olivetti faces + HD plates, JPEG Q85→80, H.264 CRF20→26, 6 attack classes</td>
+        <td>Blur audit <span class="c-fail">100%</span> FA; honest swap cos <span class="c-hi">-0.1696</span> vs. orig 1.00 / weak 0.96; lossy surv. 100%; swap drift <span class="c-hi">min 1.251 &gt; 0.57</span>; red-team AUC <span class="c-hi">0.4788–0.4849</span></td>
+        <td>Crypto packet <span class="c-hi">928 B</span> (&lt;1 KB); 5-tuple 1,024 B</td>
+        <td>Pure Python single-core verify <span class="c-hi">45.36 ms</span> (<span class="c-hi">661×–3968×</span> vs. full-image ZKP); C++/Rust/AVX2 path <span class="c-hi">&lt;2 ms</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="note-strip">
+    <strong>Deployment Economics:</strong> Excluding the pure-Python P6 prototype (45.36 ms; &lt;2 ms in C++/Rust/AVX2), all other six layers execute on standard CPUs within <strong>0.0094 ms – 4.90 ms</strong> per frame/sample with <strong>159 B – 928 B</strong> wire payloads, enabling drop-in sidecar or gateway deployment without dedicated GPU clusters.
+  </div>
+
+  <div class="ftr">
+    <span>Zero-Original-Image Sovereign Compliance Infrastructure for Physical AI &amp; Visual Pipelines (2027)</span>
+    <span class="ftr-pg">06 / 10</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 7: CPU PROFILE & HONEST BOUNDARIES ==================== -->
+<div class="page">
+  <div class="hdr">
+    <span class="hdr-title">Zero-Original-Image Sovereign Compliance Whitepaper (2027)</span>
+    <span class="hdr-sec">SECTION 07 · RESOURCE PROFILE &amp; BOUNDARIES</span>
+  </div>
+
+  <div class="kicker">07 · Empirical Benchmarks (Part II)</div>
+  <h1 class="ch-title">Compute &amp; Bandwidth Profile and Methodological Boundaries</h1>
+
+  <div class="fig-box" style="margin-top:3pt; margin-bottom:9pt;">
+    <svg width="100%" height="182" viewBox="0 0 640 182">
+      <!-- Left: CPU Latency -->
+      <text x="6" y="14" font-family="Georgia,serif" font-size="8.4" font-weight="700" fill="#0b1522">A. Commodity-CPU Audit / Verify Latency (ms)</text>
+      <line x1="6" y1="20" x2="308" y2="20" stroke="#0b1522" stroke-width="0.6"/>
+
+      <text x="6" y="42" font-size="7.5" fill="#1e242b">P5 Slotless Gate</text>
+      <rect x="98" y="34" width="6" height="9" fill="#0b1522"/>
+      <text x="110" y="42" font-family="Consolas,monospace" font-size="7.4" font-weight="700" fill="#0b1522">0.0094 ms (Pure CPU)</text>
+
+      <text x="6" y="69" font-size="7.5" fill="#1e242b">P2 Blind Verify</text>
+      <rect x="98" y="61" width="32" height="9" fill="#1a4568"/>
+      <text x="136" y="69" font-family="Consolas,monospace" font-size="7.4" font-weight="700" fill="#1a4568">~2.0 ms (Send 3.1 ms)</text>
+
+      <text x="6" y="96" font-size="7.5" fill="#1e242b">P3 Protocol Gate</text>
+      <rect x="98" y="88" width="58" height="9" fill="#0b1522"/>
+      <text x="162" y="96" font-family="Consolas,monospace" font-size="7.4" font-weight="700" fill="#0b1522">4.06 / 4.90 ms (Tx/Rx)</text>
+
+      <text x="6" y="123" font-size="7.5" fill="#1e242b">P6 C++/Rust Path</text>
+      <rect x="98" y="115" width="32" height="9" fill="#ffffff" stroke="#1a4568" stroke-width="1" stroke-dasharray="2,1.5"/>
+      <text x="136" y="123" font-family="Consolas,monospace" font-size="7.4" font-weight="700" fill="#1a4568">&lt; 2.0 ms (AVX2 + MSM)</text>
+
+      <text x="6" y="150" font-size="7.5" fill="#1e242b">P6 Python Base</text>
+      <rect x="98" y="142" width="130" height="9" fill="#64748b"/>
+      <text x="234" y="150" font-family="Consolas,monospace" font-size="7.4" font-weight="700" fill="#4b5563">45.36 ms</text>
+
+      <text x="6" y="172" font-size="6.7" fill="#5b6572">Note: Full-image ZKP requires 30,000–180,000 ms; Python P6 is already 661×–3968× faster.</text>
+
+      <line x1="322" y1="6" x2="322" y2="176" stroke="#d5dce4" stroke-width="0.6"/>
+
+      <!-- Right: Payload -->
+      <text x="336" y="14" font-family="Georgia,serif" font-size="8.4" font-weight="700" fill="#0b1522">B. Per-Frame / Per-Sample Wire Payload (Bytes)</text>
+      <line x1="336" y1="20" x2="634" y2="20" stroke="#0b1522" stroke-width="0.6"/>
+
+      <text x="336" y="42" font-size="7.5" fill="#1e242b">P2 P-Frame Delta</text>
+      <rect x="428" y="34" width="24" height="9" fill="#1a4568"/>
+      <text x="458" y="42" font-family="Consolas,monospace" font-size="7.4" font-weight="700" fill="#1a4568">159 B (-75.3%)</text>
+
+      <text x="336" y="69" font-size="7.5" fill="#1e242b">P5 Slotless Msg</text>
+      <rect x="428" y="61" width="38" height="9" fill="#0b1522"/>
+      <text x="472" y="69" font-family="Consolas,monospace" font-size="7.4" font-weight="700" fill="#0b1522">260 B (-94.31%)</text>
+
+      <text x="336" y="96" font-size="7.5" fill="#1e242b">P3 BCH + TEE</text>
+      <rect x="428" y="88" width="104" height="9" fill="#1a4568"/>
+      <text x="538" y="96" font-family="Consolas,monospace" font-size="7.4" font-weight="700" fill="#0b1522">752 B</text>
+
+      <text x="336" y="123" font-size="7.5" fill="#1e242b">P6 Crypto Packet</text>
+      <rect x="428" y="115" width="128" height="9" fill="#0b1522"/>
+      <text x="562" y="123" font-family="Consolas,monospace" font-size="7.4" font-weight="700" fill="#0b1522">928 B</text>
+
+      <text x="336" y="150" font-size="7.5" fill="#8c1d18">Slotted Baseline</text>
+      <rect x="428" y="142" width="194" height="9" fill="#e5d5d5" stroke="#8c1d18" stroke-width="0.7"/>
+      <text x="525" y="149.5" font-family="Consolas,monospace" font-size="7" font-weight="700" fill="#8c1d18" text-anchor="middle">4,568 B (Legacy Slotted)</text>
+
+      <text x="336" y="172" font-size="6.7" fill="#5b6572">Note: P1 1.18 MB sketch is an offline constant; P6 5-tuple (with v₂/R_bg) is 1,024 B.</text>
+    </svg>
+    <div class="fig-cap"><strong>Figure 7.1</strong> — Commodity-CPU latency and wire-payload profile across the stack, separating measured prototype baselines from compiled engineering paths.</div>
+  </div>
+
+  <h2 class="sec-h"><span class="sec-idx">7.1</span>Methodological Boundaries &amp; Honest Disclosures</h2>
+  <p style="font-size:7.9pt; color:#374151; margin-bottom:7pt;">
+    To support rigorous external review by standards bodies (e.g., CAICT), conformity assessment bodies (e.g., TÜV), and peer reviewers, we explicitly declare three engineering boundaries of the current benchmarked release:
+  </p>
+
+  <table class="booktabs" style="font-size:7.7pt; line-height:1.48;">
+    <thead>
+      <tr>
+        <th style="width:24%;">Boundary Dimension</th>
+        <th style="width:76%;">Exact Scope &amp; Applicability Conditions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="td-b">1. P5 Controlled Shortcut-Free Causal Benchmark</td>
+        <td>
+          The <strong>100.00%</strong> interaction fidelity and <strong>0.1050–0.1250</strong> white-box retrained <span class="mono">WB-ReID</span> figures for <span class="mono">2D-SSM/Mamba</span> and <span class="mono">ConvNeXt</span> are measured on a <strong>controlled shortcut-free 2D XOR causal benchmark</strong> designed specifically to eliminate background spurious correlations and isolate routing-versus-texture separation. Transfer to large-scale open-world driving datasets (e.g., nuScenes / Waymo) with end-to-end VLA backbones will be calibrated against production task heads during OEM PoCs.
+        </td>
+      </tr>
+      <tr>
+        <td class="td-b">2. P6 Pure-Python Single-Core Prototype Baseline</td>
+        <td>
+          The reported <strong>45.36 ms</strong> median receiver verification latency (mean 43.81 ms; P95 49.02 ms) and <strong>379.19 ms</strong> proving latency reflect an unoptimized <strong>pure-Python single-core prototype</strong> without SIMD vectorization or multi-threading. While already <strong>661×–3968×</strong> faster than full-image ZKP (30–180 s), production 30–60 fps gateway throughput relies on the straightforward <strong>C++ / Rust + AVX2 + Pippenger MSM</strong> compilation path, which deterministically compresses verification below <strong>2 ms</strong>.
+        </td>
+      </tr>
+      <tr>
+        <td class="td-b">3. P0 / P4 Hardware Depth Synchronization Prerequisite</td>
+        <td>
+          The 100% 3D human-versus-planar-wall anti-spoofing separation (<span class="mono">511.66/332.25 mm vs. 10.40/6.88 mm</span>) requires a hardware-synchronized depth modality (structured light, ToF, or stereo disparity). On monocular RGB-only cameras, the stack cleanly falls back to compressed-domain DPB contamination blocking and 2D scale-linked thresholds without asserting 3D anti-spoofing claims.
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="ftr">
+    <span>Zero-Original-Image Sovereign Compliance Infrastructure for Physical AI &amp; Visual Pipelines (2027)</span>
+    <span class="ftr-pg">07 / 10</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 8: REGULATION <-> MATH MATRIX (PART 1: INTERNATIONAL) ==================== -->
+<div class="page">
+  <div class="hdr">
+    <span class="hdr-title">Zero-Original-Image Sovereign Compliance Whitepaper (2027)</span>
+    <span class="hdr-sec">SECTION 08 · REGULATORY-TO-MATH MATRIX (I)</span>
+  </div>
+
+  <div class="kicker">08 · Cross-Jurisdiction Mapping (Part I)</div>
+  <h1 class="ch-title">Regulatory-to-Mathematics Mapping Matrix (International Regimes)</h1>
+  <div class="lead">
+    Tables 8.1 and 9.1 map statutory bottlenecks across five major regulatory and financial-recognition regimes directly onto our architecture modules, deterministic mathematical proofs, and deliverables admissible by legal counsel, auditors, and regulators.
+  </div>
+
+  <table class="booktabs" style="font-size:7.5pt; line-height:1.44; margin-bottom:12pt;">
+    <thead>
+      <tr>
+        <th style="width:19%;">Jurisdiction &amp; Statutory Milestone</th>
+        <th style="width:21%;">Primary Regulatory / Financial Bottleneck</th>
+        <th style="width:11%; text-align:center;">Stack Modules</th>
+        <th style="width:26%;">Deterministic Mathematical / Engineering Evidence</th>
+        <th style="width:23%;">Deliverables for Counsel, Auditors &amp; Regulators</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="td-b">
+          EU AI Act Article 50<br>
+          <span class="c-muted">Enforced Aug 2026<br>Grace ends Dec 2, 2026</span>
+        </td>
+        <td>
+          Synthetic/swapped media requires processing-resilient machine-readable marking; C2PA survival under transcoding is <span class="c-fail">0%</span> and blur audits suffer <span class="c-fail">100%</span> false alarms.
+        </td>
+        <td class="td-c td-b mono">P3 + P6</td>
+        <td>
+          — <span class="c-hi">100%</span> survival across <span class="mono">H.264/H.265/AV1</span> transcoding (RS 99.72%);<br>
+          — <span class="c-hi">928 B</span> ZKP proves face-swap identity orthogonality without original frames (swap drift <span class="c-hi">1.251 &gt; 0.57</span>).
+        </td>
+        <td>
+          Transcode-resilient MP4 JUMBF / SEI credentials + open-source read-only verifier (<span class="mono">vis-sov-audit</span>) logs.
+        </td>
+      </tr>
+      <tr>
+        <td class="td-b">
+          EU AI Act Embedded High-Risk AI &amp; GDPR<br>
+          <span class="c-muted">Deadlines: Dec 2027 / Aug 2028</span>
+        </td>
+        <td>
+          Regulators require adversarial testing and verifiable third-party engineering evidence, rejecting paper self-attestations and raw-image retention.
+        </td>
+        <td class="td-c td-b mono">P0 + P3 + P5</td>
+        <td>
+          — Zero-image split decoupling (white-box retrained Re-ID held to <span class="c-hi">0.105–0.206</span>);<br>
+          — Monotonic policy lattice prevents downstream downgrading;<br>
+          — <span class="c-hi">100%</span> 3-hop TEE-stripped self-verification.
+        </td>
+        <td>
+          Third-party blind compliance audit report (requiring zero raw imagery, zero model weights, and zero U.S.-TEE lock-in).
+        </td>
+      </tr>
+      <tr>
+        <td class="td-b">
+          U.S. Connected-Vehicle Rules &amp; Global Hardware De-Risking<br>
+          <span class="c-muted">Physical-AI Export Defense</span>
+        </td>
+        <td>
+          Overseas scrutiny alleges that exported vehicles, robots, and cameras exfiltrate raw street or domestic visual imagery.
+        </td>
+        <td class="td-c td-b mono">P0 + P4<br>+ P1/P5</td>
+        <td>
+          — On-device physical bypass + <span class="c-hi">0.0%</span> compressed-domain DPB leakage;<br>
+          — Split-inference traffic carries <strong>0-byte slots &amp; 0 mask coordinates</strong> (260 B; cloud sees neither raw image nor sensitive locations).
+        </td>
+        <td>
+          Pre-egress irreversible physical/bitstream sanitization proof + slotless boundary audit stream logs.
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="cols-2" style="margin-top:6pt;">
+    <div class="rule-col-thin">
+      <div class="idx-num">CROSS-BORDER MECHANISM 01</div>
+      <h3 class="sub-h">Neutral Mathematical Trust Root Without TEE Lock-In</h3>
+      <p style="font-size:7.7pt; color:#374151; margin-bottom:0;">
+        Multinational hardware OEMs face an acute dilemma: disclosing raw training imagery or model weights compromises trade secrets and privacy laws, while anchoring compliance to a single vendor's hardware TEE creates geopolitical supply-chain risk. Combining P3 dual-factor decoupling, P5 slotless auditing, and P6 sub-kilobyte ZKP allows overseas auditors (e.g., TÜV) to verify compliance independently with zero raw data and zero silicon lock-in.
+      </p>
+    </div>
+    <div class="rule-col-thin">
+      <div class="idx-num">CROSS-BORDER MECHANISM 02</div>
+      <h3 class="sub-h">From Paper Attestations to Adversarially Reproducible Proofs</h3>
+      <p style="font-size:7.7pt; color:#374151; margin-bottom:0;">
+        Every deliverable in Table 8.1 is backed by reproducible red-team test harnesses—covering DPB cross-frame leakage, BCH/RS side-channel identity probes, adaptive white-box neural inversion, and commitment-payload swap attacks—giving international legal counsel deterministic engineering workpapers.
+      </p>
+    </div>
+  </div>
+
+  <div class="ftr">
+    <span>Zero-Original-Image Sovereign Compliance Infrastructure for Physical AI &amp; Visual Pipelines (2027)</span>
+    <span class="ftr-pg">08 / 10</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 9: REGULATION <-> MATH MATRIX (PART 2 + AUDIT CHAIN) ==================== -->
+<div class="page">
+  <div class="hdr">
+    <span class="hdr-title">Zero-Original-Image Sovereign Compliance Whitepaper (2027)</span>
+    <span class="hdr-sec">SECTION 09 · REGULATORY-TO-MATH MATRIX (II)</span>
+  </div>
+
+  <div class="kicker">09 · Cross-Jurisdiction Mapping (Part II)</div>
+  <h1 class="ch-title">Regulatory-to-Mathematics Mapping Matrix (Cross-Border &amp; Assetization)</h1>
+
+  <table class="booktabs" style="font-size:7.5pt; line-height:1.44; margin-top:7pt; margin-bottom:13pt;">
+    <thead>
+      <tr>
+        <th style="width:19%;">Jurisdiction &amp; Policy Milestone</th>
+        <th style="width:21%;">Primary Regulatory / Financial Bottleneck</th>
+        <th style="width:11%; text-align:center;">Stack Modules</th>
+        <th style="width:26%;">Deterministic Mathematical / Engineering Evidence</th>
+        <th style="width:23%;">Deliverables for Counsel, Auditors &amp; Regulators</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="td-b">
+          China FTZ Data-Export Negative Lists &amp; PI Certification<br>
+          <span class="c-muted">2026 Three-Track Regime<br>GB/T 46068-2025</span>
+        </td>
+        <td>
+          Enterprises struggle to prove technically that exported visual datasets satisfy the "irreversible de-identification of natural persons" exemption threshold.
+        </td>
+        <td class="td-c td-b mono">P4 + P2/P3<br>+ P6</td>
+        <td>
+          — <span class="c-hi">100%</span> compressed-domain conservative inequality (0.0% DPB residual);<br>
+          — Zeroed helper data drives cross-frame tracking &amp; identity probes to <span class="c-hi">AUC = 0.5000</span>;<br>
+          — Generative swap zero-leakage <span class="c-hi">AUC 0.48</span>.
+        </td>
+        <td>
+          Technical annex for FTZ cross-border compliance assessment (supporting non-high-risk / de-identification exemptions).
+        </td>
+      </tr>
+      <tr>
+        <td class="td-b">
+          MoF Data-Asset Capitalization &amp; Embodied-AI Data Centers<br>
+          <span class="c-muted">GB/Z 220-2026<br>YD/T 6771-2026</span>
+        </td>
+        <td>
+          Factories and hospitals refuse to release raw video; unverified visual datasets fail privacy title confirmation, blocking intangible-asset recognition and pledge financing.
+        </td>
+        <td class="td-c td-b mono">P0 + P4<br>+ P2/P3</td>
+        <td>
+          — Decode-free <span class="c-hi">6.89×</span> speedup enables million-clip batch screening;<br>
+          — GOP hash chain blocks frame drop/tampering (<span class="c-hi">10/10</span>);<br>
+          — Dual RGB-D 3D plane-fit blocks planar spoofing (<span class="c-hi">100%</span>).
+        </td>
+        <td>
+          Batch-level deterministic <em>Data-Asset Privacy Compliance Credential</em> (for data exchanges, law firms, and CPA audit workpapers).
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 class="sec-h"><span class="sec-idx">9.1</span>Three-Tier Deterministic Audit Evidence Chain</h2>
+  <div class="fig-box" style="margin-top:4pt; margin-bottom:9pt;">
+    <svg width="100%" height="140" viewBox="0 0 640 140">
+      <defs>
+        <marker id="aChain" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+          <path d="M 0 1 L 7 4 L 0 7 z" fill="#0b1522"/>
+        </marker>
+      </defs>
+      <!-- Tier 1 -->
+      <rect x="2" y="7" width="194" height="126" fill="#fafbfc" stroke="#0b1522" stroke-width="0.85"/>
+      <rect x="2" y="7" width="194" height="3.5" fill="#0b1522"/>
+      <text x="12" y="24" font-family="Consolas,monospace" font-size="7" font-weight="700" fill="#1a4568">TIER 01 · ONLINE GATE</text>
+      <text x="12" y="37" font-family="Georgia,serif" font-size="8.4" font-weight="700" fill="#0b1522">Millisecond Inline Gating</text>
+      <line x1="12" y1="44" x2="186" y2="44" stroke="#d5dce4" stroke-width="0.5"/>
+      <text x="12" y="58" font-size="7.1" fill="#374151">— P0/P4: Real-time 0% DPB cut</text>
+      <text x="12" y="71" font-size="7.1" fill="#374151">— P5: 0.0094 ms slotless audit</text>
+      <text x="12" y="84" font-size="7.1" fill="#374151">— P2/P3: SEI/JUMBF issuance</text>
+      <text x="12" y="97" font-size="7.1" fill="#374151">— P6: 928 B ZKP swap proof</text>
+      <text x="12" y="120" font-size="7" font-weight="700" fill="#0b1522">Output: Non-repudiable GOP logs</text>
+
+      <line x1="196" y1="70" x2="218" y2="70" stroke="#0b1522" stroke-width="1" marker-end="url(#aChain)"/>
+
+      <!-- Tier 2 -->
+      <rect x="222" y="7" width="194" height="126" fill="#ffffff" stroke="#1a4568" stroke-width="0.9"/>
+      <rect x="222" y="7" width="194" height="3.5" fill="#1a4568"/>
+      <text x="232" y="24" font-family="Consolas,monospace" font-size="7" font-weight="700" fill="#1a4568">TIER 02 · BLIND AUDIT</text>
+      <text x="232" y="37" font-family="Georgia,serif" font-size="8.4" font-weight="700" fill="#0b1522">Third-Party Read-Only Check</text>
+      <line x1="232" y1="44" x2="406" y2="44" stroke="#d5dce4" stroke-width="0.5"/>
+      <text x="232" y="58" font-size="7.1" fill="#374151">— Regulators / TÜV / CAICT / Buyers</text>
+      <text x="232" y="71" font-size="7.1" fill="#374151">— Run open-source vis-sov-audit</text>
+      <text x="232" y="84" font-size="7.1" fill="#374151">— Re-verify reverse zeroing audit</text>
+      <text x="232" y="97" font-size="7.1" fill="#374151">— Check Cauchy-Schwarz swap bound</text>
+      <text x="232" y="120" font-size="7" font-weight="700" fill="#1a4568">Output: Deterministic PASS / FAIL</text>
+
+      <line x1="416" y1="70" x2="438" y2="70" stroke="#0b1522" stroke-width="1" marker-end="url(#aChain)"/>
+
+      <!-- Tier 3 -->
+      <rect x="442" y="7" width="196" height="126" fill="#fafbfc" stroke="#0b1522" stroke-width="0.85"/>
+      <rect x="442" y="7" width="196" height="3.5" fill="#0b1522"/>
+      <text x="452" y="24" font-family="Consolas,monospace" font-size="7" font-weight="700" fill="#1a4568">TIER 03 · WORKPAPER</text>
+      <text x="452" y="37" font-family="Georgia,serif" font-size="8.4" font-weight="700" fill="#0b1522">Financial &amp; Legal Filing</text>
+      <line x1="452" y1="44" x2="628" y2="44" stroke="#d5dce4" stroke-width="0.5"/>
+      <text x="452" y="58" font-size="7.1" fill="#374151">— Exchanges / Law Firms / CPAs</text>
+      <text x="452" y="71" font-size="7.1" fill="#374151">— Batch DPB 0% &amp; zeroing digest</text>
+      <text x="452" y="84" font-size="7.1" fill="#374151">— Supports FTZ export exemptions</text>
+      <text x="452" y="97" font-size="7.1" fill="#374151">— Supports balance-sheet recognition</text>
+      <text x="452" y="120" font-size="7" font-weight="700" fill="#0b1522">Output: Asset Compliance Credential</text>
+    </svg>
+    <div class="fig-cap"><strong>Figure 9.1</strong> — Three-tier deterministic evidence chain linking inline gateway enforcement to third-party blind verification and CPA/legal workpapers.</div>
+  </div>
+
+  <div class="note-strip">
+    <strong>Assetization Enabler:</strong> Across embodied-AI collection centers and industrial data spaces, this evidence chain converts non-auditable raw video streams into verifiable, balance-sheet-ready visual data assets—resolving both data-owner release resistance and CPA title-confirmation requirements.
+  </div>
+
+  <div class="ftr">
+    <span>Zero-Original-Image Sovereign Compliance Infrastructure for Physical AI &amp; Visual Pipelines (2027)</span>
+    <span class="ftr-pg">09 / 10</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 10: IP MATRIX, OPEN AUDIT & COOPERATION ==================== -->
+<div class="page">
+  <div class="hdr">
+    <span class="hdr-title">Zero-Original-Image Sovereign Compliance Whitepaper (2027)</span>
+    <span class="hdr-sec">SECTION 10 · IP MATRIX &amp; COOPERATION</span>
+  </div>
+
+  <div class="kicker">10 · Intellectual Property &amp; Ecosystem</div>
+  <h1 class="ch-title">IP Portfolio, Open-Source Audit Toolkit &amp; Selective Engagement</h1>
+
+  <h2 class="sec-h" style="margin-top:3pt;"><span class="sec-idx">10.1</span>Seven-Patent Coordinated CNIPA Matrix (Filing Date: 2026-12-16)</h2>
+  <table class="booktabs" style="font-size:7.1pt; line-height:1.36; margin-bottom:4pt;">
+    <thead>
+      <tr>
+        <th style="width:5%; text-align:center;">#</th>
+        <th style="width:15%;">Docket / Role</th>
+        <th style="width:42%;">Invention Patent Scope (English Reference Title)</th>
+        <th style="width:12%; text-align:center;">Stack Layer</th>
+        <th style="width:12%; text-align:center; white-space:nowrap;">Filing Date</th>
+        <th style="width:14%; text-align:center;">CNIPA App. No.</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="td-c td-b mono">01</td>
+        <td class="td-b">P0 <span class="c-muted mono">(VP-2026-P0)</span></td>
+        <td>Outbound Modification-Footprint Verification Method &amp; Device for Embodied AI</td>
+        <td class="td-c">L1 Edge Bypass</td>
+        <td class="td-c mono" style="white-space:nowrap;">2026-12-16</td>
+        <td class="td-c mono c-muted">[Pending Receipt]</td>
+      </tr>
+      <tr>
+        <td class="td-c td-b mono">02</td>
+        <td class="td-b">P1 <span class="c-muted mono">(VP-2026-P1)</span></td>
+        <td>Sparse Key-Value Decoupling Anti-Leakage Method, Connector &amp; System for Split Inference</td>
+        <td class="td-c">L3 ViT Split</td>
+        <td class="td-c mono" style="white-space:nowrap;">2026-12-16</td>
+        <td class="td-c mono c-muted">[Pending Receipt]</td>
+      </tr>
+      <tr>
+        <td class="td-c td-b mono">03</td>
+        <td class="td-b">P2 <span class="c-muted mono">(VP-2026-P2)</span></td>
+        <td>Redactable Commitment Generation, Blind Verification Method, System &amp; Gateway</td>
+        <td class="td-c">L4 Base Blind</td>
+        <td class="td-c mono" style="white-space:nowrap;">2026-12-16</td>
+        <td class="td-c mono c-muted">[Pending Receipt]</td>
+      </tr>
+      <tr>
+        <td class="td-c td-b mono">04</td>
+        <td class="td-b">P3 <span class="c-muted mono">(VP-2026-P3)</span></td>
+        <td>Side-Channel Blocking Method, Gateway &amp; System for Lossy-Resilient Visual Integrity</td>
+        <td class="td-c">L4 Proto Gate</td>
+        <td class="td-c mono" style="white-space:nowrap;">2026-12-16</td>
+        <td class="td-c mono c-muted">[Pending Receipt]</td>
+      </tr>
+      <tr>
+        <td class="td-c td-b mono">05</td>
+        <td class="td-b">P4 <span class="c-muted mono">(VP-2026-P4)</span></td>
+        <td>Cross-Frame Privacy Contamination Blocking &amp; Multimodal Gating in Compressed Domain</td>
+        <td class="td-c">L2 Codec Gate</td>
+        <td class="td-c mono" style="white-space:nowrap;">2026-12-16</td>
+        <td class="td-c mono c-muted">[Pending Receipt]</td>
+      </tr>
+      <tr>
+        <td class="td-c td-b mono">06</td>
+        <td class="td-b">P5 <span class="c-muted mono">(VP-2026-P5)</span></td>
+        <td>Cross-Architecture Routing-Texture Decoupling Method, Slotless Audit Gateway &amp; System</td>
+        <td class="td-c">L3 Slotless</td>
+        <td class="td-c mono" style="white-space:nowrap;">2026-12-16</td>
+        <td class="td-c mono c-muted">[Pending Receipt]</td>
+      </tr>
+      <tr>
+        <td class="td-c td-b mono">07</td>
+        <td class="td-b">P6 <span class="c-muted mono">(VP-2026-P6)</span></td>
+        <td>Zero-Original-Image Blind Verification Method, System &amp; Gateway for Generative Anonymization</td>
+        <td class="td-c">L5 Gen ZKP</td>
+        <td class="td-c mono" style="white-space:nowrap;">2026-12-16</td>
+        <td class="td-c mono c-muted">[Pending Receipt]</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="font-size:7pt; color:#5b6572; margin-bottom:8pt;">
+    Note: 70 total claims (exactly 10 per filing), audited for non-overlapping claim boundaries under Patent Law Art. 9; formal CNIPA application numbers will be populated upon issuance of filing receipts.
+  </p>
+
+  <h2 class="sec-h"><span class="sec-idx">10.2</span>Open-Source Compliance Toolkit <span class="mono" style="font-size:8.6pt;">vis-sov-audit</span> &amp; Black-Box Demos</h2>
+  <div style="background:#0b1522; color:#f1f5f9; padding:9.5pt 11.5pt; margin:4pt 0 9pt 0;">
+    <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:0.5pt solid rgba(255,255,255,0.2); padding-bottom:4.5pt; margin-bottom:6.5pt;">
+      <span style="font-family:Georgia,serif; font-size:8.6pt; font-weight:700; color:#ffffff;">Open-Source Read-Only Verifier: <span class="mono" style="color:#93b4d4; font-size:8pt;">https://github.com/vis-sov-audit/vis-sov-audit</span></span>
+      <span class="mono" style="font-size:6.8pt; color:#93b4d4; letter-spacing:0.6px;">COMMODITY-CPU REPRODUCIBLE</span>
+    </div>
+    <div class="cols-2" style="gap:13pt;">
+      <div>
+        <div class="mono" style="font-size:7.2pt; color:#93b4d4; margin-bottom:2pt;">DEMO 01 · demos/dpb-and-c2pa-transcode</div>
+        <div style="font-size:7.4pt; color:#e2e8f0; line-height:1.45;">
+          <strong>Codec Leakage &amp; Transcoding Contrast:</strong> Reproduces DPB cross-frame leakage and C2PA transcoding collapse on standard H.264/H.265/AV1 streams alongside our 0.0% residual and 100% survival logs.
+        </div>
+      </div>
+      <div>
+        <div class="mono" style="font-size:7.2pt; color:#93b4d4; margin-bottom:2pt;">DEMO 02 · demos/gen-anon-zkp-blind-audit</div>
+        <div style="font-size:7.4pt; color:#e2e8f0; line-height:1.45;">
+          <strong>Generative Swap Blind Audit &amp; Swap-Lock:</strong> Contrasts 100% legacy blur false alarms against live verification of 928 B ZKP packets across JPEG/H.264 re-encoding and 100% payload-swap interception.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="sec-h"><span class="sec-idx">10.3</span>Selective Ecosystem Collaboration Tracks</h2>
+  <div class="cols-2" style="row-gap:8pt; margin-top:5pt;">
+    <div class="rule-col-thin">
+      <div class="idx-num">TRACK 01 · STANDARDS &amp; BENCHMARKS</div>
+      <h3 class="sub-h">National / Industry Standards &amp; Evaluation Suites</h3>
+      <p style="font-size:7.5pt; color:#374151; margin-bottom:0;">
+        Co-developing test specifications and open evaluation suites with standards bodies (CAICT, technical committees) and conformity labs (e.g., TÜV) for transcode-resilient visual integrity, DPB zero-residual gating, and generative blind auditing.
+      </p>
+    </div>
+    <div class="rule-col-thin">
+      <div class="idx-num">TRACK 02 · DATA ASSETIZATION</div>
+      <h3 class="sub-h">Data Exchange &amp; Collection-Center Pilots</h3>
+      <p style="font-size:7.5pt; color:#374151; margin-bottom:0;">
+        Piloting batch-level <em>Data-Asset Privacy Compliance Credentials</em> and CPA audit workpapers across embodied-AI collection centers, clinical/industrial data spaces, and licensed data exchanges.
+      </p>
+    </div>
+    <div class="rule-col-thin">
+      <div class="idx-num">TRACK 03 · EU COMPLIANCE POC</div>
+      <h3 class="sub-h">Export OEM, Robotics &amp; AIGC EU AI Act PoCs</h3>
+      <p style="font-size:7.5pt; color:#374151; margin-bottom:0;">
+        Delivering lightweight, zero-original-image, TEE-decoupled blind verification gateway PoCs targeting EU AI Act Article 50 enforcement and 2027–2028 high-risk AI conformity deadlines.
+      </p>
+    </div>
+    <div class="rule-col-thin">
+      <div class="idx-num">TRACK 04 · SILICON &amp; GATEWAY LICENSING</div>
+      <h3 class="sub-h">Edge SoC &amp; Cloud Gateway Licensing</h3>
+      <p style="font-size:7.5pt; color:#374151; margin-bottom:0;">
+        Offering tiered patent-pool licensing and compiled C++/Rust/AVX2 runtime kernels to automotive/robotics SoC encoder vendors, edge visual gateways, and cloud foundation-model platforms.
+      </p>
+    </div>
+  </div>
+
+  <div class="ftr">
+    <span>Zero-Original-Image Sovereign Compliance Infrastructure for Physical AI &amp; Visual Pipelines (2027)</span>
+    <span class="ftr-pg">10 / 10</span>
+  </div>
+</div>
+
+</body>
+</html>

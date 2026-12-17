@@ -1,0 +1,1635 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>面向物理 AI 与视觉基础设施的零原图主权合规底座技术白皮书（2027）</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  html, body {
+    width: 210mm;
+    background: #ffffff;
+    color: #1e242b;
+    font-family: "Noto Sans SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+    font-weight: 400;
+    font-size: 8.8pt;
+    line-height: 1.56;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .serif {
+    font-family: "Noto Serif SC", "Georgia", "STZhongsong", serif;
+  }
+  .mono {
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+    font-size: 8pt;
+  }
+  .num {
+    font-variant-numeric: tabular-nums;
+    font-family: "Ubuntu Sans Mono", "Consolas", "Noto Sans SC", monospace;
+  }
+
+  /* Page container */
+  .page {
+    width: 210mm;
+    height: 297mm;
+    padding: 16mm 18mm 15mm 18mm;
+    position: relative;
+    page-break-after: always;
+    break-after: page;
+    overflow: hidden;
+    background: #ffffff;
+  }
+  .page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+  .page-cover {
+    padding: 0;
+  }
+
+  /* Running Header & Footer — ultra-restrained editorial style */
+  .hdr {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 0.6pt solid #0b1522;
+    padding-bottom: 4.5pt;
+    margin-bottom: 13pt;
+    font-size: 7pt;
+    color: #5b6572;
+    letter-spacing: 0.4px;
+  }
+  .hdr-title {
+    color: #0b1522;
+    font-weight: 500;
+  }
+  .hdr-sec {
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.9px;
+    color: #5b6572;
+  }
+  .ftr {
+    position: absolute;
+    bottom: 10mm;
+    left: 18mm;
+    right: 18mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-top: 0.45pt solid #cbd5e1;
+    padding-top: 4.5pt;
+    font-size: 7pt;
+    color: #64748b;
+  }
+  .ftr-pg {
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+    color: #0b1522;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+  }
+
+  /* Editorial Headings */
+  .kicker {
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+    font-size: 7.2pt;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: #1a4568;
+    margin-bottom: 3pt;
+  }
+  h1.ch-title {
+    font-family: "Noto Serif SC", "Georgia", serif;
+    font-size: 16.5pt;
+    font-weight: 700;
+    color: #0b1522;
+    line-height: 1.28;
+    letter-spacing: 0.2px;
+    margin-bottom: 7pt;
+  }
+  .lead {
+    font-size: 8.6pt;
+    color: #374151;
+    line-height: 1.58;
+    padding-bottom: 9pt;
+    margin-bottom: 11pt;
+    border-bottom: 0.45pt solid #d5dce4;
+  }
+  h2.sec-h {
+    font-family: "Noto Serif SC", "Georgia", serif;
+    font-size: 10.6pt;
+    font-weight: 700;
+    color: #0b1522;
+    margin: 10pt 0 5.5pt 0;
+    padding-bottom: 2.5pt;
+    border-bottom: 0.5pt solid #d5dce4;
+    display: flex;
+    align-items: baseline;
+    gap: 7pt;
+  }
+  h2.sec-h .sec-idx {
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+    font-size: 8.5pt;
+    color: #1a4568;
+    font-weight: 600;
+  }
+  h3.sub-h {
+    font-size: 8.9pt;
+    font-weight: 700;
+    color: #0b1522;
+    margin-bottom: 3pt;
+  }
+  p {
+    margin-bottom: 5pt;
+    text-align: justify;
+  }
+
+  /* Hairline Editorial Grids (NO rounded pastel cards!) */
+  .cols-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14pt;
+  }
+  .cols-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15pt;
+  }
+  .cols-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 11pt;
+  }
+  .rule-col {
+    border-top: 1.2pt solid #0b1522;
+    padding-top: 7pt;
+  }
+  .rule-col-thin {
+    border-top: 0.6pt solid #94a3b8;
+    padding-top: 6.5pt;
+  }
+  .idx-num {
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+    font-size: 7.4pt;
+    color: #1a4568;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    margin-bottom: 2.5pt;
+  }
+
+  /* Booktabs Academic Tables (NO vertical borders, NO solid black header bars!) */
+  table.booktabs {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 7.6pt;
+    line-height: 1.44;
+    margin: 4pt 0 9pt 0;
+    border-top: 1.35pt solid #0b1522;
+    border-bottom: 1.35pt solid #0b1522;
+  }
+  table.booktabs thead th {
+    background: #f6f7f9;
+    color: #0b1522;
+    font-weight: 700;
+    text-align: left;
+    padding: 5.5pt 5.5pt;
+    border-bottom: 0.75pt solid #0b1522;
+    vertical-align: bottom;
+  }
+  table.booktabs tbody td {
+    padding: 5pt 5.5pt;
+    border-bottom: 0.4pt solid #dfe5ec;
+    vertical-align: top;
+    color: #1e242b;
+  }
+  table.booktabs tbody tr:last-child td {
+    border-bottom: none;
+  }
+  .c-hi {
+    color: #1a4568;
+    font-weight: 700;
+    font-family: "Ubuntu Sans Mono", "Consolas", "Noto Sans SC", monospace;
+  }
+  .c-fail {
+    color: #8c1d18;
+    font-weight: 700;
+    font-family: "Ubuntu Sans Mono", "Consolas", "Noto Sans SC", monospace;
+  }
+  .c-muted {
+    color: #5b6572;
+    font-size: 7.2pt;
+  }
+  .td-c { text-align: center; }
+  .td-b { font-weight: 600; color: #0b1522; }
+
+  /* Subtle editorial note block (no thick blue left bars or yellow boxes) */
+  .note-strip {
+    background: #f6f7f9;
+    border-top: 0.6pt solid #0b1522;
+    border-bottom: 0.4pt solid #cbd5e1;
+    padding: 7.5pt 10pt;
+    font-size: 8pt;
+    color: #334155;
+    line-height: 1.54;
+    margin-top: 7pt;
+  }
+  .note-strip strong {
+    color: #0b1522;
+  }
+
+  /* Figure container */
+  .fig-box {
+    border-top: 0.7pt solid #0b1522;
+    border-bottom: 0.7pt solid #cbd5e1;
+    padding: 7pt 0 6pt 0;
+    margin: 7pt 0 9pt 0;
+    background: #ffffff;
+  }
+  .fig-cap {
+    font-size: 7.5pt;
+    color: #4b5563;
+    margin-top: 4pt;
+    line-height: 1.4;
+  }
+  .fig-cap strong {
+    color: #0b1522;
+    font-family: "Noto Serif SC", serif;
+  }
+
+  /* Lists */
+  ul.ed-list {
+    list-style: none;
+    margin: 2pt 0 5pt 0;
+  }
+  ul.ed-list li {
+    position: relative;
+    padding-left: 9pt;
+    margin-bottom: 4pt;
+    font-size: 8.1pt;
+    line-height: 1.52;
+    text-align: justify;
+  }
+  ul.ed-list li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: #1a4568;
+    font-weight: 700;
+  }
+  .math {
+    font-family: "Cambria Math", "Georgia", serif;
+    font-style: italic;
+    color: #0b1522;
+  }
+
+  /* Cover-specific Swiss editorial styling */
+  .cover-top-rule {
+    height: 4.5mm;
+    background: #0b1522;
+    width: 100%;
+  }
+  .cover-hero {
+    padding: 16mm 18mm 10mm 18mm;
+    position: relative;
+    border-bottom: 0.8pt solid #0b1522;
+  }
+  .cover-eyebrow {
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+    font-size: 7.6pt;
+    letter-spacing: 2px;
+    color: #1a4568;
+    text-transform: uppercase;
+    margin-bottom: 10pt;
+  }
+  .cover-h1 {
+    font-family: "Noto Serif SC", "Georgia", serif;
+    font-size: 22.5pt;
+    font-weight: 700;
+    line-height: 1.32;
+    color: #0b1522;
+    letter-spacing: 0.3px;
+    margin-bottom: 8pt;
+    max-width: 148mm;
+  }
+  .cover-sub {
+    font-family: "Georgia", serif;
+    font-style: italic;
+    font-size: 10pt;
+    color: #4b5563;
+    margin-bottom: 14pt;
+    max-width: 148mm;
+  }
+  .cover-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10pt;
+    border-top: 0.5pt solid #cbd5e1;
+    padding-top: 8pt;
+    font-size: 7.4pt;
+  }
+  .cover-meta-grid .m-k {
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+    font-size: 6.7pt;
+    letter-spacing: 0.9px;
+    color: #64748b;
+    text-transform: uppercase;
+    margin-bottom: 2pt;
+  }
+  .cover-meta-grid .m-v {
+    color: #0b1522;
+    font-weight: 600;
+  }
+  .cover-main {
+    padding: 10mm 18mm 14mm 18mm;
+  }
+  .thesis-band {
+    background: #0b1522;
+    color: #f1f5f9;
+    padding: 12pt 14pt;
+    margin: 10pt 0 12pt 0;
+  }
+  .thesis-band .t-label {
+    font-family: "Ubuntu Sans Mono", "Consolas", monospace;
+    font-size: 7pt;
+    letter-spacing: 1.6px;
+    color: #93b4d4;
+    text-transform: uppercase;
+    margin-bottom: 4pt;
+  }
+  .thesis-band .t-text {
+    font-family: "Noto Serif SC", "Georgia", serif;
+    font-size: 10.2pt;
+    line-height: 1.58;
+    color: #ffffff;
+    font-weight: 500;
+  }
+  .stat-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12pt;
+    border-top: 0.7pt solid #0b1522;
+    border-bottom: 0.7pt solid #0b1522;
+    padding: 9pt 0;
+    margin-bottom: 10pt;
+  }
+  .stat-item .s-num {
+    font-family: "Noto Serif SC", "Georgia", serif;
+    font-size: 15.5pt;
+    font-weight: 700;
+    color: #0b1522;
+    line-height: 1.15;
+    margin-bottom: 3pt;
+  }
+  .stat-item .s-desc {
+    font-size: 7.3pt;
+    color: #4b5563;
+    line-height: 1.42;
+  }
+</style>
+</head>
+<body>
+
+<!-- ==================== PAGE 1: COVER & EXECUTIVE SUMMARY ==================== -->
+<div class="page page-cover">
+  <div class="cover-top-rule"></div>
+  <div class="cover-hero">
+    <!-- Ultra-restrained architectural blueprint vector accent -->
+    <svg style="position:absolute; right:16mm; top:14mm;" width="118" height="118" viewBox="0 0 118 118">
+      <rect x="4" y="4" width="110" height="110" fill="none" stroke="#d5dce4" stroke-width="0.6"/>
+      <line x1="4" y1="59" x2="114" y2="59" stroke="#d5dce4" stroke-width="0.5"/>
+      <line x1="59" y1="4" x2="59" y2="114" stroke="#d5dce4" stroke-width="0.5"/>
+      <circle cx="59" cy="59" r="42" fill="none" stroke="#94a3b8" stroke-width="0.65" stroke-dasharray="2,2"/>
+      <circle cx="59" cy="59" r="24" fill="none" stroke="#0b1522" stroke-width="0.8"/>
+      <rect x="47" y="47" width="24" height="24" fill="none" stroke="#1a4568" stroke-width="0.75"/>
+      <circle cx="59" cy="59" r="2" fill="#0b1522"/>
+      <text x="59" y="108" font-family="Consolas, monospace" font-size="6.2" fill="#64748b" text-anchor="middle">ZERO-IMAGE · L1–L5</text>
+    </svg>
+
+    <div class="cover-eyebrow">TECHNICAL WHITEPAPER · 2027 EDITION · ARCHIVAL RELEASE V1.0</div>
+    <h1 class="cover-h1">面向物理 AI 与视觉基础设施的<br>零原图主权合规底座技术白皮书（2027）</h1>
+    <div class="cover-sub">Zero-Original-Image Sovereign Compliance Infrastructure for Physical AI &amp; Visual Pipelines</div>
+
+    <div class="cover-meta-grid">
+      <div>
+        <div class="m-k">Time Anchor</div>
+        <div class="m-v">2026 年底 — 2027 年初</div>
+      </div>
+      <div>
+        <div class="m-k">IP Foundation</div>
+        <div class="m-v">7 项国家发明专利（2026-12-16）</div>
+      </div>
+      <div>
+        <div class="m-k">Empirical Basis</div>
+        <div class="m-v">100% 通用 CPU 实测复现</div>
+      </div>
+      <div>
+        <div class="m-k">Target Audience</div>
+        <div class="m-v">监管评测 · 律所/审计 · 产业架构</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cover-main">
+    <div class="kicker">Executive Summary · 执行摘要</div>
+    <h2 style="font-family:'Noto Serif SC',serif; font-size:12pt; font-weight:700; color:#0b1522; margin-bottom:9pt;">
+      2026 年底至 2027 年初：物理 AI 视觉基础设施面临的三大不可逆宏观拐点
+    </h2>
+
+    <div class="cols-3" style="margin-bottom:4pt;">
+      <div class="rule-col">
+        <div class="idx-num">INFLECTION 01 · 硬件出海</div>
+        <h3 class="sub-h">美网联车禁令向物理终端外溢</h3>
+        <p style="font-size:7.9pt; color:#374151; margin-bottom:0;">
+          美国针对网联车感知软件与硬件的管制正加速外溢至具身智能机器人、工业视觉与车载终端。海外审查的核心关切指向“端侧原始街道与家庭影像回传”，硬件出海亟需出域前不可逆脱敏的物理与码流级证据。
+        </p>
+      </div>
+      <div class="rule-col">
+        <div class="idx-num">INFLECTION 02 · 欧盟执法</div>
+        <h3 class="sub-h">EU AI Act 强制执法与大限倒计时</h3>
+        <p style="font-size:7.9pt; color:#374151; margin-bottom:0;">
+          欧盟 AI Act 第 50 条已于 2026 年 8 月进入强制执法（宽限期至 2026 年 12 月 2 日），强制要求合成与换脸内容携带抗处理机读标识；嵌入式高风险 AI 的 2027.12 / 2028.08 大限临近，监管拒绝纸面声明与原图留存。
+        </p>
+      </div>
+      <div class="rule-col">
+        <div class="idx-num">INFLECTION 03 · 资产入表</div>
+        <h3 class="sub-h">中国百大数采中心实景入表死结</h3>
+        <p style="font-size:7.9pt; color:#374151; margin-bottom:0;">
+          围绕“十五五”具身智能百大数采中心与财政部数据资源入表（衔接 GB/Z 220-2026、YD/T 6771-2026），真实工厂与医院拒绝放行原视频；缺乏零原图确定性合规确权凭据，视觉数据资产将难以入表与融资。
+        </p>
+      </div>
+    </div>
+
+    <div class="thesis-band">
+      <div class="t-label">Core Architecture Thesis · 核心技术命题</div>
+      <div class="t-text">
+        本白皮书提出全球首套贯通“端侧物理旁路（P0）— 视频压缩域门控（P4）— 跨架构端云推理（P1/P5）— 跨域多跳协议总闸（P2/P3）— 生成式零知识盲验（P6）”的零原图全栈主权合规技术体系（7 项国家发明专利同日齐射锁定，共 70 项权利要求）。该体系不留存任何原始未脱敏图像、不绑定单一海外硬件信任根（TEE-Decoupled），在普通通用 CPU 上输出可供监管机构、律所、会计师事务所与数据交易所独立复算的确定性数学证据。
+      </div>
+    </div>
+
+    <div class="stat-strip">
+      <div class="stat-item">
+        <div class="s-num">0.0%</div>
+        <div class="s-desc">H.264 / H.265 / AV1 压缩域 DPB 跨帧残留泄密（基线最高 100%）</div>
+      </div>
+      <div class="stat-item">
+        <div class="s-num">100%</div>
+        <div class="s-desc">跨标准视频转码协议存活率（C2PA 为 0%），侧信道探针 AUC = 0.5000</div>
+      </div>
+      <div class="stat-item">
+        <div class="s-num">0.0094 ms</div>
+        <div class="s-desc">0 字节槽位无掩膜坐标边界审计单样本耗时（载荷 260 B，省流 94.31%）</div>
+      </div>
+      <div class="stat-item">
+        <div class="s-num">928 B</div>
+        <div class="s-desc">生成式换脸 32D Bulletproofs IPA 密码包（&lt;1 KB，穿透有损 100% 存活）</div>
+      </div>
+    </div>
+
+    <p style="font-size:7.8pt; color:#4b5563; line-height:1.55;">
+      <strong>实证口径说明：</strong>本白皮书全部性能与对抗安全指标均直接引用七项发明专利终审总控报告与原始通用 CPU 工程实测日志，未做任何理论外推或选择性删减，并于第 7 页如实披露各项基准的工程边界。
+    </p>
+  </div>
+
+  <div class="ftr">
+    <span>面向物理 AI 与视觉基础设施的零原图主权合规底座技术白皮书（2027）</span>
+    <span class="ftr-pg">01 / 10</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 2: FOUR STRUCTURAL FAILURES ==================== -->
+<div class="page">
+  <div class="hdr">
+    <span class="hdr-title">零原图主权合规底座技术白皮书（2027）</span>
+    <span class="hdr-sec">SECTION 02 · EMPIRICAL FAILURE ANALYSIS</span>
+  </div>
+
+  <div class="kicker">02 · Empirical Diagnosis</div>
+  <h1 class="ch-title">既有视觉合规方案的四大结构性失效实证</h1>
+  <div class="lead">
+    当前行业普遍采用的“前端像素打码 + C2PA/感知哈希 + 常规事后特征擦除 + 模糊度审计”四件套，在真实视频编解码状态机、白盒自适应神经反演及生成式高清匿名化场景下均已出现结构性失效。以下四组对照数据全部复现自通用 CPU 真实编解码与红队攻防日志。
+  </div>
+
+  <!-- 2x2 Editorial Hairline Grid -->
+  <div class="cols-2" style="row-gap:11pt; margin-bottom:10pt;">
+    <div class="rule-col">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:3pt;">
+        <span class="idx-num">FAILURE 01 · 编码域盲区</span>
+        <span class="mono" style="color:#5b6572; font-size:7.2pt;">对应模块：P0 + P4</span>
+      </div>
+      <h3 class="sub-h">像素脱敏后 DPB 跨帧纹理残留泄密</h3>
+      <p style="font-size:7.9pt; color:#374151;">
+        像素域打码仅作用于当前帧。一旦单帧漏检或运动滞后导致未脱敏人脸进入编码器解码参考帧缓存（DPB），后续数十帧 P/B 帧会通过 <span class="mono">Inter/Skip/Merge</span> 与双向 <span class="mono">L0/L1</span> 持续搬运清晰原脸纹理。
+      </p>
+      <table class="booktabs" style="margin:4pt 0 0 0; font-size:7.4pt;">
+        <tbody>
+          <tr>
+            <td style="padding:3pt 0; color:#4b5563;">H.264 / H.265 / AV1 基线泄密率</td>
+            <td style="padding:3pt 0; text-align:right;" class="c-fail">100% / 32.65% / 34.69%</td>
+          </tr>
+          <tr>
+            <td style="padding:3pt 0; color:#4b5563;">本底座 P4 DPB 正向截断后</td>
+            <td style="padding:3pt 0; text-align:right;" class="c-hi">0.0%（三标准全归零）</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="rule-col">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:3pt;">
+        <span class="idx-num">FAILURE 02 · 协议转码崩溃</span>
+        <span class="mono" style="color:#5b6572; font-size:7.2pt;">对应模块：P2 + P3</span>
+      </div>
+      <h3 class="sub-h">C2PA 跨转码归零与纠错辅助位侧信道泄密</h3>
+      <p style="font-size:7.9pt; color:#374151;">
+        C2PA 等字节级密码签名在视频跨标准转码下瞬间失效；而传统抗有损纠错辅助数据（BCH 伴随式 / RS Helper / LSH 纠偏位）若未在脱敏区内清零，5 折身份探针可直接逆向识别自然人。
+      </p>
+      <table class="booktabs" style="margin:4pt 0 0 0; font-size:7.4pt;">
+        <tbody>
+          <tr>
+            <td style="padding:3pt 0; color:#4b5563;">C2PA 存活 / 传统辅助位探针 AUC</td>
+            <td style="padding:3pt 0; text-align:right;" class="c-fail">0% / 0.91 – 0.99</td>
+          </tr>
+          <tr>
+            <td style="padding:3pt 0; color:#4b5563;">本底座 P3 跨转码存活 / 清零后 AUC</td>
+            <td style="padding:3pt 0; text-align:right;" class="c-hi">100% / 0.5000</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="rule-col">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:3pt;">
+        <span class="idx-num">FAILURE 03 · 端云反演击穿</span>
+        <span class="mono" style="color:#5b6572; font-size:7.2pt;">对应模块：P1 + P5</span>
+      </div>
+      <h3 class="sub-h">常规 PostHoc 擦除在白盒自适应重训下反弹击穿</h3>
+      <p style="font-size:7.9pt; color:#374151;">
+        端云分割推理中，前置涂黑或丢弃 Token 会摧毁空间交互（崩至 50%）；而常规事后擦除（PostHoc/TC-LEACE）无法拦截浅层跨词元纹理渗漏，攻击者在擦除分布上重训反演网络即可击穿。
+      </p>
+      <table class="booktabs" style="margin:4pt 0 0 0; font-size:7.4pt;">
+        <tbody>
+          <tr>
+            <td style="padding:3pt 0; color:#4b5563;">白盒重训击穿（CLIP / 2D-SSM / ConvNeXt）</td>
+            <td style="padding:3pt 0; text-align:right;" class="c-fail">0.581 / 0.625 / 0.858</td>
+          </tr>
+          <tr>
+            <td style="padding:3pt 0; color:#4b5563;">本底座 P1/P5 路由解耦 + LoRA 稳压</td>
+            <td style="padding:3pt 0; text-align:right;" class="c-hi">0.105 – 0.206</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="rule-col">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:3pt;">
+        <span class="idx-num">FAILURE 04 · 生成式审计失效</span>
+        <span class="mono" style="color:#5b6572; font-size:7.2pt;">对应模块：P6</span>
+      </div>
+      <h3 class="sub-h">传统模糊/像素审计面对诚实生成换脸误判 100%</h3>
+      <p style="font-size:7.9pt; color:#374151;">
+        自动驾驶与具身训练正转向生成式清晰换脸/换牌。传统拉普拉斯方差审计无法区分原脸与高清换脸（627.17 vs 602.11），而全图 ZKP 耗时 30–180 秒且一经有损压缩即失效。
+      </p>
+      <table class="booktabs" style="margin:4pt 0 0 0; font-size:7.4pt;">
+        <tbody>
+          <tr>
+            <td style="padding:3pt 0; color:#4b5563;">传统模糊/像素审计对诚实换脸误判率</td>
+            <td style="padding:3pt 0; text-align:right;" class="c-fail">100.0% 误判</td>
+          </tr>
+          <tr>
+            <td style="padding:3pt 0; color:#4b5563;">本底座 P6 928 B IPA 有损存活 / 攻防拦截</td>
+            <td style="padding:3pt 0; text-align:right;" class="c-hi">100% / 100%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Minimalist Publication-Grade Comparative Chart -->
+  <div class="fig-box">
+    <svg width="100%" height="156" viewBox="0 0 640 156">
+      <!-- Subtle legend top right -->
+      <rect x="432" y="4" width="10" height="6" fill="#8c1d18"/>
+      <text x="446" y="10" font-size="7.5" fill="#4b5563">既有主流方案风险暴露</text>
+      <rect x="546" y="4" width="10" height="6" fill="#0b1522"/>
+      <text x="560" y="10" font-size="7.5" fill="#0b1522" font-weight="600">本底座实测值</text>
+
+      <!-- Gridlines -->
+      <line x1="168" y1="20" x2="168" y2="134" stroke="#0b1522" stroke-width="0.8"/>
+      <line x1="278" y1="20" x2="278" y2="134" stroke="#e2e8f0" stroke-width="0.6" stroke-dasharray="2,2"/>
+      <line x1="388" y1="20" x2="388" y2="134" stroke="#cbd5e1" stroke-width="0.7" stroke-dasharray="3,2"/>
+      <line x1="498" y1="20" x2="498" y2="134" stroke="#e2e8f0" stroke-width="0.6" stroke-dasharray="2,2"/>
+      <line x1="608" y1="20" x2="608" y2="134" stroke="#e2e8f0" stroke-width="0.6" stroke-dasharray="2,2"/>
+      <line x1="168" y1="134" x2="612" y2="134" stroke="#94a3b8" stroke-width="0.6"/>
+
+      <text x="168" y="147" font-family="Consolas,monospace" font-size="7.5" fill="#64748b" text-anchor="middle">0%</text>
+      <text x="278" y="147" font-family="Consolas,monospace" font-size="7.5" fill="#64748b" text-anchor="middle">25%</text>
+      <text x="388" y="147" font-family="Consolas,monospace" font-size="7.5" fill="#4b5563" text-anchor="middle">50% (随机基线)</text>
+      <text x="498" y="147" font-family="Consolas,monospace" font-size="7.5" fill="#64748b" text-anchor="middle">75%</text>
+      <text x="608" y="147" font-family="Consolas,monospace" font-size="7.5" fill="#64748b" text-anchor="middle">100%</text>
+
+      <!-- Row 1 -->
+      <text x="160" y="34" font-size="8.2" font-weight="600" fill="#0b1522" text-anchor="end">H.264 DPB 跨帧泄密率</text>
+      <rect x="168" y="25" width="440" height="8" fill="#8c1d18"/>
+      <text x="613" y="32" font-family="Consolas,monospace" font-size="7.6" font-weight="700" fill="#8c1d18">100%</text>
+      <rect x="168" y="35" width="3" height="8" fill="#0b1522"/>
+      <text x="176" y="42" font-family="Consolas,monospace" font-size="7.6" font-weight="700" fill="#0b1522">0.0% (P4 正向阻断)</text>
+
+      <!-- Row 2 -->
+      <text x="160" y="63" font-size="8.2" font-weight="600" fill="#0b1522" text-anchor="end">纠错辅助位身份探针 AUC</text>
+      <rect x="168" y="54" width="439" height="8" fill="#8c1d18"/>
+      <text x="613" y="61" font-family="Consolas,monospace" font-size="7.6" font-weight="700" fill="#8c1d18">0.998</text>
+      <rect x="168" y="64" width="220" height="8" fill="#1a4568"/>
+      <text x="394" y="71" font-family="Consolas,monospace" font-size="7.6" font-weight="700" fill="#1a4568">0.5000 (P3 清零归随机)</text>
+
+      <!-- Row 3 -->
+      <text x="160" y="92" font-size="8.2" font-weight="600" fill="#0b1522" text-anchor="end">白盒重训反演 WB-ReID</text>
+      <rect x="168" y="83" width="377" height="8" fill="#8c1d18"/>
+      <text x="550" y="90" font-family="Consolas,monospace" font-size="7.6" font-weight="700" fill="#8c1d18">85.75% (PostHoc)</text>
+      <rect x="168" y="93" width="46" height="8" fill="#0b1522"/>
+      <text x="220" y="100" font-family="Consolas,monospace" font-size="7.6" font-weight="700" fill="#0b1522">10.5%–20.6% (P1/P5 稳压)</text>
+
+      <!-- Row 4 -->
+      <text x="160" y="121" font-size="8.2" font-weight="600" fill="#0b1522" text-anchor="end">诚实生成换脸审计误判率</text>
+      <rect x="168" y="112" width="440" height="8" fill="#8c1d18"/>
+      <text x="613" y="119" font-family="Consolas,monospace" font-size="7.6" font-weight="700" fill="#8c1d18">100%</text>
+      <rect x="168" y="122" width="3" height="8" fill="#0b1522"/>
+      <text x="176" y="129" font-family="Consolas,monospace" font-size="7.6" font-weight="700" fill="#0b1522">0.0% (P6 32D IPA 盲验)</text>
+    </svg>
+    <div class="fig-cap"><strong>图 2.1</strong>　既有主流方案风险暴露与本底座零原图全栈实测压制效果对照（数值越低代表风险越低；侧信道探针以 0.5000 为理论随机零泄露下界）。</div>
+  </div>
+
+  <div class="note-strip">
+    <strong>结构性结论：</strong>上述四类失效并非工程调参不足，而是既有方案在视频编解码参考帧状态机、密码学辅助数据侧信道、深度神经网络中间特征流形与生成式几何空间四个底层环节缺失数学约束所致，必须以跨层协同的零原图全栈架构予以系统性闭环。
+  </div>
+
+  <div class="ftr">
+    <span>面向物理 AI 与视觉基础设施的零原图主权合规底座技术白皮书（2027）</span>
+    <span class="ftr-pg">02 / 10</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 3: FIVE-LAYER ARCHITECTURE ==================== -->
+<div class="page">
+  <div class="hdr">
+    <span class="hdr-title">零原图主权合规底座技术白皮书（2027）</span>
+    <span class="hdr-sec">SECTION 03 · SYSTEM ARCHITECTURE</span>
+  </div>
+
+  <div class="kicker">03 · Sovereign Defense Stack</div>
+  <h1 class="ch-title">总体架构：五层零原图主权防御栈与设计公理</h1>
+  <div class="lead">
+    系统由下至上划分为端侧物理旁路（L1）、压缩域门控（L2）、跨架构端云解耦（L3）、跨域多跳协议总闸（L4）与生成式密码排斥（L5）五个正交层级，由七项同日申请的国家发明专利精确覆盖，确保全生命周期内零原图暴露与零重复授权冲突。
+  </div>
+
+  <!-- Blueprint-grade 5-layer Architectural SVG -->
+  <div class="fig-box" style="padding:8pt 0 6pt 0; margin-top:4pt;">
+    <svg width="100%" height="364" viewBox="0 0 640 364">
+      <defs>
+        <marker id="arw" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+          <path d="M 0 7 L 4 0 L 8 7 z" fill="#1a4568"/>
+        </marker>
+      </defs>
+      <!-- Subtle blueprint grid background -->
+      <rect x="0" y="0" width="640" height="364" fill="#fafbfc" stroke="#d5dce4" stroke-width="0.6"/>
+      <!-- Left vertical zero-image spine -->
+      <rect x="10" y="14" width="20" height="336" fill="#0b1522"/>
+      <text x="20" y="182" font-family="Consolas, 'Noto Sans SC', monospace" font-size="7.8" font-weight="600" fill="#ffffff" letter-spacing="1.8" text-anchor="middle" transform="rotate(-90 20 182)">ZERO ORIGINAL IMAGE BOUNDARY · 零原图边界</text>
+
+      <!-- Layer 5 -->
+      <rect x="42" y="14" width="586" height="54" fill="#ffffff" stroke="#0b1522" stroke-width="0.9"/>
+      <rect x="42" y="14" width="3.5" height="54" fill="#1a4568"/>
+      <text x="56" y="34" font-family="Consolas,monospace" font-size="8.5" font-weight="700" fill="#1a4568">L5 · P6</text>
+      <text x="56" y="48" font-size="8.2" font-weight="700" fill="#0b1522">生成式盲验</text>
+      <line x1="126" y1="22" x2="126" y2="60" stroke="#d5dce4" stroke-width="0.6"/>
+      <text x="138" y="31" font-family="'Noto Serif SC',serif" font-size="9.2" font-weight="700" fill="#0b1522">生成式视觉匿名化密码学身份排斥层（高清换脸 / 虚拟换牌）</text>
+      <text x="138" y="45" font-size="7.5" fill="#374151">广义瑞利商 32D 正交投影 + Ed25519 Pedersen + 32D Bulletproofs IPA (&lt;1 KB)</text>
+      <text x="138" y="57" font-size="7.5" fill="#374151">收端零原图柯西-施瓦茨防掉包联锁（实测掉包漂移 1.251 &gt; 0.57）</text>
+      <line x1="504" y1="22" x2="504" y2="60" stroke="#d5dce4" stroke-width="0.6"/>
+      <text x="514" y="35" font-family="Consolas,monospace" font-size="8.8" font-weight="700" fill="#0b1522">928 B 密码包</text>
+      <text x="514" y="48" font-size="7.2" fill="#4b5563">有损存活 100%</text>
+      <text x="514" y="59" font-size="7.2" fill="#4b5563">红队 AUC 0.48</text>
+
+      <!-- Connector 4->5 -->
+      <line x1="315" y1="84" x2="315" y2="72" stroke="#1a4568" stroke-width="1" marker-end="url(#arw)"/>
+
+      <!-- Layer 4 -->
+      <rect x="42" y="84" width="586" height="54" fill="#ffffff" stroke="#0b1522" stroke-width="0.8"/>
+      <rect x="42" y="84" width="3.5" height="54" fill="#1a4568"/>
+      <text x="56" y="104" font-family="Consolas,monospace" font-size="8.5" font-weight="700" fill="#1a4568">L4 · P2/P3</text>
+      <text x="56" y="118" font-size="8.2" font-weight="700" fill="#0b1522">多跳协议总闸</text>
+      <line x1="126" y1="92" x2="126" y2="130" stroke="#d5dce4" stroke-width="0.6"/>
+      <text x="138" y="101" font-family="'Noto Serif SC',serif" font-size="9.2" font-weight="700" fill="#0b1522">跨域多跳去 TEE 抗有损完整性总闸（H.264/H.265 SEI &amp; MP4 JUMBF）</text>
+      <text x="138" y="115" font-size="7.5" fill="#374151">Wyner-Ziv 1-bit / BCH / RS / DCT-LSH + 先建 Merkle 树后清零掩码内辅助位</text>
+      <text x="138" y="127" font-size="7.5" fill="#374151">收端反向侧信道合规审计 + 单调策略格 + TEE-内容双因子解耦自证</text>
+      <line x1="504" y1="92" x2="504" y2="130" stroke="#d5dce4" stroke-width="0.6"/>
+      <text x="514" y="105" font-family="Consolas,monospace" font-size="8.8" font-weight="700" fill="#0b1522">转码存活 100%</text>
+      <text x="514" y="118" font-size="7.2" fill="#4b5563">探针 AUC 0.5000</text>
+      <text x="514" y="129" font-size="7.2" fill="#4b5563">载荷 752 B</text>
+
+      <!-- Connector 3->4 -->
+      <line x1="315" y1="154" x2="315" y2="142" stroke="#1a4568" stroke-width="1" marker-end="url(#arw)"/>
+
+      <!-- Layer 3 -->
+      <rect x="42" y="154" width="586" height="54" fill="#ffffff" stroke="#0b1522" stroke-width="0.8"/>
+      <rect x="42" y="154" width="3.5" height="54" fill="#0b1522"/>
+      <text x="56" y="174" font-family="Consolas,monospace" font-size="8.5" font-weight="700" fill="#1a4568">L3 · P1/P5</text>
+      <text x="56" y="188" font-size="8.2" font-weight="700" fill="#0b1522">端云解耦网关</text>
+      <line x1="126" y1="162" x2="126" y2="200" stroke="#d5dce4" stroke-width="0.6"/>
+      <text x="138" y="171" font-family="'Noto Serif SC',serif" font-size="9.2" font-weight="700" fill="#0b1522">跨架构端云分割推理与无槽位零原图网关（ViT / Mamba / ConvNeXt / LoRA）</text>
+      <text x="138" y="185" font-size="7.5" fill="#374151">冻结 ViT Sparse-KV + 1.18 MB 草图库斜向擦除 / 2D-SSM·ConvNeXt·LoRA 路由分离</text>
+      <text x="138" y="197" font-size="7.5" fill="#374151">网络边界 0 字节占位槽位 + 0 掩膜坐标四维确定性审计网关（省流 94.31%）</text>
+      <line x1="504" y1="162" x2="504" y2="200" stroke="#d5dce4" stroke-width="0.6"/>
+      <text x="514" y="175" font-family="Consolas,monospace" font-size="8.8" font-weight="700" fill="#0b1522">0.0094 ms</text>
+      <text x="514" y="188" font-size="7.2" fill="#4b5563">载荷 260 B</text>
+      <text x="514" y="199" font-size="7.2" fill="#4b5563">WB-ReID 0.105–0.21</text>
+
+      <!-- Connector 2->3 -->
+      <line x1="315" y1="224" x2="315" y2="212" stroke="#1a4568" stroke-width="1" marker-end="url(#arw)"/>
+
+      <!-- Layer 2 -->
+      <rect x="42" y="224" width="586" height="54" fill="#ffffff" stroke="#0b1522" stroke-width="0.8"/>
+      <rect x="42" y="224" width="3.5" height="54" fill="#0b1522"/>
+      <text x="56" y="244" font-family="Consolas,monospace" font-size="8.5" font-weight="700" fill="#1a4568">L2 · P4</text>
+      <text x="56" y="258" font-size="8.2" font-weight="700" fill="#0b1522">压缩域门控</text>
+      <line x1="126" y1="232" x2="126" y2="270" stroke="#d5dce4" stroke-width="0.6"/>
+      <text x="138" y="241" font-family="'Noto Serif SC',serif" font-size="9.2" font-weight="700" fill="#0b1522">通用视频编码器压缩域 DPB 跨帧隐私污染正向阻断层</text>
+      <text x="138" y="255" font-size="7.5" fill="#374151">跳过 IDCT 与环路滤波零拷贝解析 H.264/H.265/AV1 语法与 L0/L1 DPB 传播图</text>
+      <text x="138" y="267" font-size="7.5" fill="#374151">受限帧内刷新正向截断 + Q_step 保守覆盖率 + 硬件 RGB-D 3D 防冒充</text>
+      <line x1="504" y1="232" x2="504" y2="270" stroke="#d5dce4" stroke-width="0.6"/>
+      <text x="514" y="245" font-family="Consolas,monospace" font-size="8.8" font-weight="700" fill="#0b1522">DPB 泄密 0.0%</text>
+      <text x="514" y="258" font-size="7.2" fill="#4b5563">H.264 提速 6.89×</text>
+      <text x="514" y="269" font-size="7.2" fill="#4b5563">H.265 提速 5.98×</text>
+
+      <!-- Connector 1->2 -->
+      <line x1="315" y1="294" x2="315" y2="282" stroke="#1a4568" stroke-width="1" marker-end="url(#arw)"/>
+
+      <!-- Layer 1 -->
+      <rect x="42" y="294" width="586" height="56" fill="#f6f7f9" stroke="#0b1522" stroke-width="1"/>
+      <rect x="42" y="294" width="3.5" height="56" fill="#0b1522"/>
+      <text x="56" y="315" font-family="Consolas,monospace" font-size="8.5" font-weight="700" fill="#1a4568">L1 · P0</text>
+      <text x="56" y="329" font-size="8.2" font-weight="700" fill="#0b1522">端侧物理旁路</text>
+      <line x1="126" y1="302" x2="126" y2="342" stroke="#cbd5e1" stroke-width="0.6"/>
+      <text x="138" y="312" font-family="'Noto Serif SC',serif" font-size="9.2" font-weight="700" fill="#0b1522">具身智能双域物理旁路与出域改动足迹三环复验层</text>
+      <text x="138" y="326" font-size="7.5" fill="#374151">传感器→端侧实时控制域物理旁路 + 尺度关联门限 s*(W) 越过检测早衰盲区</text>
+      <text x="138" y="338" font-size="7.5" fill="#374151">TUM RGB-D 非对称前缘外扩 + Kinect 3D 平面拟合防平面海报冒充</text>
+      <line x1="504" y1="302" x2="504" y2="342" stroke="#cbd5e1" stroke-width="0.6"/>
+      <text x="514" y="316" font-family="Consolas,monospace" font-size="8.8" font-weight="700" fill="#0b1522">零侵入实时控</text>
+      <text x="514" y="329" font-size="7.2" fill="#4b5563">漏出 43.4%→22.4%</text>
+      <text x="514" y="340" font-size="7.2" fill="#4b5563">3D 分离 100%</text>
+    </svg>
+    <div class="fig-cap"><strong>图 3.1</strong>　五层零原图主权合规防御栈拓扑结构（L1–L5）。左侧贯穿全栈的零原图边界保证了除端侧本地采集域外，任何下游节点与审计方均不接触原始图像。</div>
+  </div>
+
+  <h2 class="sec-h"><span class="sec-idx">3.1</span>三大底层设计公理（Architectural Axioms）</h2>
+  <div class="cols-3" style="margin-top:6pt;">
+    <div class="rule-col-thin">
+      <div class="idx-num">AXIOM I · ZERO ORIGINAL IMAGE</div>
+      <h3 class="sub-h">绝不依赖原图留存</h3>
+      <p style="font-size:7.9pt; color:#374151; margin-bottom:0;">
+        从端侧出域后的每一跳流转、端云中间特征传输、跨国数据交割到生成式换脸盲验，接收端与第三方审计网关均不接触原始未脱敏图像或原脸特征模板，从架构根源消除“审图即二次泄密”的合规悖论。
+      </p>
+    </div>
+    <div class="rule-col-thin">
+      <div class="idx-num">AXIOM II · TEE-DECOUPLED</div>
+      <h3 class="sub-h">绝不绑定单一芯片硬件信任根</h3>
+      <p style="font-size:7.9pt; color:#374151; margin-bottom:0;">
+        通过 P3 的 TEE-内容双因子解耦机制，授予内容物理盲验一票否决权。即便在跨国合规审查或国产化替代中剥离特定海外芯片 TEE 签名，纯内容侧证据仍可实现 100% 独立降级自证，兼顾自主可控与跨国互认。
+      </p>
+    </div>
+    <div class="rule-col-thin">
+      <div class="idx-num">AXIOM III · COMMODITY-CPU FEASIBLE</div>
+      <h3 class="sub-h">拒绝高算力门槛</h3>
+      <p style="font-size:7.9pt; color:#374151; margin-bottom:0;">
+        刻意绕开像素域全解码复验与全图级零知识证明（30–180 秒/帧）的算力瓶颈，通过压缩域零拷贝解析（提速 6.89×）、无槽位向量审计（0.0094 ms）与 32D 低维 IPA 盲验，在普通通用 CPU 上实现全栈工程落地。
+      </p>
+    </div>
+  </div>
+
+  <div class="ftr">
+    <span>面向物理 AI 与视觉基础设施的零原图主权合规底座技术白皮书（2027）</span>
+    <span class="ftr-pg">03 / 10</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 4: L1 + L2 (P0 + P4) ==================== -->
+<div class="page">
+  <div class="hdr">
+    <span class="hdr-title">零原图主权合规底座技术白皮书（2027）</span>
+    <span class="hdr-sec">SECTION 04 · EDGE &amp; COMPRESSED DOMAIN</span>
+  </div>
+
+  <div class="kicker">04 · L1 &amp; L2 Technical Core</div>
+  <h1 class="ch-title">前端防线：端侧物理旁路与视频压缩域门控（P0 · P4）</h1>
+
+  <h2 class="sec-h" style="margin-top:4pt;"><span class="sec-idx">4.1</span>母案 P0：具身智能双域物理旁路与尺度关联三环复验</h2>
+  <div class="cols-2" style="margin-bottom:6pt;">
+    <div>
+      <ul class="ed-list">
+        <li><strong>物理旁路双域隔离：</strong>图像、深度与 IMU 传感器至“端侧实时控制域”的数据通路完全绕过“跨域边界模块”，确保隐私阻断或五级降级绝不中断机器人与车辆的本地实时运动闭环。</li>
+        <li><strong>尺度关联门限越过检测早衰盲区：</strong>针对传统载荷重检在人脸模糊至 <span class="mono">0.085W–0.108W</span> 区间内检测器已漏检但人眼仍可还原身份的早衰盲区 (<span class="math">α<sub>c</sub>, β<sub>c</sub></span>)，P0 标定门限 <span class="math">s*<sub>c</sub>(W) = β<sub>c</sub>(1+η)W</span>（人脸 <span class="mono">0.119W</span>），配合模式一（有日志双向低频残差，判别力 <span class="c-hi">12.98 / 20.73</span>）与模式二（无日志临界参考单边下界，<span class="mono">0.095W vs 0.119W</span> 判别力 <span class="c-hi">9.725</span>）完成双模复验。</li>
+      </ul>
+    </div>
+    <div>
+      <ul class="ed-list">
+        <li><strong>TUM RGB-D 非对称前缘外扩：</strong>按“视锥角向×深度带”维护计数基线，运动前缘按 <span class="math">ρ<sub>lead</sub> = ρ<sub>0</sub>W + e·k + ½ak²</span> 外扩、背缘保持 <span class="math">ρ<sub>0</sub>W</span>；当 <span class="math">k &gt; k<sub>max</sub></span> 时判定几何不可满足并触发降级。实测手持大运动（峰值 25.62 px/帧）将漏出率由 <span class="c-fail">43.42%</span> 压降至 <span class="c-hi">22.37%</span>（<span class="math">k<sub>max</sub></span> 吻合度 92.11%）。</li>
+        <li><strong>Kinect 3D 平面拟合防冒充：</strong>对 RGB-D 反投影点云执行 SVD 平面拟合残差 <span class="math">RMS<sub>plane</sub> = σ<sub>min</sub>/√N</span>，真实 3D 人体 vs 平面墙体分别为 <span class="c-hi">511.66 mm vs 10.40 mm</span>（P0）与 <span class="c-hi">332.25 mm vs 6.88 mm</span>（P4 独立验证），分离率 <span class="c-hi">100%</span>。</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Blueprint Schematic for P0 & P4 -->
+  <div class="fig-box">
+    <svg width="100%" height="148" viewBox="0 0 640 148">
+      <defs>
+        <marker id="aInk" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+          <path d="M 0 1 L 7 4 L 0 7 z" fill="#0b1522"/>
+        </marker>
+        <marker id="aCrim" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+          <path d="M 0 1 L 7 4 L 0 7 z" fill="#8c1d18"/>
+        </marker>
+      </defs>
+      <!-- Left: P0 -->
+      <rect x="2" y="4" width="242" height="140" fill="#fafbfc" stroke="#cbd5e1" stroke-width="0.7"/>
+      <text x="12" y="19" font-family="'Noto Serif SC',serif" font-size="8.4" font-weight="700" fill="#0b1522">A. P0 双域物理旁路隔离</text>
+      <rect x="12" y="34" width="62" height="44" fill="#0b1522"/>
+      <text x="43" y="53" font-family="Consolas,monospace" font-size="7.5" font-weight="700" fill="#ffffff" text-anchor="middle">RGB-D/IMU</text>
+      <text x="43" y="65" font-size="6.8" fill="#cbd5e1" text-anchor="middle">传感器阵列</text>
+      <!-- Upper direct control -->
+      <line x1="74" y1="44" x2="118" y2="44" stroke="#0b1522" stroke-width="1" marker-end="url(#aInk)"/>
+      <rect x="122" y="30" width="112" height="28" fill="#ffffff" stroke="#0b1522" stroke-width="0.9"/>
+      <text x="178" y="42" font-size="7.8" font-weight="700" fill="#0b1522" text-anchor="middle">端侧实时控制域</text>
+      <text x="178" y="53" font-size="6.8" fill="#4b5563" text-anchor="middle">物理直通 · 零中断</text>
+      <!-- Lower outbound gate -->
+      <path d="M 74 68 L 96 68 L 96 95 L 118 95" fill="none" stroke="#0b1522" stroke-width="1" marker-end="url(#aInk)"/>
+      <rect x="122" y="74" width="112" height="44" fill="#ffffff" stroke="#1a4568" stroke-width="0.9"/>
+      <text x="178" y="88" font-size="7.8" font-weight="700" fill="#1a4568" text-anchor="middle">跨域边界门控模块</text>
+      <text x="178" y="100" font-size="6.8" fill="#374151" text-anchor="middle">s*(W) / 非对称前缘外扩</text>
+      <text x="178" y="111" font-size="6.8" fill="#374151" text-anchor="middle">3D 平面拟合 RMS 防冒充</text>
+      <text x="12" y="135" font-size="6.8" fill="#5b6572">物理隔离：隐私降级绝不影响本地实时控制</text>
+
+      <!-- Right: P4 -->
+      <rect x="256" y="4" width="382" height="140" fill="#fafbfc" stroke="#cbd5e1" stroke-width="0.7"/>
+      <text x="266" y="19" font-family="'Noto Serif SC',serif" font-size="8.4" font-weight="700" fill="#0b1522">B. P4 跳过 IDCT/环路滤波的 DPB 跨帧污染传播图阻断</text>
+
+      <rect x="266" y="34" width="88" height="58" fill="#0b1522"/>
+      <text x="310" y="50" font-size="7.8" font-weight="700" fill="#ffffff" text-anchor="middle">熵解码零拷贝</text>
+      <text x="310" y="62" font-family="Consolas,monospace" font-size="6.7" fill="#cbd5e1" text-anchor="middle">skip_idct=ON</text>
+      <text x="310" y="72" font-family="Consolas,monospace" font-size="6.7" fill="#cbd5e1" text-anchor="middle">skip_loop=ON</text>
+      <text x="310" y="84" font-family="Consolas,monospace" font-size="7" font-weight="700" fill="#93b4d4" text-anchor="middle">提速 6.89×/5.98×</text>
+
+      <line x1="354" y1="63" x2="374" y2="63" stroke="#0b1522" stroke-width="1" marker-end="url(#aInk)"/>
+
+      <rect x="378" y="34" width="64" height="58" fill="#ffffff" stroke="#8c1d18" stroke-width="1"/>
+      <text x="410" y="49" font-size="7.6" font-weight="700" fill="#8c1d18" text-anchor="middle">污染帧 t₀</text>
+      <text x="410" y="61" font-size="6.8" fill="#4b5563" text-anchor="middle">漏检原脸入</text>
+      <text x="410" y="71" font-size="6.8" fill="#4b5563" text-anchor="middle">DPB 参考槽</text>
+      <text x="410" y="84" font-family="Consolas,monospace" font-size="6.8" font-weight="700" fill="#8c1d18" text-anchor="middle">[SOURCE]</text>
+
+      <!-- Blocked MV lines -->
+      <line x1="442" y1="53" x2="492" y2="53" stroke="#8c1d18" stroke-width="1" stroke-dasharray="2.5,2" marker-end="url(#aCrim)"/>
+      <line x1="492" y1="73" x2="444" y2="73" stroke="#8c1d18" stroke-width="1" stroke-dasharray="2.5,2" marker-end="url(#aCrim)"/>
+      <text x="467" y="47" font-family="Consolas,monospace" font-size="6.5" fill="#8c1d18" text-anchor="middle">L0/Skip MV</text>
+      <text x="467" y="84" font-family="Consolas,monospace" font-size="6.5" fill="#8c1d18" text-anchor="middle">B帧 L1 倒向</text>
+      <rect x="460" y="56" width="14" height="14" fill="#0b1522"/>
+      <text x="467" y="66" font-size="8.5" font-weight="700" fill="#ffffff" text-anchor="middle">×</text>
+
+      <rect x="496" y="34" width="132" height="58" fill="#ffffff" stroke="#0b1522" stroke-width="0.9"/>
+      <text x="562" y="49" font-size="7.8" font-weight="700" fill="#0b1522" text-anchor="middle">正向截断与清洁重置</text>
+      <text x="562" y="61" font-size="6.9" fill="#374151" text-anchor="middle">受限帧内刷新 / 清洁参考帧</text>
+      <text x="562" y="72" font-size="6.9" fill="#374151" text-anchor="middle">合法背景动态容差放行(0%误拦)</text>
+      <text x="562" y="85" font-family="Consolas,monospace" font-size="7.3" font-weight="700" fill="#1a4568" text-anchor="middle">跨帧泄密：100% → 0.0%</text>
+
+      <text x="266" y="114" font-size="6.9" fill="#374151">保守覆盖率：由 Q_step(QP) 导出收缩裕量 ε_q，纯黑/马赛克/模糊全形态满足 Cov_comp ≤ Cov_pix (100%)</text>
+      <text x="266" y="129" font-size="6.9" fill="#374151">硬件深度同步：Kinect 人体 332.25 mm vs 墙体 6.88 mm（分离 100%），双域取小 Cov_dual = min(RGB, Depth)</text>
+    </svg>
+    <div class="fig-cap"><strong>图 4.1</strong>　前端物理旁路（P0）与压缩域 DPB 跨帧隐私污染正向阻断（P4）协同架构。</div>
+  </div>
+
+  <h2 class="sec-h"><span class="sec-idx">4.2</span>专利四 P4：通用视频流压缩域门控实测汇总</h2>
+  <table class="booktabs">
+    <thead>
+      <tr>
+        <th style="width:19%;">编码标准 / 测试项</th>
+        <th style="width:20%;">基线 DPB 跨帧泄密</th>
+        <th style="width:18%;">P4 正向阻断后</th>
+        <th style="width:14%;">码率增量</th>
+        <th style="width:29%;">压缩域免解码提速与保守性</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="td-b">H.264 (-bf 2, GOP=60)</td>
+        <td class="c-fail">100.0%（41,400 块）</td>
+        <td class="c-hi">0.0%（零残留）</td>
+        <td class="mono">+3.07%</td>
+        <td>跳过 IDCT/环路滤波提速 <span class="c-hi">6.89×</span>；保守性 100%</td>
+      </tr>
+      <tr>
+        <td class="td-b">H.265 / HEVC</td>
+        <td class="c-fail">32.65%</td>
+        <td class="c-hi">0.0%（零残留）</td>
+        <td class="mono">+1.27%</td>
+        <td>跳过 IDCT/环路滤波提速 <span class="c-hi">5.98×</span>；保守性 100%</td>
+      </tr>
+      <tr>
+        <td class="td-b">AV1 (libaom-av1)</td>
+        <td class="c-fail">34.69%</td>
+        <td class="c-hi">0.0%（零残留）</td>
+        <td class="mono">+4.26%</td>
+        <td>纯黑 / 16×16 马赛克 / 模糊全形态保守 100%</td>
+      </tr>
+      <tr>
+        <td class="td-b">双向逻辑 &amp; RGB-D</td>
+        <td>合法引用 2,226 块</td>
+        <td class="c-hi">误拦 0.0% / 篡改拦 100%</td>
+        <td class="mono">0 B 外挂</td>
+        <td>Kinect 人体 <span class="c-hi">332.25 mm</span> vs 墙体 <span class="c-hi">6.88 mm</span>（100%）</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="note-strip">
+    <strong>架构定位：</strong>P0 与 P4 构成一专一广的前端防线——P0 保障具身智能终端本地实时控制安全与动态防漏；P4 彻底解除场景与高斯模糊绑定，可直接集成于车载、安防与边缘网关编码器，以低于 5% 的码率代价彻底消除跨帧 DPB 残留泄密。
+  </div>
+
+  <div class="ftr">
+    <span>面向物理 AI 与视觉基础设施的零原图主权合规底座技术白皮书（2027）</span>
+    <span class="ftr-pg">04 / 10</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 5: L3 + L4 + L5 ==================== -->
+<div class="page">
+  <div class="hdr">
+    <span class="hdr-title">零原图主权合规底座技术白皮书（2027）</span>
+    <span class="hdr-sec">SECTION 05 · SPLIT INFERENCE, PROTOCOL &amp; GENERATIVE ZKP</span>
+  </div>
+
+  <div class="kicker">05 · L3, L4 &amp; L5 Technical Core</div>
+  <h1 class="ch-title" style="font-size:15pt;">传输与核验：跨架构端云解耦、协议总闸与生成式盲验</h1>
+
+  <h2 class="sec-h" style="margin-top:4pt;"><span class="sec-idx">5.1</span>端云分割推理与无槽位审计网关（P1 · P5）</h2>
+  <div class="cols-2" style="margin-bottom:6pt;">
+    <div class="rule-col-thin">
+      <div class="idx-num">P1 · FROZEN VIT (DINOV2 / CLIP)</div>
+      <h3 class="sub-h">浅层 Sparse-KV 解耦与 1.18 MB 草图库斜向擦除</h3>
+      <p style="font-size:7.9pt; color:#374151; margin-bottom:0;">
+        冻结 ViT 骨干参数，仅对浅层占比 ≤15% 的敏感词元保留几何位置键 <strong>K</strong>、抑制纹理值 <strong>V</strong> 并替换为零纹理占位槽位；离线仅存 <span class="c-hi">~1.18 MB (FP16)</span> 紧凑草图库，运行时零重训合成 <span class="math">Σ</span>-度量正交补斜向擦除算子 <span class="math">P<sub>oblique</sub></span>，保持 <span class="math">W<sub>R</sub><sup>T</sup>P<sub>oblique</sub> ≡ W<sub>R</sub><sup>T</sup></span>。CLIP ViT-B/16 白盒自适应重训反演稳压 <span class="c-hi">0.206</span>（PostHoc 击穿至 <span class="c-fail">0.581</span>），无捷径交互 <span class="c-hi">0.756/0.631</span>。
+      </p>
+    </div>
+    <div class="rule-col-thin">
+      <div class="idx-num">P5 · 2D-SSM / MAMBA · CONVNEXT · LORA</div>
+      <h3 class="sub-h">非自注意力跨架构路由分离与 0 字节无槽位网关</h3>
+      <p style="font-size:7.9pt; color:#374151; margin-bottom:0;">
+        面向下一代 <strong>2D-SSM/Mamba</strong>（辅助稀疏几何切片覆写选择性扫描参数 <span class="math">Δ<sub>t</sub>, B<sub>t</sub>, C<sub>t</sub></span>）、<strong>ConvNeXt</strong> 空间门控与轻量 <strong>LoRA（&lt;1% 参数）</strong>，白盒重训反演压至 <span class="c-hi">0.1050–0.1250</span>。边界部署 <strong>0 字节槽位 + 0 掩膜坐标</strong>无槽位网关，仅凭定长 FP16 向量 <span class="math">ẑ</span> 与策略 ID 执行四维审计，载荷 <span class="c-hi">260 B</span>（省流 <span class="c-hi">94.31%</span>），单样本 <span class="c-hi">0.0094 ms</span>，6 类攻防 100% 拦截。
+      </p>
+    </div>
+  </div>
+
+  <h2 class="sec-h"><span class="sec-idx">5.2</span>跨域多跳协议总闸（P2 · P3）：双向侧信道清零与 TEE 双因子解耦</h2>
+  <div class="cols-3" style="margin-bottom:6pt;">
+    <div class="rule-col-thin">
+      <h3 class="sub-h">先建 Merkle 后清零 + 反向审计</h3>
+      <p style="font-size:7.8pt; color:#374151; margin-bottom:0;">
+        P2 以 32×32 Morton + 1-bit Wyner-Ziv 相移（裕度 Q/4）及 P 帧 Delta-Merkle（158.9 B，-75.3%）奠基；P3 上位统一 <strong>BCH / RS / DCT-LSH</strong>，严格先建树后强制清零掩码内辅助位，收端执行<strong>反向侧信道合规审计</strong>（漏清零 100% 拒收，三后端探针 AUC 全归 <span class="c-hi">0.5000</span>）。
+      </p>
+    </div>
+    <div class="rule-col-thin">
+      <h3 class="sub-h">单调策略格与多形态退化兼容</h3>
+      <p style="font-size:7.8pt; color:#374151; margin-bottom:0;">
+        在偏序策略格上强制跨跳策略只升不降、掩码只增不减且与道路障碍物等安全保护区不交；兼容纯黑硬遮挡、马赛克与高斯模糊三类多形态退化脱敏；GOP 哈希链防抽帧/乱序/复制 <span class="c-hi">10/10</span>，原生封装于 H.264/H.265 SEI 与 MP4 JUMBF <span class="mono">uuid</span> 盒。
+      </p>
+    </div>
+    <div class="rule-col-thin">
+      <h3 class="sub-h">TEE-内容双因子解耦自证</h3>
+      <p style="font-size:7.8pt; color:#374151; margin-bottom:0;">
+        授予内容物理盲验一票否决权（拦截“合法 TEE 签发假脱敏”）；当跨国流转或国产化替代剥离硬件 TEE 时，纯内容侧仍支持三跳 <span class="c-hi">100%</span> 独立降级自证，跨 H.264/H.265/AV1 转码 BCH 存活 <span class="c-hi">100%</span>（C2PA 为 0%）。
+      </p>
+    </div>
+  </div>
+
+  <h2 class="sec-h"><span class="sec-idx">5.3</span>生成式匿名化密码学身份排斥层（P6）：928 B 零知识盲验</h2>
+  <div class="fig-box" style="margin-top:4pt; margin-bottom:6pt;">
+    <svg width="100%" height="114" viewBox="0 0 640 114">
+      <defs>
+        <marker id="aS" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+          <path d="M 0 1 L 7 4 L 0 7 z" fill="#1a4568"/>
+        </marker>
+      </defs>
+      <!-- Stage 1 -->
+      <rect x="2" y="6" width="146" height="100" fill="#fafbfc" stroke="#0b1522" stroke-width="0.8"/>
+      <text x="12" y="21" font-family="Consolas,monospace" font-size="7.2" font-weight="700" fill="#1a4568">STEP 01</text>
+      <text x="12" y="34" font-family="'Noto Serif SC',serif" font-size="8.4" font-weight="700" fill="#0b1522">广义瑞利商低维投影</text>
+      <text x="12" y="49" font-size="7.2" fill="#374151">最大化 类间方差 / 压缩扰动</text>
+      <text x="12" y="62" font-size="7.2" fill="#374151">原脸/换脸 → 32D 球面 v₀, v₂</text>
+      <line x1="12" y1="71" x2="138" y2="71" stroke="#d5dce4" stroke-width="0.5"/>
+      <text x="12" y="84" font-family="Consolas,monospace" font-size="7" fill="#1a4568">诚实换脸余弦：-0.1696</text>
+      <text x="12" y="96" font-family="Consolas,monospace" font-size="7" fill="#8c1d18">弱换脸 0.9556 / 原图 1.00</text>
+
+      <line x1="148" y1="56" x2="168" y2="56" stroke="#1a4568" stroke-width="1" marker-end="url(#aS)"/>
+
+      <!-- Stage 2 -->
+      <rect x="172" y="6" width="176" height="100" fill="#ffffff" stroke="#1a4568" stroke-width="0.9"/>
+      <text x="182" y="21" font-family="Consolas,monospace" font-size="7.2" font-weight="700" fill="#1a4568">STEP 02</text>
+      <text x="182" y="34" font-family="'Noto Serif SC',serif" font-size="8.4" font-weight="700" fill="#0b1522">32D Bulletproofs IPA (&lt;1 KB)</text>
+      <text x="182" y="49" font-size="7.2" fill="#374151">Pedersen 承诺 C₀ = Com(v₀; r) [32 B]</text>
+      <text x="182" y="62" font-size="7.2" fill="#374151">联合内积+范围证明 π_id [832 B]</text>
+      <text x="182" y="75" font-size="7.2" fill="#374151">Ed25519 源端根签名 σ_src [64 B]</text>
+      <rect x="182" y="83" width="156" height="16" fill="#0b1522"/>
+      <text x="260" y="94" font-family="Consolas,monospace" font-size="7.3" font-weight="700" fill="#ffffff" text-anchor="middle">核心密码包 928 B · 零泄露 v₀</text>
+
+      <line x1="348" y1="56" x2="368" y2="56" stroke="#1a4568" stroke-width="1" marker-end="url(#aS)"/>
+
+      <!-- Stage 3 -->
+      <rect x="372" y="6" width="266" height="100" fill="#fafbfc" stroke="#0b1522" stroke-width="0.8"/>
+      <text x="382" y="21" font-family="Consolas,monospace" font-size="7.2" font-weight="700" fill="#1a4568">STEP 03 · 零原图穿透有损盲验</text>
+      <text x="382" y="34" font-family="'Noto Serif SC',serif" font-size="8.4" font-weight="700" fill="#0b1522">收端三道密码学-几何联锁核验</text>
+      <text x="382" y="49" font-size="7.2" fill="#1e242b">1. 验 σ_src 与 π_id：零原图确认 ⟨v₀, v₂⟩ ≤ T_id（身份正交排斥）</text>
+      <text x="382" y="62" font-size="7.2" fill="#1e242b">2. 柯西-施瓦茨防掉包：重提有损载荷 û₂，验 ‖û₂ − u₂‖₂ ≤ 0.57</text>
+      <text x="382" y="75" font-family="Consolas,monospace" font-size="7" font-weight="700" fill="#1a4568">   ⇒ 锁死 ⟨u₀, û₂⟩ ≤ τ_id + δ_enc（掉包漂移 1.251 &gt; 0.57）</text>
+      <text x="382" y="88" font-size="7.2" fill="#1e242b">3. 背景防扩散溢出 + 梯度/对比度/熵下界（拦截敷衍涂黑坍塌）</text>
+      <text x="382" y="100" font-family="Consolas,monospace" font-size="6.9" fill="#5b6572">JPEG Q85→80 / H.264 CRF20→26 存活 100% · 红队 AUC 0.4788–0.4849</text>
+    </svg>
+    <div class="fig-cap"><strong>图 5.1</strong>　专利六（P6）抗有损生成式视觉匿名化零知识身份排斥盲验链路（完整五元组精确 1,024 B，外显密码包香农熵 7.9958 bits/byte）。</div>
+  </div>
+
+  <div class="ftr">
+    <span>面向物理 AI 与视觉基础设施的零原图主权合规底座技术白皮书（2027）</span>
+    <span class="ftr-pg">05 / 10</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 6: FULL-STACK BENCHMARK TABLE ==================== -->
+<div class="page">
+  <div class="hdr">
+    <span class="hdr-title">零原图主权合规底座技术白皮书（2027）</span>
+    <span class="hdr-sec">SECTION 06 · FULL-STACK CPU BENCHMARKS</span>
+  </div>
+
+  <div class="kicker">06 · Empirical Benchmarks (Part I)</div>
+  <h1 class="ch-title">全栈通用 CPU 实测基准总表（P0 – P6）</h1>
+  <div class="lead">
+    表 6.1 完整汇总七项发明专利终审总控报告与原始工程实证日志中的真实 CPU 实测指标，重点标注各模块在普通通用 CPU 环境下的轻量化部署开销，无新增估算或理论外推。
+  </div>
+
+  <table class="booktabs" style="font-size:7.35pt; line-height:1.4;">
+    <thead>
+      <tr>
+        <th style="width:12%;">案别与层位</th>
+        <th style="width:21%;">验证基准与真实场景</th>
+        <th style="width:28%;">安全与精度实测结果</th>
+        <th style="width:15%;">通信 / 存储载荷</th>
+        <th style="width:24%;">通用 CPU / 轻量化部署特性</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="td-b">P0 · 母案<br><span class="c-muted">L1 端侧旁路</span></td>
+        <td>真实 H.264/H.265 CRF 20、TUM RGB-D 手持大运动、Kinect 结构光 3D</td>
+        <td>模式一判别力 <span class="c-hi">12.98 / 20.73</span>；模式二 <span class="c-hi">9.725</span>；TUM 漏出率 <span class="c-fail">43.42%</span> → <span class="c-hi">22.37%</span>；Kinect 3D 人体 vs 墙体 <span class="c-hi">511.66 vs 10.40 mm</span>（分离 100%）</td>
+        <td>端侧本地物理旁路，零额外网络载荷</td>
+        <td>免解码压缩域保守性 <span class="c-hi">120/120 (100%)</span>；端到端提速 <span class="c-hi">&gt;7×</span>；实时控制域零侵入</td>
+      </tr>
+      <tr>
+        <td class="td-b">P4 · 专利四<br><span class="c-muted">L2 压缩域</span></td>
+        <td>H.264 (-bf 2, GOP=60) / H.265 / AV1 DPB 污染与 Kinect RGB-D 独立验证</td>
+        <td>DPB 跨帧泄密 <span class="c-fail">100% / 32.65% / 34.69%</span> → 全降至 <span class="c-hi">0.0%</span>（码率 +1.27%～+4.26%）；保守不等式 100%；合法引用误拦 0.0%；3D 分离 <span class="c-hi">332.25 vs 6.88 mm</span></td>
+        <td>码流原生语法解析，<strong>0 B</strong> 外挂包体</td>
+        <td>跳过 IDCT 与环路滤波，纯 CPU 压缩域提速 <span class="c-hi">6.89×</span>（H.264）/ <span class="c-hi">5.98×</span>（H.265）</td>
+      </tr>
+      <tr>
+        <td class="td-b">P1 · 专利一<br><span class="c-muted">L3 ViT 解耦</span></td>
+        <td>DINOv2-Small (d=384) &amp; CLIP ViT-B/16 (d=768) 白盒自适应重训神经反演</td>
+        <td>CLIP 无捷径交互 <span class="c-hi">0.756/0.631</span>（高于 Raw 0.619/0.575）；白盒重训反演 PostHoc <span class="c-fail">0.581</span> vs 本案 <span class="c-hi">0.206</span>（黑盒 0.163）；DINOv2 Re-ID <span class="c-hi">0.140</span></td>
+        <td>FP16 紧凑草图库仅 <span class="c-hi">1.18 MB</span>（CLIP）/ 1.44 MB（DINOv2）</td>
+        <td>CLIP ViT-B/16 通用 CPU 耗时与原始单流同量级（<span class="c-hi">-7.64%</span>）；DINOv2 +2.99%；零重训热切换</td>
+      </tr>
+      <tr>
+        <td class="td-b">P5 · 专利五<br><span class="c-muted">L3 无槽网关</span></td>
+        <td>2D-SSM/Mamba、ConvNeXt + 轻量 LoRA (&lt;1%)、6 类无槽位网关攻防</td>
+        <td>受控无捷径交互 <span class="c-hi">100.00%</span>（Pre-Mask 崩至 50%）；白盒重训 WB-ReID <span class="c-hi">0.1250 / 0.1150</span>（PostHoc <span class="c-fail">0.6250 / 0.8575</span>），叠加 LoRA 压至 <span class="c-hi">0.1050</span>；网关 6/6 (100%)</td>
+        <td>0 字节槽位 + 0 掩膜坐标，载荷仅 <span class="c-hi">260 B</span>（省流 94.31%）</td>
+        <td>无槽位网关单样本纯 CPU 审计 <span class="c-hi">0.0094 ms</span>（&gt;10 万 QPS/核）；端侧前向增量 +1.29% / +2.34%</td>
+      </tr>
+      <tr>
+        <td class="td-b">P2 · 专利二<br><span class="c-muted">L4 基础盲验</span></td>
+        <td>JPEG Q=85→50、H.264↔H.265 + GOP 30→60、B 帧 -bf 2、GOP 哈希链</td>
+        <td>跨标准转码 V1 <span class="c-hi">100%</span> / Full <span class="c-hi">98.33%</span>；GOP 链拦截抽帧/乱序/复制 10/10；SEI 清零跨帧追踪 AUC <span class="c-fail">0.9105</span> → <span class="c-hi">0.5000</span></td>
+        <td>P 帧 Delta-Merkle <span class="c-hi">158.9–159.4 B</span>（压降 -75.3%）</td>
+        <td>纯 CPU 承诺生成 <span class="c-hi">~3.1 ms</span> / 收端双通道盲验 <span class="c-hi">~2.0 ms</span></td>
+      </tr>
+      <tr>
+        <td class="td-b">P3 · 专利三<br><span class="c-muted">L4 协议总闸</span></td>
+        <td>libx264 / libx265 / libaom-av1 跨转码、BCH/RS/LSH 探针、三跳 TEE</td>
+        <td>跨转码 C2PA <span class="c-fail">0%</span> vs BCH <span class="c-hi">100%</span> / RS <span class="c-hi">99.72%</span>；三后端清零探针 AUC 全归 <span class="c-hi">0.5000</span>；漏清零反向拒收 100%；三跳剥离 TEE 独立自证 100%</td>
+        <td>BCH+TEE 载荷 <span class="c-hi">752 B</span>（原生封装 SEI / MP4 JUMBF）</td>
+        <td>纯 CPU 发端 <span class="c-hi">4.06 ms/帧</span>（4.055 ms）、收端盲验 <span class="c-hi">4.90 ms/帧</span>（4.899 ms）</td>
+      </tr>
+      <tr>
+        <td class="td-b">P6 · 专利六<br><span class="c-muted">L5 生成盲验</span></td>
+        <td>Olivetti 人脸 + 高清车牌、JPEG Q=85→80、H.264 CRF 20→26、6 类攻防</td>
+        <td>传统模糊审计误判 <span class="c-fail">100%</span>；诚实换脸余弦 <span class="c-hi">-0.1696</span> vs 原图 1.00 / 弱换脸 0.96；有损存活 100%；掉包漂移 <span class="c-hi">min 1.251 &gt; 0.57</span>；红队 AUC <span class="c-hi">0.4788–0.4849</span></td>
+        <td>核心密码包 <span class="c-hi">928 B</span>（&lt;1 KB）；完整五元组精确 1,024 B</td>
+        <td>纯 Python 单核验证 <span class="c-hi">45.36 ms</span>（较全图 ZKP 提速 <span class="c-hi">661×–3968×</span>）；C++/Rust/AVX2 路径可压至 <span class="c-hi">&lt;2 ms</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="note-strip">
+    <strong>部署经济性评估：</strong>除 P6 纯 Python 原型（45.36 ms，工程化 C++/Rust 后 &lt;2 ms）外，其余六项模块在普通通用 CPU 上的单帧/单样本审计时延均位于 <strong>0.0094 ms – 4.90 ms</strong> 区间，网络载荷控制在 <strong>159 B – 928 B</strong>，可直接作为轻量边车（Sidecar）或网关中间件部署，无需为合规审计额外配置 GPU 集群。
+  </div>
+
+  <div class="ftr">
+    <span>面向物理 AI 与视觉基础设施的零原图主权合规底座技术白皮书（2027）</span>
+    <span class="ftr-pg">06 / 10</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 7: CPU PROFILE & HONEST BOUNDARIES ==================== -->
+<div class="page">
+  <div class="hdr">
+    <span class="hdr-title">零原图主权合规底座技术白皮书（2027）</span>
+    <span class="hdr-sec">SECTION 07 · RESOURCE PROFILE &amp; BOUNDARIES</span>
+  </div>
+
+  <div class="kicker">07 · Empirical Benchmarks (Part II)</div>
+  <h1 class="ch-title">计算与带宽开销画像及实验边界声明</h1>
+
+  <div class="fig-box" style="margin-top:4pt; margin-bottom:10pt;">
+    <svg width="100%" height="184" viewBox="0 0 640 184">
+      <!-- Left panel: CPU latency -->
+      <text x="6" y="14" font-family="'Noto Serif SC',serif" font-size="8.6" font-weight="700" fill="#0b1522">A. 通用 CPU 单次审计 / 验证耗时（ms）</text>
+      <line x1="6" y1="20" x2="308" y2="20" stroke="#0b1522" stroke-width="0.6"/>
+
+      <text x="6" y="42" font-size="7.8" fill="#1e242b">P5 无槽位网关</text>
+      <rect x="96" y="34" width="6" height="9" fill="#0b1522"/>
+      <text x="108" y="42" font-family="Consolas,monospace" font-size="7.6" font-weight="700" fill="#0b1522">0.0094 ms（纯 CPU）</text>
+
+      <text x="6" y="69" font-size="7.8" fill="#1e242b">P2 收端盲验</text>
+      <rect x="96" y="61" width="32" height="9" fill="#1a4568"/>
+      <text x="134" y="69" font-family="Consolas,monospace" font-size="7.6" font-weight="700" fill="#1a4568">~2.0 ms（发端 3.1 ms）</text>
+
+      <text x="6" y="96" font-size="7.8" fill="#1e242b">P3 协议总闸</text>
+      <rect x="96" y="88" width="58" height="9" fill="#0b1522"/>
+      <text x="160" y="96" font-family="Consolas,monospace" font-size="7.6" font-weight="700" fill="#0b1522">4.06 / 4.90 ms（发/收）</text>
+
+      <text x="6" y="123" font-size="7.8" fill="#1e242b">P6 工程化路径</text>
+      <rect x="96" y="115" width="32" height="9" fill="#ffffff" stroke="#1a4568" stroke-width="1" stroke-dasharray="2,1.5"/>
+      <text x="134" y="123" font-family="Consolas,monospace" font-size="7.6" font-weight="700" fill="#1a4568">&lt; 2.0 ms（C++/Rust/AVX2）</text>
+
+      <text x="6" y="150" font-size="7.8" fill="#1e242b">P6 Python 基线</text>
+      <rect x="96" y="142" width="132" height="9" fill="#64748b"/>
+      <text x="234" y="150" font-family="Consolas,monospace" font-size="7.6" font-weight="700" fill="#4b5563">45.36 ms</text>
+
+      <text x="6" y="174" font-size="6.9" fill="#5b6572">注：传统全图级 ZKP 耗时 30,000–180,000 ms，P6 纯 Python 基线已提速 661×–3968×。</text>
+
+      <!-- Vertical divider -->
+      <line x1="322" y1="6" x2="322" y2="178" stroke="#d5dce4" stroke-width="0.6"/>
+
+      <!-- Right panel: Payload -->
+      <text x="336" y="14" font-family="'Noto Serif SC',serif" font-size="8.6" font-weight="700" fill="#0b1522">B. 单帧 / 单样本网络协议载荷（Bytes）</text>
+      <line x1="336" y1="20" x2="634" y2="20" stroke="#0b1522" stroke-width="0.6"/>
+
+      <text x="336" y="42" font-size="7.8" fill="#1e242b">P2 P帧 Delta</text>
+      <rect x="424" y="34" width="24" height="9" fill="#1a4568"/>
+      <text x="454" y="42" font-family="Consolas,monospace" font-size="7.6" font-weight="700" fill="#1a4568">159 B（压降 -75.3%）</text>
+
+      <text x="336" y="69" font-size="7.8" fill="#1e242b">P5 无槽位报文</text>
+      <rect x="424" y="61" width="38" height="9" fill="#0b1522"/>
+      <text x="468" y="69" font-family="Consolas,monospace" font-size="7.6" font-weight="700" fill="#0b1522">260 B（省流 94.31%）</text>
+
+      <text x="336" y="96" font-size="7.8" fill="#1e242b">P3 BCH+TEE</text>
+      <rect x="424" y="88" width="106" height="9" fill="#1a4568"/>
+      <text x="536" y="96" font-family="Consolas,monospace" font-size="7.6" font-weight="700" fill="#0b1522">752 B</text>
+
+      <text x="336" y="123" font-size="7.8" fill="#1e242b">P6 核心密码包</text>
+      <rect x="424" y="115" width="130" height="9" fill="#0b1522"/>
+      <text x="560" y="123" font-family="Consolas,monospace" font-size="7.6" font-weight="700" fill="#0b1522">928 B</text>
+
+      <text x="336" y="150" font-size="7.8" fill="#8c1d18">携槽位对比基线</text>
+      <rect x="424" y="142" width="198" height="9" fill="#e5d5d5" stroke="#8c1d18" stroke-width="0.7"/>
+      <text x="523" y="149.5" font-family="Consolas,monospace" font-size="7.2" font-weight="700" fill="#8c1d18" text-anchor="middle">4,568 B（传统携槽位）</text>
+
+      <text x="336" y="174" font-size="6.9" fill="#5b6572">注：P1 草图库 1.18 MB 为离线常量；P6 含 v₂/R_bg 完整五元组精确 1,024 B。</text>
+    </svg>
+    <div class="fig-cap"><strong>图 7.1</strong>　全栈通用 CPU 单次审计时延与网络协议载荷分布（实测原型基线与工业工程化路径明确区分）。</div>
+  </div>
+
+  <h2 class="sec-h"><span class="sec-idx">7.1</span>实验边界与适用前提声明（Methodological Boundaries）</h2>
+  <p style="font-size:8.1pt; color:#374151; margin-bottom:8pt;">
+    为便于中国信通院评测组、TÜV 等国际第三方认证机构及学术同行进行严谨复核，本白皮书如实列明当前实测版本的如下三项方法学与工程边界：
+  </p>
+
+  <table class="booktabs" style="font-size:8pt; line-height:1.52;">
+    <thead>
+      <tr>
+        <th style="width:22%;">边界维度</th>
+        <th style="width:78%;">严格口径与适用前提说明</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="td-b">一、P5 跨架构解耦的受控无捷径因果基准边界</td>
+        <td>
+          P5 中 <span class="mono">2D-SSM/Mamba</span> 与 <span class="mono">ConvNeXt</span> 取得的 <strong>100.00%</strong> 交互保真与 <strong>0.1050–0.1250</strong> 白盒重训 <span class="mono">WB-ReID</span> 指标，均测自<strong>受控无捷径二维异或（XOR）因果基准</strong>。该基准旨在彻底剔除自然图像中的背景伪相关捷径，以严格检验“几何路由保留”与“敏感纹理剥离”的因果机理；面向大规模开放街景（如 nuScenes / Waymo）的端到端 VLA 预训练骨干迁移，将在产业 PoC 阶段结合具体任务头进一步标定。
+        </td>
+      </tr>
+      <tr>
+        <td class="td-b">二、P6 零知识盲验的纯 Python 单核原型基线</td>
+        <td>
+          P6 当前报告的 <strong>45.36 ms</strong>（中位数；均值 43.81 ms，P95 49.02 ms）收端验证耗时与 <strong>379.19 ms</strong> 发端证明耗时，均测自<strong>纯 Python 单核原型实现</strong>（Ed25519 群运算未启用 SIMD 向量化与多线程）。该基线已较全图级 ZKP（30–180 秒）提速 <strong>661×–3968×</strong>；在工业交付版本中，通过 <strong>C++ / Rust + AVX2 指令集 + Pippenger 多标量乘（MSM）</strong> 重构，单帧验证时延可确定性压降至 <strong>&lt; 2 ms</strong>，满足 30–60 fps 实时网关吞吐要求。
+        </td>
+      </tr>
+      <tr>
+        <td class="td-b">三、P0 / P4 三维物理防冒充的硬件深度同步前提</td>
+        <td>
+          P0 与 P4 中 100% 分离真实三维人体与平面海报/墙体的 3D 平面拟合残差（<span class="mono">511.66/332.25 mm vs 10.40/6.88 mm</span>），严格依赖硬件同步配准的深度通道（结构光 / ToF / 双目视差）。在纯单目 RGB 摄像头部署场景下，系统自动降级运行压缩域 DPB 跨帧污染阻断与二维尺度关联门限保护，不输出 3D 物理防冒充结论。
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="ftr">
+    <span>面向物理 AI 与视觉基础设施的零原图主权合规底座技术白皮书（2027）</span>
+    <span class="ftr-pg">07 / 10</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 8: REGULATION <-> MATH MATRIX (PART 1) ==================== -->
+<div class="page">
+  <div class="hdr">
+    <span class="hdr-title">零原图主权合规底座技术白皮书（2027）</span>
+    <span class="hdr-sec">SECTION 08 · REGULATORY-TO-MATH MATRIX (I)</span>
+  </div>
+
+  <div class="kicker">08 · Cross-Jurisdiction Mapping (Part I)</div>
+  <h1 class="ch-title">跨法域法规条款与底层技术指标映射矩阵（国际合规篇）</h1>
+  <div class="lead">
+    表 8.1 与表 9.1 将全球五大核心监管与金融确权场景的真实审查卡点，一对一映射至本体系的底层专利模块、确定性数学证据与第三方可采信交付物，可直接作为律所法律意见书、合规尽调及检测机构评测的工程技术附件。
+  </div>
+
+  <table class="booktabs" style="font-size:7.8pt; line-height:1.48; margin-bottom:14pt;">
+    <thead>
+      <tr>
+        <th style="width:19%;">目标法域与核心法规/政策节点</th>
+        <th style="width:21%;">监管 / 金融端最真实的卡点</th>
+        <th style="width:11%; text-align:center;">对应本体系模块</th>
+        <th style="width:26%;">提供的确定性数学 / 工程证据</th>
+        <th style="width:23%;">给律所 / 会计师 / 监管的可交付物</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="td-b">
+          欧盟 AI Act 第 50 条<br>
+          <span class="c-muted">2026.08 强制执法<br>2026.12.02 宽限期满</span>
+        </td>
+        <td>
+          合成/换脸内容必须携带抗处理机读标识；既有 C2PA 跨转码存活 <span class="c-fail">0%</span>，传统模糊审计面对高清换脸误判率 <span class="c-fail">100%</span>。
+        </td>
+        <td class="td-c td-b mono">P3 + P6</td>
+        <td>
+          — 跨 <span class="mono">H.264/H.265/AV1</span> 转码存活 <span class="c-hi">100%</span>（RS 99.72%）；<br>
+          — <span class="c-hi">928 B</span> ZKP 零原图证明换脸与原身份正交（掉包实测漂移 <span class="c-hi">1.251 &gt; 0.57</span>，JPEG/H.264 存活 100%）。
+        </td>
+        <td>
+          可嵌入 MP4 JUMBF / SEI 的抗转码合规凭证 + 开源只读盲验器 <span class="mono">vis-sov-audit</span> 验证日志。
+        </td>
+      </tr>
+      <tr>
+        <td class="td-b">
+          欧盟 AI Act 嵌入式高风险 AI &amp; GDPR<br>
+          <span class="c-muted">2027.12 / 2028.08 大限</span>
+        </td>
+        <td>
+          欧盟要求对抗测试与第三方可验证工程证据，明确拒绝纯纸面自证声明与审图方留存原图。
+        </td>
+        <td class="td-c td-b mono">P0 + P3 + P5</td>
+        <td>
+          — 零原图端云解耦（白盒重训反演稳压 <span class="c-hi">0.105–0.206</span>，PostHoc 击穿至 0.581–0.858）；<br>
+          — 单调策略格确保下游不可降级；<br>
+          — 三跳剥离 TEE 独立自证 <span class="c-hi">100%</span>。
+        </td>
+        <td>
+          第三方盲态合规审计报告（全程无需中方交出原图、模型权重或绑定美系芯片 TEE）。
+        </td>
+      </tr>
+      <tr>
+        <td class="td-b">
+          美网联车禁令外溢 / 全球硬件出海去风险<br>
+          <span class="c-muted">物理终端出海防线</span>
+        </td>
+        <td>
+          海外指控中国智能汽车、具身机器人与摄像头回传原始视觉数据与街道/家庭影像。
+        </td>
+        <td class="td-c td-b mono">P0 + P4<br>+ P1/P5</td>
+        <td>
+          — 端侧物理旁路 + 压缩域 DPB 跨帧泄密 <span class="c-hi">0.0%</span>；<br>
+          — 端云交互 <strong>0 字节槽位 + 0 掩膜坐标</strong>（载荷 260 B，云端不可见原图及目标空间位置）。
+        </td>
+        <td>
+          端侧出域前不可逆脱敏物理/码流证明 + 无槽位网络边界审计流日志。
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="cols-2" style="margin-top:8pt;">
+    <div class="rule-col-thin">
+      <div class="idx-num">CROSS-BORDER MECHANISM 01</div>
+      <h3 class="sub-h">去 TEE 硬件绑定与零模型权重暴露</h3>
+      <p style="font-size:8pt; color:#374151; margin-bottom:0;">
+        在跨国合规尽调中，企业长期受困于“交出原图或模型权重即核心资产泄密、绑定单一海外芯片 TEE 即受制于供应链”的两难。本底座通过 P3 双因子解耦、P5 无槽位审计与 P6 低维零知识盲验构建中立数学信任根：海外监管机构或第三方实验室（如 TÜV）仅需运行只读盲验器与 &lt;1 KB 凭证，即可在零原图、零权重、无特定 TEE 绑定条件下独立复算合规结论。
+      </p>
+    </div>
+    <div class="rule-col-thin">
+      <div class="idx-num">CROSS-BORDER MECHANISM 02</div>
+      <h3 class="sub-h">从文本自证跃迁至对抗可复算审计</h3>
+      <p style="font-size:8pt; color:#374151; margin-bottom:0;">
+        围绕欧盟 AI Act 对高风险系统对抗稳健性的刚性条款，表中每一项可交付物均直接关联可公开复现的红队攻击测试基准（DPB 跨帧残留复现、BCH/RS 侧信道身份探针、白盒重训神经反演、承诺-载荷分离掉包），为律所出具跨国合规法律意见书提供可复验的工程底稿。
+      </p>
+    </div>
+  </div>
+
+  <div class="ftr">
+    <span>面向物理 AI 与视觉基础设施的零原图主权合规底座技术白皮书（2027）</span>
+    <span class="ftr-pg">08 / 10</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 9: REGULATION <-> MATH MATRIX (PART 2 + AUDIT CHAIN) ==================== -->
+<div class="page">
+  <div class="hdr">
+    <span class="hdr-title">零原图主权合规底座技术白皮书（2027）</span>
+    <span class="hdr-sec">SECTION 09 · REGULATORY-TO-MATH MATRIX (II)</span>
+  </div>
+
+  <div class="kicker">09 · Cross-Jurisdiction Mapping (Part II)</div>
+  <h1 class="ch-title">跨法域法规条款与底层技术指标映射矩阵（国内出境与入表篇）</h1>
+
+  <table class="booktabs" style="font-size:7.8pt; line-height:1.48; margin-top:8pt; margin-bottom:14pt;">
+    <thead>
+      <tr>
+        <th style="width:19%;">目标法域与核心法规/政策节点</th>
+        <th style="width:21%;">监管 / 金融端最真实的卡点</th>
+        <th style="width:11%; text-align:center;">对应本体系模块</th>
+        <th style="width:26%;">提供的确定性数学 / 工程证据</th>
+        <th style="width:23%;">给律所 / 会计师 / 监管的可交付物</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="td-b">
+          中国自贸区数据出境负面清单 &amp; 个人信息出境认证<br>
+          <span class="c-muted">2026 三轨制<br>GB/T 46068-2025</span>
+        </td>
+        <td>
+          企业难以在技术上证明出境视觉数据已达到“不可复原特定自然人”的去标识化豁免门槛。
+        </td>
+        <td class="td-c td-b mono">P4 + P2/P3<br>+ P6</td>
+        <td>
+          — 压缩域保守不等式 <span class="c-hi">100%</span> 成立（DPB 残留 0.0%）；<br>
+          — 辅助数据清零后跨帧追踪与身份探针 <span class="c-hi">AUC = 0.5000</span>（纯随机不可识别）；<br>
+          — 换脸零泄露 <span class="c-hi">AUC 0.48</span>（熵 7.996 bits/B）。
+        </td>
+        <td>
+          自贸区出境合规评估技术附件（支撑非高风险/去标识化豁免论证）。
+        </td>
+      </tr>
+      <tr>
+        <td class="td-b">
+          财政部数据资源入表 &amp; 具身智能百大数采中心实景回流<br>
+          <span class="c-muted">GB/Z 220-2026<br>YD/T 6771-2026</span>
+        </td>
+        <td>
+          真实工厂、医院拒放原视频；原始视觉集无法合规确权，卡死无形资产入表与质押融资。
+        </td>
+        <td class="td-c td-b mono">P0 + P4<br>+ P2/P3</td>
+        <td>
+          — 免解码提速 <span class="c-hi">6.89×</span> 支撑百万级视频批量过审；<br>
+          — GOP 哈希链防抽帧/乱序/复制篡改 <span class="c-hi">10/10</span>；<br>
+          — 双域 RGB-D 3D 平面拟合防冒充 <span class="c-hi">100%</span>。
+        </td>
+        <td>
+          批次级确定性《数据资产隐私合规确权凭据》（直供数交所、律所与会计师底稿）。
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 class="sec-h"><span class="sec-idx">9.1</span>三级确定性审计证据链（从在线门控到金融确权底稿）</h2>
+  <div class="fig-box" style="margin-top:5pt; margin-bottom:10pt;">
+    <svg width="100%" height="142" viewBox="0 0 640 142">
+      <defs>
+        <marker id="aChain" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+          <path d="M 0 1 L 7 4 L 0 7 z" fill="#0b1522"/>
+        </marker>
+      </defs>
+      <!-- Tier 1 -->
+      <rect x="2" y="8" width="194" height="126" fill="#fafbfc" stroke="#0b1522" stroke-width="0.85"/>
+      <rect x="2" y="8" width="194" height="3.5" fill="#0b1522"/>
+      <text x="12" y="25" font-family="Consolas,monospace" font-size="7.2" font-weight="700" fill="#1a4568">TIER 01 · ONLINE GATE</text>
+      <text x="12" y="38" font-family="'Noto Serif SC',serif" font-size="8.6" font-weight="700" fill="#0b1522">机器在线毫秒级门控</text>
+      <line x1="12" y1="45" x2="186" y2="45" stroke="#d5dce4" stroke-width="0.5"/>
+      <text x="12" y="59" font-size="7.3" fill="#374151">— P0/P4：DPB 零残留实时截断</text>
+      <text x="12" y="72" font-size="7.3" fill="#374151">— P5：0.0094 ms 无槽位边界审计</text>
+      <text x="12" y="85" font-size="7.3" fill="#374151">— P2/P3：签发 SEI/JUMBF 凭证</text>
+      <text x="12" y="98" font-size="7.3" fill="#374151">— P6：签发 928 B 身份排斥证明</text>
+      <text x="12" y="122" font-size="7.2" font-weight="700" fill="#0b1522">产出：不可抵赖 GOP 链与策略流水</text>
+
+      <line x1="196" y1="71" x2="218" y2="71" stroke="#0b1522" stroke-width="1" marker-end="url(#aChain)"/>
+
+      <!-- Tier 2 -->
+      <rect x="222" y="8" width="194" height="126" fill="#ffffff" stroke="#1a4568" stroke-width="0.9"/>
+      <rect x="222" y="8" width="194" height="3.5" fill="#1a4568"/>
+      <text x="232" y="25" font-family="Consolas,monospace" font-size="7.2" font-weight="700" fill="#1a4568">TIER 02 · BLIND AUDIT</text>
+      <text x="232" y="38" font-family="'Noto Serif SC',serif" font-size="8.6" font-weight="700" fill="#0b1522">第三方零原图只读抽检</text>
+      <line x1="232" y1="45" x2="406" y2="45" stroke="#d5dce4" stroke-width="0.5"/>
+      <text x="232" y="59" font-size="7.3" fill="#374151">— 监管 / TÜV / 信通院 / 买方机构</text>
+      <text x="232" y="72" font-size="7.3" fill="#374151">— 运行开源盲验器 vis-sov-audit</text>
+      <text x="232" y="85" font-size="7.3" fill="#374151">— 独立复算反向侧信道清零审计</text>
+      <text x="232" y="98" font-size="7.3" fill="#374151">— 独立校验柯西-施瓦茨掉包界</text>
+      <text x="232" y="122" font-size="7.2" font-weight="700" fill="#1a4568">产出：确定性 PASS / FAIL 核验日志</text>
+
+      <line x1="416" y1="71" x2="438" y2="71" stroke="#0b1522" stroke-width="1" marker-end="url(#aChain)"/>
+
+      <!-- Tier 3 -->
+      <rect x="442" y="8" width="196" height="126" fill="#fafbfc" stroke="#0b1522" stroke-width="0.85"/>
+      <rect x="442" y="8" width="196" height="3.5" fill="#0b1522"/>
+      <text x="452" y="25" font-family="Consolas,monospace" font-size="7.2" font-weight="700" fill="#1a4568">TIER 03 · ASSET WORKPAPER</text>
+      <text x="452" y="38" font-family="'Noto Serif SC',serif" font-size="8.6" font-weight="700" fill="#0b1522">金融确权与合规底稿归档</text>
+      <line x1="452" y1="45" x2="628" y2="45" stroke="#d5dce4" stroke-width="0.5"/>
+      <text x="452" y="59" font-size="7.3" fill="#374151">— 数交所 / 律所 / 会计师事务所</text>
+      <text x="452" y="72" font-size="7.3" fill="#374151">— 批次级聚合 DPB 0% 与清零率</text>
+      <text x="452" y="85" font-size="7.3" fill="#374151">— 附卷支撑自贸区出境豁免评估</text>
+      <text x="452" y="98" font-size="7.3" fill="#374151">— 附卷支撑数据资源无形资产入表</text>
+      <text x="452" y="122" font-size="7.2" font-weight="700" fill="#0b1522">产出：《数据资产隐私合规确权凭据》</text>
+    </svg>
+    <div class="fig-cap"><strong>图 9.1</strong>　面向数据交易所、律所与会计师事务所的三级确定性审计采信链路。</div>
+  </div>
+
+  <div class="note-strip">
+    <strong>资产确权价值：</strong>在具身智能百大数采中心与行业数据空间中，上述三级证据链使原始实景视觉流在不离开安全域、不向审计方暴露原图的前提下，转化为具备确定性数学凭据的可交易数据资产，直接回应医院/工厂的数据出域顾虑与会计师事务所的入表审计底稿要求。
+  </div>
+
+  <div class="ftr">
+    <span>面向物理 AI 与视觉基础设施的零原图主权合规底座技术白皮书（2027）</span>
+    <span class="ftr-pg">09 / 10</span>
+  </div>
+</div>
+
+<!-- ==================== PAGE 10: IP MATRIX, OPEN AUDIT & COOPERATION ==================== -->
+<div class="page">
+  <div class="hdr">
+    <span class="hdr-title">零原图主权合规底座技术白皮书（2027）</span>
+    <span class="hdr-sec">SECTION 10 · IP MATRIX &amp; COOPERATION</span>
+  </div>
+
+  <div class="kicker">10 · Intellectual Property &amp; Ecosystem</div>
+  <h1 class="ch-title">知识产权布局、开源核验入口与定向合作机制</h1>
+
+  <h2 class="sec-h" style="margin-top:4pt;"><span class="sec-idx">10.1</span>七项国家发明专利矩阵总表（同日齐射锁定 · 申请日：2026-12-16）</h2>
+  <table class="booktabs" style="font-size:7.5pt; line-height:1.4; margin-bottom:5pt;">
+    <thead>
+      <tr>
+        <th style="width:6%; text-align:center;">序号</th>
+        <th style="width:16%;">案别与内部编号</th>
+        <th style="width:37.5%;">精确发明名称（≤ 25 字）</th>
+        <th style="width:12.5%; text-align:center;">防御层位</th>
+        <th style="width:13%; text-align:center; white-space:nowrap;">申请日</th>
+        <th style="width:15%; text-align:center;">国知局申请号</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="td-c td-b mono">01</td>
+        <td class="td-b">母案 P0 <span class="c-muted mono">(VP-2026-P0)</span></td>
+        <td>一种具身智能感知数据出域改动足迹复验方法及设备</td>
+        <td class="td-c">L1 端侧旁路</td>
+        <td class="td-c mono">2026-12-16</td>
+        <td class="td-c mono c-muted">[待受理号回填]</td>
+      </tr>
+      <tr>
+        <td class="td-c td-b mono">02</td>
+        <td class="td-b">专利一 P1 <span class="c-muted mono">(VP-2026-P1)</span></td>
+        <td>端云分割推理稀疏键值解耦防泄密方法、连接器及系统</td>
+        <td class="td-c">L3 ViT 解耦</td>
+        <td class="td-c mono">2026-12-16</td>
+        <td class="td-c mono c-muted">[待受理号回填]</td>
+      </tr>
+      <tr>
+        <td class="td-c td-b mono">03</td>
+        <td class="td-b">专利二 P2 <span class="c-muted mono">(VP-2026-P2)</span></td>
+        <td>视觉脱敏可删减承诺生成、盲态核验方法、系统及网关</td>
+        <td class="td-c">L4 基础盲验</td>
+        <td class="td-c mono">2026-12-16</td>
+        <td class="td-c mono c-muted">[待受理号回填]</td>
+      </tr>
+      <tr>
+        <td class="td-c td-b mono">04</td>
+        <td class="td-b">专利三 P3 <span class="c-muted mono">(VP-2026-P3)</span></td>
+        <td>抗有损视觉完整性验证侧信道阻断方法、网关及系统</td>
+        <td class="td-c">L4 协议总闸</td>
+        <td class="td-c mono">2026-12-16</td>
+        <td class="td-c mono c-muted">[待受理号回填]</td>
+      </tr>
+      <tr>
+        <td class="td-c td-b mono">05</td>
+        <td class="td-b">专利四 P4 <span class="c-muted mono">(VP-2026-P4)</span></td>
+        <td>压缩域跨帧隐私污染阻断、多模态门控方法及装置</td>
+        <td class="td-c">L2 压缩域</td>
+        <td class="td-c mono">2026-12-16</td>
+        <td class="td-c mono c-muted">[待受理号回填]</td>
+      </tr>
+      <tr>
+        <td class="td-c td-b mono">06</td>
+        <td class="td-b">专利五 P5 <span class="c-muted mono">(VP-2026-P5)</span></td>
+        <td>跨架构端云推理路由纹理解耦方法、审计网关及系统</td>
+        <td class="td-c">L3 无槽网关</td>
+        <td class="td-c mono">2026-12-16</td>
+        <td class="td-c mono c-muted">[待受理号回填]</td>
+      </tr>
+      <tr>
+        <td class="td-c td-b mono">07</td>
+        <td class="td-b">专利六 P6 <span class="c-muted mono">(VP-2026-P6)</span></td>
+        <td>生成式视觉匿名化零原图盲态核验方法、系统及网关</td>
+        <td class="td-c">L5 生成盲验</td>
+        <td class="td-c mono">2026-12-16</td>
+        <td class="td-c mono c-muted">[待受理号回填]</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="font-size:7.2pt; color:#5b6572; margin-bottom:9pt;">
+    注：全矩阵共 70 项权利要求（每案精确 10 项），经《专利法》第 9 条严格错位核验无重复授权；正式申请号将于受理通知书下发后同步回填。
+  </p>
+
+  <h2 class="sec-h"><span class="sec-idx">10.2</span>开源合规体检包 <span class="mono" style="font-size:9pt;">vis-sov-audit</span> 与黑盒对比验证入口</h2>
+  <div style="background:#0b1522; color:#f1f5f9; padding:10pt 12pt; margin:5pt 0 10pt 0;">
+    <div style="display:flex; justify-content:space-between; align-items:baseline; border-bottom:0.5pt solid rgba(255,255,255,0.2); padding-bottom:5pt; margin-bottom:7pt;">
+      <span style="font-family:'Noto Serif SC',serif; font-size:9pt; font-weight:700; color:#ffffff;">开源只读合规体检仓库：<span class="mono" style="color:#93b4d4; font-size:8.4pt;">https://github.com/vis-sov-audit/vis-sov-audit</span></span>
+      <span class="mono" style="font-size:7pt; color:#93b4d4; letter-spacing:0.6px;">COMMODITY-CPU VERIFIABLE</span>
+    </div>
+    <div class="cols-2" style="gap:14pt;">
+      <div>
+        <div class="mono" style="font-size:7.4pt; color:#93b4d4; margin-bottom:2pt;">DEMO 01 · demos/dpb-and-c2pa-transcode</div>
+        <div style="font-size:7.7pt; color:#e2e8f0; line-height:1.48;">
+          <strong>编码域残留与跨转码击穿黑盒对照：</strong>在标准 H.264/H.265/AV1 测试流上复现像素打码 DPB 跨帧残留与 C2PA 转码归零，对照输出本底座 0.0% 残留与 100% 存活日志。
+        </div>
+      </div>
+      <div>
+        <div class="mono" style="font-size:7.4pt; color:#93b4d4; margin-bottom:2pt;">DEMO 02 · demos/gen-anon-zkp-blind-audit</div>
+        <div style="font-size:7.7pt; color:#e2e8f0; line-height:1.48;">
+          <strong>生成式换脸盲验与掉包拦截黑盒对照：</strong>对比传统模糊审计 100% 误判，现场验证 928 B ZKP 凭证穿透 JPEG/H.264 有损重编码的零原图通过与承诺-载荷掉包 100% 拦截。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="sec-h"><span class="sec-idx">10.3</span>定向生态合作机制（仅开放四类核心合作）</h2>
+  <div class="cols-2" style="row-gap:9pt; margin-top:6pt;">
+    <div class="rule-col-thin">
+      <div class="idx-num">TRACK 01 · 标准与评测</div>
+      <h3 class="sub-h">国家 / 行业标准与评测基准共建</h3>
+      <p style="font-size:7.8pt; color:#374151; margin-bottom:0;">
+        面向中国信通院、相关标委会及国际权威检测机构（如 TÜV），联合共建视觉脱敏抗转码完整性、压缩域零残留与生成式匿名化盲验的评测规范与公开基准集。
+      </p>
+    </div>
+    <div class="rule-col-thin">
+      <div class="idx-num">TRACK 02 · 数据资产入表</div>
+      <h3 class="sub-h">数据交易所 / 数采中心入表合规试点</h3>
+      <p style="font-size:7.8pt; color:#374151; margin-bottom:0;">
+        面向具身智能百大数采中心、医疗与工业实景数据空间及各地数据交易所，开展批次级《数据资产隐私合规确权凭据》与审计底稿试点落地。
+      </p>
+    </div>
+    <div class="rule-col-thin">
+      <div class="idx-num">TRACK 03 · 跨国合规验证</div>
+      <h3 class="sub-h">出海车企 / 机器人 / AIGC 欧盟合规 PoC</h3>
+      <p style="font-size:7.8pt; color:#374151; margin-bottom:0;">
+        围绕 EU AI Act 第 50 条及 2027–2028 高风险合规窗口，交付无需交出原图、不绑定单一海外芯片 TEE 的轻量化跨国盲验网关 PoC。
+      </p>
+    </div>
+    <div class="rule-col-thin">
+      <div class="idx-num">TRACK 04 · 内核与专利许可</div>
+      <h3 class="sub-h">端侧芯片与云网关授权合作</h3>
+      <p style="font-size:7.8pt; color:#374151; margin-bottom:0;">
+        面向车载与机器人 SoC 编码器厂商、边缘视觉网关及云原生大模型推理平台，开放七项专利池分级许可与 C++/Rust/AVX2 商业内核授权。
+      </p>
+    </div>
+  </div>
+
+  <div class="ftr">
+    <span>面向物理 AI 与视觉基础设施的零原图主权合规底座技术白皮书（2027）</span>
+    <span class="ftr-pg">10 / 10</span>
+  </div>
+</div>
+
+</body>
+</html>

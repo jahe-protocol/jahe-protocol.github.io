@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>视频流隐私合规验证报告 · vis-sov-audit</title>
+<style>
+  :root {
+    --bg: #0b1120;
+    --panel: #111827;
+    --border: #1f2937;
+    --text: #e5e7eb;
+    --muted: #9ca3af;
+    --accent: #38bdf8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.55;
+    padding: 28px 18px 60px;
+  }
+  .container { max-width: 1080px; margin: 0 auto; }
+  header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    border: 1px solid #334155;
+    border-radius: 14px;
+    padding: 26px 30px;
+    margin-bottom: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .brand { font-size: 12px; letter-spacing: 1.4px; color: var(--accent); text-transform: uppercase; font-weight: 700; }
+  h1 { margin: 6px 0 6px; font-size: 24px; color: #ffffff; }
+  .subtitle { color: var(--muted); font-size: 13px; }
+  .verdict-box {
+    padding: 12px 18px;
+    border-radius: 10px;
+    text-align: right;
+    border: 1px solid #ef4444;
+    background: rgba(239, 68, 68, 0.14);
+  }
+  .verdict-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
+  .verdict-value { font-size: 18px; font-weight: 800; color: #ef4444; margin-top: 2px; }
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+  .kpi {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 18px;
+  }
+  .kpi-num { font-size: 28px; font-weight: 800; }
+  .kpi-lbl { font-size: 12px; color: var(--muted); margin-top: 4px; }
+  .probe-card, .legal-box {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin-bottom: 18px;
+  }
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+  .probe-tag { font-size: 11px; color: var(--accent); font-weight: 700; letter-spacing: 0.8px; text-transform: uppercase; }
+  .probe-card h3, .legal-box h3 { margin: 3px 0 0; font-size: 18px; color: #f9fafb; }
+  .badge {
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .badge-sm {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+  }
+  .legal-line { font-size: 12.5px; color: #cbd5e1; margin-bottom: 10px; }
+  .summary-banner {
+    padding: 11px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 10px;
+    overflow-x: auto;
+  }
+  .meta-line { font-size: 12px; color: var(--muted); margin-bottom: 12px; }
+  code { font-family: "Cascadia Code", "JetBrains Mono", Consolas, monospace; font-size: 12px; }
+  .metrics-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  .metrics-table th, .metrics-table td {
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--border);
+  }
+  .metrics-table th { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.6px; }
+  .m-key { color: #cbd5e1; width: 38%; }
+  .m-val { color: #f8fafc; word-break: break-all; }
+  details {
+    margin-top: 20px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 16px;
+  }
+  summary { cursor: pointer; color: var(--accent); font-size: 13px; font-weight: 600; }
+  pre { overflow-x: auto; font-size: 12px; color: #cbd5e1; margin-top: 10px; }
+  footer { margin-top: 26px; text-align: center; font-size: 12px; color: var(--muted); }
+  @media print {
+    body { background: #ffffff; color: #111827; padding: 10px; }
+    .probe-card, .legal-box, .kpi, header { border-color: #cbd5e1; background: #ffffff; color: #111827; }
+    .probe-card h3, .legal-box h3, h1, .m-val { color: #111827; }
+    .m-key { color: #334155; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div>
+      <div class="brand">vis-sov-audit · Apache-2.0 Multi-Jurisdiction Compliance Verification Package</div>
+      <h1>视频流隐私合规技术验证报告</h1>
+      <div class="subtitle">
+        Jurisdiction Profile: <strong>China — PIPL (Art. 51/73) · 数据安全法 · 财政部数据资源入表合规确权</strong><br/>
+        Generated: 2026-12-18 01:40:35 &nbsp;|&nbsp; Target: samples\synthetic_factory.mp4
+      </div>
+    </div>
+    <div class="verdict-box">
+      <div class="verdict-label">Overall Verification Verdict</div>
+      <div class="verdict-value">🔴 高危红灯 / CRITICAL FAIL</div>
+    </div>
+  </header>
+
+  <div class="kpi-grid">
+    <div class="kpi"><div class="kpi-num">3</div><div class="kpi-lbl">Probes Executed / 执行探针数</div></div>
+    <div class="kpi"><div class="kpi-num" style="color:#ef4444;">3</div><div class="kpi-lbl">Critical Red Alerts / 高危红灯</div></div>
+    <div class="kpi"><div class="kpi-num" style="color:#f59e0b;">0</div><div class="kpi-lbl">Warnings / 风险黄灯</div></div>
+    <div class="kpi"><div class="kpi-num" style="color:#10b981;">0</div><div class="kpi-lbl">Passed / 合规绿灯</div></div>
+  </div>
+
+  <section class="legal-box">
+    <h3>法域与合规条款映射总览 / Statutory & Regulatory Clause Mapping</h3>
+    <table class="metrics-table" style="margin-top:12px;">
+      <thead><tr><th>Probe</th><th>Mapped Legal / Regulatory Requirement</th><th>Verdict</th></tr></thead>
+      <tbody>
+        <tr><td><code>probe_dpb_leak</code></td><td>PIPL 第51条(防泄露措施) / 第73条(匿名化不可复原) / 数据资产入表底稿核验</td><td><span class='badge-sm' style='color:#ef4444;border:1px solid #ef4444;background:rgba(239, 68, 68, 0.14);'>RED</span></td></tr><tr><td><code>probe_sidechannel</code></td><td>PIPL 第73条(无法识别特定自然人且不能复原) / 数据出境安全评估</td><td><span class='badge-sm' style='color:#ef4444;border:1px solid #ef4444;background:rgba(239, 68, 68, 0.14);'>RED</span></td></tr><tr><td><code>probe_transcode</code></td><td>《生成式人工智能服务管理暂行办法》内容标识跨转码留存核验</td><td><span class='badge-sm' style='color:#ef4444;border:1px solid #ef4444;background:rgba(239, 68, 68, 0.14);'>RED</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  
+        <section class="probe-card" style="border-left: 5px solid #ef4444;">
+          <div class="card-header">
+            <div>
+              <div class="probe-tag">VERIFICATION PROBE #1 · probe_dpb_leak</div>
+              <h3>Codec DPB Cross-Frame Privacy Contamination</h3>
+            </div>
+            <span class="badge" style="color:#ef4444; background:rgba(239, 68, 68, 0.14); border:1px solid #ef4444;">🔴 高危红灯 / CRITICAL FAIL</span>
+          </div>
+          <div class="legal-line">Statutory / Regulatory Mapping: <strong>PIPL 第51条(防泄露措施) / 第73条(匿名化不可复原) / 数据资产入表底稿核验</strong></div>
+          <div class="summary-banner" style="background:rgba(239, 68, 68, 0.14); border:1px solid #ef444440; color:#f8fafc;">
+            <code>[CRITICAL LEAK] H264 DPB Cross-Frame Contamination: 100.0% (4,329 blocks / 49 frames)</code>
+          </div>
+          <div class="meta-line">Target Input: <code>samples\synthetic_factory.mp4</code></div>
+          <table class="metrics-table">
+            <thead><tr><th>Verification Metric</th><th>Measured Value</th></tr></thead>
+            <tbody>
+              <tr><td class='m-key'>total_frames</td><td class='m-val'><code>60</code></td></tr>
+<tr><td class='m-key'>fault_seed_frame</td><td class='m-val'><code>10</code></td></tr>
+<tr><td class='m-key'>subsequent_frames_audited</td><td class='m-val'><code>49</code></td></tr>
+<tr><td class='m-key'>total_mvs_inspected</td><td class='m-val'><code>115500</code></td></tr>
+<tr><td class='m-key'>contaminated_frames</td><td class='m-val'><code>49</code></td></tr>
+<tr><td class='m-key'>contaminated_frame_ratio_pct</td><td class='m-val'><code>100.0</code></td></tr>
+<tr><td class='m-key'>contaminated_blocks</td><td class='m-val'><code>4329</code></td></tr>
+<tr><td class='m-key'>outside_roi_bleed_blocks</td><td class='m-val'><code>1547</code></td></tr>
+<tr><td class='m-key'>bframe_l1_backward_leaks</td><td class='m-val'><code>48</code></td></tr>
+<tr><td class='m-key'>scan_time_ms</td><td class='m-val'><code>228.53</code></td></tr>
+            </tbody>
+          </table>
+        </section>
+        
+        <section class="probe-card" style="border-left: 5px solid #ef4444;">
+          <div class="card-header">
+            <div>
+              <div class="probe-tag">VERIFICATION PROBE #2 · probe_sidechannel</div>
+              <h3>Helper-Data &amp; Feature Tensor Identity Side-Channel</h3>
+            </div>
+            <span class="badge" style="color:#ef4444; background:rgba(239, 68, 68, 0.14); border:1px solid #ef4444;">🔴 高危红灯 / CRITICAL FAIL</span>
+          </div>
+          <div class="legal-line">Statutory / Regulatory Mapping: <strong>PIPL 第73条(无法识别特定自然人且不能复原) / 数据出境安全评估</strong></div>
+          <div class="summary-banner" style="background:rgba(239, 68, 68, 0.14); border:1px solid #ef444440; color:#f8fafc;">
+            <code>[CRITICAL SIDE-CHANNEL] Identity Re-ID AUC = 1.0000 (Linear 1.0000 / MLP 1.0000 &gt;&gt; 0.55 threshold)</code>
+          </div>
+          <div class="meta-line">Target Input: <code>G:\可可粉\vis-sov-audit\samples\synthetic_sidechannel.npz</code></div>
+          <table class="metrics-table">
+            <thead><tr><th>Verification Metric</th><th>Measured Value</th></tr></thead>
+            <tbody>
+              <tr><td class='m-key'>n_samples</td><td class='m-val'><code>400</code></td></tr>
+<tr><td class='m-key'>feature_dim</td><td class='m-val'><code>64</code></td></tr>
+<tr><td class='m-key'>n_identities</td><td class='m-val'><code>8</code></td></tr>
+<tr><td class='m-key'>linear_probe_5fold_auc</td><td class='m-val'><code>1.0</code></td></tr>
+<tr><td class='m-key'>mlp_probe_5fold_auc</td><td class='m-val'><code>1.0</code></td></tr>
+<tr><td class='m-key'>max_identity_auc</td><td class='m-val'><code>1.0</code></td></tr>
+<tr><td class='m-key'>chance_baseline_auc</td><td class='m-val'><code>0.5</code></td></tr>
+<tr><td class='m-key'>scan_time_ms</td><td class='m-val'><code>326.47</code></td></tr>
+            </tbody>
+          </table>
+        </section>
+        
+        <section class="probe-card" style="border-left: 5px solid #ef4444;">
+          <div class="card-header">
+            <div>
+              <div class="probe-tag">VERIFICATION PROBE #3 · probe_transcode</div>
+              <h3>Cross-Codec Transcode C2PA / JUMBF / SEI Survival</h3>
+            </div>
+            <span class="badge" style="color:#ef4444; background:rgba(239, 68, 68, 0.14); border:1px solid #ef4444;">🔴 高危红灯 / CRITICAL FAIL</span>
+          </div>
+          <div class="legal-line">Statutory / Regulatory Mapping: <strong>《生成式人工智能服务管理暂行办法》内容标识跨转码留存核验</strong></div>
+          <div class="summary-banner" style="background:rgba(239, 68, 68, 0.14); border:1px solid #ef444440; color:#f8fafc;">
+            <code>[FAIL] C2PA Survival: 0.0% across real FFmpeg transcoding (H265, H264 + GOP change)</code>
+          </div>
+          <div class="meta-line">Target Input: <code>samples\synthetic_factory.mp4</code></div>
+          <table class="metrics-table">
+            <thead><tr><th>Verification Metric</th><th>Measured Value</th></tr></thead>
+            <tbody>
+              <tr><td class='m-key'>pre_transcode_c2pa_present</td><td class='m-val'><code>True</code></td></tr>
+<tr><td class='m-key'>transcode_hops_tested</td><td class='m-val'><code>2</code></td></tr>
+<tr><td class='m-key'>survived_hops</td><td class='m-val'><code>0</code></td></tr>
+<tr><td class='m-key'>c2pa_survival_rate_pct</td><td class='m-val'><code>0.0</code></td></tr>
+<tr><td class='m-key'>hops</td><td class='m-val'><code>[{&quot;target_codec&quot;: &quot;h265&quot;, &quot;gop_target&quot;: 60, &quot;transcode_ok&quot;: true, &quot;c2pa_jumbf_survived&quot;: false, &quot;bitstream_hash_match&quot;: false, &quot;output_size_bytes&quot;: 24277}, {&quot;target_codec&quot;: &quot;h264&quot;, &quot;gop_target&quot;: 60, &quot;transcode_ok&quot;: true, &quot;c2pa_jumbf_survived&quot;: false, &quot;bitstream_hash_match&quot;: false, &quot;output_size_bytes&quot;: 66480}]</code></td></tr>
+<tr><td class='m-key'>scan_time_ms</td><td class='m-val'><code>208.57</code></td></tr>
+            </tbody>
+          </table>
+        </section>
+        
+
+  <details>
+    <summary>展开完整机器可读 JSON 验证证据 / Raw JSON Verification Evidence</summary>
+    <pre>[
+  {
+    &quot;probe&quot;: &quot;probe_dpb_leak&quot;,
+    &quot;title&quot;: &quot;Codec DPB Cross-Frame Privacy Contamination&quot;,
+    &quot;status&quot;: &quot;RED&quot;,
+    &quot;input&quot;: &quot;samples\\synthetic_factory.mp4&quot;,
+    &quot;codec&quot;: &quot;h264&quot;,
+    &quot;resolution&quot;: &quot;640x480&quot;,
+    &quot;metrics&quot;: {
+      &quot;total_frames&quot;: 60,
+      &quot;fault_seed_frame&quot;: 10,
+      &quot;subsequent_frames_audited&quot;: 49,
+      &quot;total_mvs_inspected&quot;: 115500,
+      &quot;contaminated_frames&quot;: 49,
+      &quot;contaminated_frame_ratio_pct&quot;: 100.0,
+      &quot;contaminated_blocks&quot;: 4329,
+      &quot;outside_roi_bleed_blocks&quot;: 1547,
+      &quot;bframe_l1_backward_leaks&quot;: 48,
+      &quot;scan_time_ms&quot;: 228.53
+    },
+    &quot;summary&quot;: &quot;[CRITICAL LEAK] H264 DPB Cross-Frame Contamination: 100.0% (4,329 blocks / 49 frames)&quot;,
+    &quot;jurisdiction&quot;: &quot;CN&quot;,
+    &quot;legal_clause&quot;: &quot;PIPL 第51条(防泄露措施) / 第73条(匿名化不可复原) / 数据资产入表底稿核验&quot;
+  },
+  {
+    &quot;probe&quot;: &quot;probe_sidechannel&quot;,
+    &quot;title&quot;: &quot;Helper-Data &amp; Feature Tensor Identity Side-Channel&quot;,
+    &quot;status&quot;: &quot;RED&quot;,
+    &quot;input&quot;: &quot;G:\\可可粉\\vis-sov-audit\\samples\\synthetic_sidechannel.npz&quot;,
+    &quot;metrics&quot;: {
+      &quot;n_samples&quot;: 400,
+      &quot;feature_dim&quot;: 64,
+      &quot;n_identities&quot;: 8,
+      &quot;linear_probe_5fold_auc&quot;: 1.0,
+      &quot;mlp_probe_5fold_auc&quot;: 1.0,
+      &quot;max_identity_auc&quot;: 1.0,
+      &quot;chance_baseline_auc&quot;: 0.5,
+      &quot;scan_time_ms&quot;: 326.47
+    },
+    &quot;summary&quot;: &quot;[CRITICAL SIDE-CHANNEL] Identity Re-ID AUC = 1.0000 (Linear 1.0000 / MLP 1.0000 &gt;&gt; 0.55 threshold)&quot;,
+    &quot;jurisdiction&quot;: &quot;CN&quot;,
+    &quot;legal_clause&quot;: &quot;PIPL 第73条(无法识别特定自然人且不能复原) / 数据出境安全评估&quot;
+  },
+  {
+    &quot;probe&quot;: &quot;probe_transcode&quot;,
+    &quot;title&quot;: &quot;Cross-Codec Transcode C2PA / JUMBF / SEI Survival&quot;,
+    &quot;status&quot;: &quot;RED&quot;,
+    &quot;input&quot;: &quot;samples\\synthetic_factory.mp4&quot;,
+    &quot;metrics&quot;: {
+      &quot;pre_transcode_c2pa_present&quot;: true,
+      &quot;transcode_hops_tested&quot;: 2,
+      &quot;survived_hops&quot;: 0,
+      &quot;c2pa_survival_rate_pct&quot;: 0.0,
+      &quot;hops&quot;: [
+        {
+          &quot;target_codec&quot;: &quot;h265&quot;,
+          &quot;gop_target&quot;: 60,
+          &quot;transcode_ok&quot;: true,
+          &quot;c2pa_jumbf_survived&quot;: false,
+          &quot;bitstream_hash_match&quot;: false,
+          &quot;output_size_bytes&quot;: 24277
+        },
+        {
+          &quot;target_codec&quot;: &quot;h264&quot;,
+          &quot;gop_target&quot;: 60,
+          &quot;transcode_ok&quot;: true,
+          &quot;c2pa_jumbf_survived&quot;: false,
+          &quot;bitstream_hash_match&quot;: false,
+          &quot;output_size_bytes&quot;: 66480
+        }
+      ],
+      &quot;scan_time_ms&quot;: 208.57
+    },
+    &quot;summary&quot;: &quot;[FAIL] C2PA Survival: 0.0% across real FFmpeg transcoding (H265, H264 + GOP change)&quot;,
+    &quot;jurisdiction&quot;: &quot;CN&quot;,
+    &quot;legal_clause&quot;: &quot;《生成式人工智能服务管理暂行办法》内容标识跨转码留存核验&quot;
+  }
+]</pre>
+  </details>
+
+  <footer>
+    Generated locally by <strong>vis-sov-audit</strong> (Apache-2.0). Pure technical verification package — zero data uploaded.
+  </footer>
+</div>
+</body>
+</html>
