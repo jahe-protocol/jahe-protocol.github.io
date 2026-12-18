@@ -1,46 +1,38 @@
 import React from 'react';
 
 /**
- * JAHE — Geometric Monogram faithfully refined from the founder's handwritten signature.
- * Preserves the exact intertwined J · A · H · E topology:
- * - Top cantilevered bar (J / E cap)
- * - Continuous diagonal spine: left J-hook -> A apex -> right leg -> horizontal E-foot
- * - Horizon crossbar unifying the J-hook, A-bar, H-bridge, and E-mid bar
+ * JAHE — Golden-Ratio Architectural Monogram
+ * Features laser-cut golden-ratio gaps (S2=12.40), 0.618 horizon crossbar,
+ * and thick-to-thin optical blade contrast (S1=20.06 / S3=7.66, slope ±1/φ).
  */
 export default function JaheMark({ className = 'w-8 h-6' }) {
   return (
     <svg
-      viewBox="0 0 48 36"
+      viewBox="110 88 378 238"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
       aria-hidden="true"
     >
-      {/* 1. Top cantilevered bar */}
-      <path
-        d="M8 7H34.5"
-        stroke="currentColor"
-        strokeWidth="2.5"
-        strokeLinecap="square"
-      />
+      <g transform="translate(1.2, 0)" fill="currentColor">
+        {/* Top precision beam split by A apex */}
+        <polygon points="124.73,123.63 268.76,123.63 264.02,131.29 120.00,131.29" />
+        <polygon points="333.30,123.63 442.81,123.63 447.54,131.29 338.04,131.29" />
 
-      {/* 2. Core intertwined spine: left J-hook -> A apex -> right leg -> horizontal E-foot */}
-      <path
-        d="M9.5 19.5L14.5 29L21.5 7.5L29 29H40.5"
-        stroke="currentColor"
-        strokeWidth="2.5"
-        strokeLinecap="square"
-        strokeLinejoin="miter"
-        strokeMiterlimit="8"
-      />
+        {/* Mid horizon beam at 0.618 height */}
+        <polygon points="117.63,228.68 345.49,228.68 350.22,236.34 122.37,236.34" />
+        <polygon points="398.23,228.68 455.21,228.68 459.94,236.34 402.96,236.34" />
 
-      {/* 3. Horizon crossbar unifying J-hook, A, H & E */}
-      <path
-        d="M9.5 19.5H33.5"
-        stroke="currentColor"
-        strokeWidth="2.5"
-        strokeLinecap="square"
-      />
+        {/* Left wing blade J */}
+        <polygon points="130.03,248.74 153.61,248.74 179.81,291.13 172.52,317.49" />
+
+        {/* Center ascending blade A-left */}
+        <polygon points="301.03,95.00 293.74,121.36 172.52,317.49 179.81,291.13" />
+
+        {/* Right primary strut A-right + bottom E extension */}
+        <polygon points="301.03,95.00 428.51,301.26 404.93,301.26 293.74,121.36" />
+        <polygon points="404.93,293.60 475.27,293.60 480.00,301.26 404.93,301.26" />
+      </g>
     </svg>
   );
 }

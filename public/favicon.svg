@@ -1,8 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
-  <rect width="48" height="48" fill="#0D0D0F" />
-  <g transform="translate(0, 6)" stroke="#FFFFFF" stroke-width="2.7" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="8">
-    <path d="M8 7H34.5" />
-    <path d="M9.5 19.5L14.5 29L21.5 7.5L29 29H40.5" />
-    <path d="M9.5 19.5H33.5" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" fill="none">
+  <rect width="420" height="420" fill="#060709" />
+  <g transform="translate(-88.8, 3.75)" fill="#F4F7FC">
+    <polygon points="124.73,123.63 268.76,123.63 264.02,131.29 120.00,131.29" />
+    <polygon points="333.30,123.63 442.81,123.63 447.54,131.29 338.04,131.29" />
+    <polygon points="117.63,228.68 345.49,228.68 350.22,236.34 122.37,236.34" />
+    <polygon points="398.23,228.68 455.21,228.68 459.94,236.34 402.96,236.34" />
+    <polygon points="130.03,248.74 153.61,248.74 179.81,291.13 172.52,317.49" />
+    <polygon points="301.03,95.00 293.74,121.36 172.52,317.49 179.81,291.13" />
+    <polygon points="301.03,95.00 428.51,301.26 404.93,301.26 293.74,121.36" />
+    <polygon points="404.93,293.60 475.27,293.60 480.00,301.26 404.93,301.26" />
   </g>
 </svg>
