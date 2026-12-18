@@ -17,7 +17,7 @@ export default function ArchitectureSection() {
       <div className="relative w-full h-[380px] sm:h-[480px] lg:h-[540px] overflow-hidden border-b border-white/[0.08]">
         <img
           src="/images/hardware-edge-gateway.jpg"
-          alt="JAHE Edge Computing Hardware"
+          alt="Edge Computing Hardware"
           className="w-full h-full object-cover object-center opacity-90"
         />
         <div

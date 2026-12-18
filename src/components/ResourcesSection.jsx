@@ -60,7 +60,7 @@ export default function ResourcesSection() {
             {/* Download & Online Read Actions */}
             <div className="mt-8 flex flex-wrap gap-3">
               <a
-                href="/downloads/JAHE_Whitepaper_2027_EN.pdf"
+                href="/downloads/Multimodal_Compliance_Whitepaper_2027_EN.pdf"
                 download
                 className="inline-flex items-center gap-2 px-5 py-3 bg-white hover:bg-[#3B82F6] text-[#09090B] hover:text-white text-[13px] font-medium transition-colors"
               >
@@ -68,7 +68,7 @@ export default function ResourcesSection() {
                 {res.wp.btnEnPdf}
               </a>
               <a
-                href="/downloads/JAHE_Whitepaper_2027_ZH.pdf"
+                href="/downloads/Multimodal_Compliance_Whitepaper_2027_ZH.pdf"
                 download
                 className="inline-flex items-center gap-2 px-5 py-3 bg-white/[0.08] hover:bg-white/[0.16] text-white border border-white/[0.16] text-[13px] font-medium transition-colors"
               >

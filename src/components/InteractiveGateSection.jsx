@@ -67,11 +67,11 @@ export default function InteractiveGateSection() {
           dir="ltr"
           className="mt-6 relative w-full h-[420px] sm:h-[500px] overflow-hidden border border-black/[0.12] bg-[#ECECE8] select-none"
         >
-          {/* RIGHT LAYER: JAHE Crisp Optical State */}
+          {/* RIGHT LAYER: Verified Crisp Optical State */}
           <div className="absolute inset-0">
             <img
               src="/images/prism-orthogonal.jpg"
-              alt="JAHE Verified"
+              alt="Verified Optical Gate"
               className="w-full h-full object-cover object-center brightness-[1.04] contrast-[1.04]"
               draggable={false}
             />

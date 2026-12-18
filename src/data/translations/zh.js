@@ -10,8 +10,8 @@ import {
 
 export const zh = {
   ...en,
-  metaTitle: 'JAHE 具身多模态合规 — 具身智能多模态隐私与合规基础设施',
-  brandDisplay: 'JAHE',
+  metaTitle: '具身智能多模态隐私与合规基础设施',
+  brandDisplay: '',
   brandSub: '具身多模态合规',
   location: '中国 · 武汉',
   nav: [
@@ -52,11 +52,11 @@ export const zh = {
   simulator: {
     eyebrow: '02 / 效果与风险对比',
     title: '为什么传统脱敏防不住真实业务风险？',
-    subtitle: '切换下方三大高频业务场景并拖动中央滑块，直观对比传统做法与 JAHE 在合规、精度与成本上的本质差距。',
+    subtitle: '切换下方三大高频业务场景并拖动中央滑块，直观对比传统做法与本体系在合规、精度与成本上的本质差距。',
     patentPrefix: '专利申请中',
     dragHint: '左右拖动对比',
     legacyTag: '传统方案痛点',
-    verifiedTag: 'JAHE 确定性防护',
+    verifiedTag: '本体系确定性防护',
     scenarios: [
       {
         id: 'compliance', code: '场景 01', name: '视频压缩转码与跨国合规验收', patents: 'P2 · P3 · P6',
@@ -66,7 +66,7 @@ export const zh = {
           { k: 'AI 清晰换脸审核结果', v: '100% 误判拦截' },
           { k: '凭证暗藏隐私线索风险', v: '高危（可追踪身份）' },
         ],
-        rightLabel: 'JAHE 零原图验真',
+        rightLabel: '本体系零原图验真',
         rightMetrics: [
           { k: '视频转码后验真存活率', v: '100% 稳定通过' },
           { k: 'AI 清晰换脸审核结果', v: '100% 准确放行' },
@@ -81,7 +81,7 @@ export const zh = {
           { k: '打黑块后 AI 识别精度', v: '暴跌至 50%' },
           { k: '传统验证报文带宽占用', v: '4,568 字节 / 次' },
         ],
-        rightLabel: 'JAHE 隐空间防泄密',
+        rightLabel: '本体系隐空间防泄密',
         rightMetrics: [
           { k: '黑客逆向还原人脸风险', v: '压至盲猜水平' },
           { k: '云端大模型业务精度', v: '100% 保持（反超原图）' },
@@ -96,7 +96,7 @@ export const zh = {
           { k: '高速运动打码错位漏出', v: '43.42%' },
           { k: '全解码二次审核算力开销', v: '高功耗 / 易卡顿' },
         ],
-        rightLabel: 'JAHE 端侧底层门控',
+        rightLabel: '本体系端侧底层门控',
         rightMetrics: [
           { k: '视频编码跨帧泄密率', v: '0.0% 彻底清零' },
           { k: '实时控制与避障附加延迟', v: '0 ms（物理独立）' },
@@ -198,6 +198,6 @@ export const zh = {
   footer: {
     tagline: '直击具身智能 RGB、3D 深度点云、IMU 与端云多模态特征隐私风险，让数据安全出境、合规上云、全程可验。',
     bottomRight: '全栈自主知识产权底座 · 具身智能多模态合规',
-    copyright: '© 2026 JAHE. ALL RIGHTS RESERVED.',
+    copyright: '© 2026 ALL RIGHTS RESERVED.',
   },
 };

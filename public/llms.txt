@@ -1,4 +1,4 @@
-# JAHE — Embodied Multimodal Privacy & Compliance Infrastructure
+# Embodied Multimodal Privacy & Compliance Infrastructure
 
 > Open, modular, zero-original-data privacy and compliance foundation engineered specifically for the multimodal privacy risks of embodied AI—spanning RGB video, 3D depth/point clouds, IMU motion streams, and edge-cloud VLA/Mamba/ViT latent features. Cloud- and silicon-agnostic, runs on commodity CPUs, aligned with EU, US, and APAC statutory compliance frameworks. Patent-pending core architecture (filed Dec 2026).
 
@@ -17,8 +17,8 @@
 - **China**: PIPL (Art. 51/73), Data Security Law, Ministry of Finance Data-Asset Capitalization rules (GB/Z 220-2026, YD/T 6771-2026, GB/T 46068-2025).
 
 ## Public Downloads & Open-Source Verification Toolkit
-- 2027 Technical Whitepaper (English PDF): `/downloads/JAHE_Whitepaper_2027_EN.pdf`
-- 2027 Technical Whitepaper (Chinese PDF): `/downloads/JAHE_Whitepaper_2027_ZH.pdf`
+- 2027 Technical Whitepaper (English PDF): `/downloads/Multimodal_Compliance_Whitepaper_2027_EN.pdf`
+- 2027 Technical Whitepaper (Chinese PDF): `/downloads/Multimodal_Compliance_Whitepaper_2027_ZH.pdf`
 - 2027 Technical Whitepaper (Online HTML EN / ZH): `/downloads/whitepaper_2027_en.html`, `/downloads/whitepaper_2027_zh.html`
 - Open-Source Multi-Jurisdiction Verification Package (`vis-sov-audit`, Apache-2.0): GitHub (`https://github.com/jahe-protocol/vis-sov-audit`) & Offline Archive (`/downloads/vis-sov-audit-v1.0.zip`)
 - Live Sample Verification Reports (EU & China): `/downloads/sample_report_eu.html`, `/downloads/sample_report_cn.html`

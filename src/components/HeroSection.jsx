@@ -14,7 +14,7 @@ export default function HeroSection() {
       <div className="absolute inset-0 z-0">
         <img
           src="/images/hero-optical-module.jpg"
-          alt="JAHE Precision Optical Sensor & Quartz Prism"
+          alt="Precision Optical Sensor & Quartz Prism"
           className={`w-full h-full object-cover object-[72%_52%] sm:object-[62%_50%] scale-[1.01] ${
             isRtl ? '-scale-x-100' : ''
           }`}

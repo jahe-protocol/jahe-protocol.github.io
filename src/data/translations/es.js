@@ -2,8 +2,8 @@ import { en } from './en';
 
 export const es = {
   ...en,
-  metaTitle: 'JAHE — Infraestructura de Privacidad Multimodal para IA Encarnada',
-  brandDisplay: 'JAHE',
+  metaTitle: 'Infraestructura de Privacidad Multimodal para IA Encarnada',
+  brandDisplay: '',
   brandSub: 'Cumplimiento Multimodal',
   location: 'Multijurisdicción · UE / EE. UU. / APAC',
   nav: [
@@ -50,11 +50,11 @@ export const es = {
     ...en.simulator,
     eyebrow: '02 / Comparativa de Riesgo y Valor',
     title: 'Por qué el ocultamiento tradicional falla en operación real',
-    subtitle: 'Alterne entre tres escenarios clave y deslice el divisor central para comparar las soluciones tradicionales frente a la protección determinista JAHE.',
+    subtitle: 'Alterne entre tres escenarios clave y deslice el divisor central para comparar las soluciones tradicionales frente a la protección determinista.',
     patentPrefix: 'Patente en trámite',
     dragHint: 'DESLIZAR PARA COMPARAR',
     legacyTag: 'Riesgos tradicionales',
-    verifiedTag: 'Verificado JAHE',
+    verifiedTag: 'Verificado',
     scenarios: [
       {
         id: 'compliance', code: 'CASO 01', name: 'Transcodificación y Auditoría Global', patents: 'P2 · P3 · P6',
@@ -64,7 +64,7 @@ export const es = {
           { k: 'Auditoría de cambio facial IA', v: '100% falsos rechazos' },
           { k: 'Fuga oculta en metadatos', v: 'Riesgo crítico' },
         ],
-        rightLabel: 'Verificación Ciega JAHE',
+        rightLabel: 'Verificación Ciega',
         rightMetrics: [
           { k: 'Verificación tras transcodificar', v: '100% supervivencia' },
           { k: 'Auditoría de cambio facial IA', v: '100% aprobación precisa' },
@@ -79,7 +79,7 @@ export const es = {
           { k: 'Precisión IA con cuadro negro', v: 'Cae al 50%' },
           { k: 'Paquete tradicional', v: '4.568 bytes' },
         ],
-        rightLabel: 'Protección Latente JAHE',
+        rightLabel: 'Protección Latente',
         rightMetrics: [
           { k: 'Riesgo de reconstrucción facial', v: 'Nivel aleatorio' },
           { k: 'Precisión de IA en la nube', v: '100% conservada' },
@@ -94,7 +94,7 @@ export const es = {
           { k: 'Fuga en movimiento rápido', v: '43,42%' },
           { k: 'Consumo de decodificación total', v: 'Alto coste / Latencia' },
         ],
-        rightLabel: 'Compuerta Códec JAHE',
+        rightLabel: 'Compuerta Códec',
         rightMetrics: [
           { k: 'Fuga entre fotogramas', v: '0,0% eliminada' },
           { k: 'Retraso añadido al control', v: '0 ms (Aislado)' },
@@ -103,7 +103,7 @@ export const es = {
       },
     ],
     challenges: [
-      { id: 'c1', tag: 'Desafío 01 · Cumplimiento Transfronterizo', title: 'La transcodificación rompe las pruebas y frena la exportación', breakthrough: 'Incluso tras recomprimir en H.264, H.265 o AV1, terceros verifican la privacidad y la integridad sin ver los originales.', stat: 'Tradicional 0% → JAHE 100%' },
+      { id: 'c1', tag: 'Desafío 01 · Cumplimiento Transfronterizo', title: 'La transcodificación rompe las pruebas y frena la exportación', breakthrough: 'Incluso tras recomprimir en H.264, H.265 o AV1, terceros verifican la privacidad y la integridad sin ver los originales.', stat: 'Tradicional 0% → 100%' },
       { id: 'c2', tag: 'Desafío 02 · Precisión vs Privacidad', title: 'El ocultamiento ciega la IA; los rasgos crudos exponen rostros', breakthrough: 'Separamos geometría espacial e identidad en el borde: precisión IA intacta y 94,3% menos tráfico.', stat: 'Precisión IA intacta · 94,3% ahorro' },
       { id: 'c3', tag: 'Desafío 03 · Fugas de Códec e IA Generativa', title: 'Los códecs filtran rostros fantasma y rechazan el cambio facial IA', breakthrough: 'Bloquea fugas de referencia (0,0%) y prueba el anonimato por IA generativa con menos de 1 KB.', stat: '0,0% fuga códec · 100% paso cambio facial' },
     ],
@@ -197,6 +197,6 @@ export const es = {
   footer: {
     tagline: 'Datos multimodales (RGB, profundidad 3D, IMU y rasgos VLA) conformes, verificables y sin fugas para IA encarnada y flotas autónomas.',
     bottomRight: 'CARTERA DE PROPIEDAD INTELECTUAL PROPIA',
-    copyright: '© 2026 JAHE. TODOS LOS DERECHOS RESERVADOS.',
+    copyright: '© 2026 TODOS LOS DERECHOS RESERVADOS.',
   },
 };

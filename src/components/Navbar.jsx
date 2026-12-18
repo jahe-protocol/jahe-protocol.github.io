@@ -44,18 +44,12 @@ export default function Navbar() {
       }`}
     >
       <div className="max-w-[1440px] mx-auto px-6 sm:px-12 h-16 flex items-center justify-between gap-4">
-        {/* Minimalist Wordmark + Founder Monogram */}
+        {/* Pure Geometric Brand Mark + Minimal Subtitle */}
         <a href="#top" className="flex items-center gap-3 group shrink-0">
-          <JaheMark className="w-7 h-6 text-[#0D0D0F] group-hover:text-[#1E40AF] transition-colors" />
-          <div className="flex items-baseline gap-2.5">
-            <span className="font-mono text-[13.5px] font-semibold tracking-[0.2em] text-[#0D0D0F]">
-              {t.brandDisplay}
-            </span>
-            <span className="hidden xl:inline text-black/20">/</span>
-            <span className="hidden xl:inline text-[12.5px] font-medium tracking-wider text-[#525252] group-hover:text-[#0D0D0F] transition-colors">
-              {t.brandSub}
-            </span>
-          </div>
+          <JaheMark className="w-8 h-6 text-[#0D0D0F] group-hover:text-[#1E40AF] transition-colors" />
+          <span className="hidden sm:inline text-[12.5px] font-medium tracking-wider text-[#525252] group-hover:text-[#0D0D0F] transition-colors">
+            {t.brandSub}
+          </span>
         </a>
 
         {/* Desktop Nav */}

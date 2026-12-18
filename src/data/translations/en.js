@@ -1,6 +1,6 @@
 export const en = {
-  metaTitle: 'JAHE — Embodied Multimodal Privacy & Compliance Infrastructure',
-  brandDisplay: 'JAHE',
+  metaTitle: 'Embodied Multimodal Privacy & Compliance Infrastructure',
+  brandDisplay: '',
   brandSub: 'Multimodal Compliance',
   location: 'Multi-Jurisdiction · EU / US / APAC',
   nav: [
@@ -59,11 +59,11 @@ export const en = {
     eyebrow: '02 / Risk & Value Comparison',
     title: 'Why legacy redaction fails in real operations',
     subtitle:
-      'Switch between three critical business scenarios and drag the divider to compare legacy limitations against JAHE deterministic protection.',
+      'Switch between three critical business scenarios and drag the divider to compare legacy limitations against our deterministic protection.',
     patentPrefix: 'Patent-Pending',
     dragHint: 'DRAG TO COMPARE',
     legacyTag: 'Legacy Risks',
-    verifiedTag: 'JAHE Verified',
+    verifiedTag: 'Verified Gate',
     scenarios: [
       {
         id: 'compliance',
@@ -76,7 +76,7 @@ export const en = {
           { k: 'AI crisp face-swap audit', v: '100% False Rejection' },
           { k: 'Hidden identity leakage in proofs', v: 'Critical Risk' },
         ],
-        rightLabel: 'JAHE Blind Verification',
+        rightLabel: 'Zero-Original Blind Verification',
         rightMetrics: [
           { k: 'Verification after transcoding', v: '100% Survival' },
           { k: 'AI crisp face-swap audit', v: '100% Accurate Pass' },
@@ -94,7 +94,7 @@ export const en = {
           { k: 'AI accuracy after black masking', v: 'Drops to 50%' },
           { k: 'Legacy verification packet size', v: '4,568 Bytes / frame' },
         ],
-        rightLabel: 'JAHE Latent Protection',
+        rightLabel: 'Latent-Space Protection',
         rightMetrics: [
           { k: 'Face reconstruction risk by attackers', v: 'Random-Guess Floor' },
           { k: 'Cloud AI task accuracy', v: '100% Retained' },
@@ -112,7 +112,7 @@ export const en = {
           { k: 'High-speed motion leakage rate', v: '43.42%' },
           { k: 'Full-decode audit compute cost', v: 'High Power / Lag' },
         ],
-        rightLabel: 'JAHE Codec-Level Gate',
+        rightLabel: 'Codec-Level Gate',
         rightMetrics: [
           { k: 'Codec cross-frame leakage', v: '0.0% Eliminated' },
           { k: 'Real-time control added delay', v: '0 ms (Isolated)' },
@@ -127,7 +127,7 @@ export const en = {
         title: 'Transcoding breaks legacy proofs, stalling data export',
         breakthrough:
           'Even after H.264, H.265, or AV1 transcoding, auditors and overseas clouds can verify privacy redaction and scene integrity in milliseconds—without ever seeing raw originals.',
-        stat: 'Legacy survival 0% → JAHE 100%',
+        stat: 'Legacy survival 0% → Our Stack 100%',
       },
       {
         id: 'utility-vs-privacy',
@@ -233,24 +233,24 @@ export const en = {
         id: 'transcode',
         label: 'Compliance Survival (Transcoding)',
         subtitle: 'Whether third parties can still verify redaction after H.264 / H.265 / AV1 re-encoding',
-        footnote: 'Executive Takeaway: Standard cryptographic signing (C2PA) drops to 0% after transcoding; JAHE maintains 98%–100% survival for uninterrupted global data pipelines.',
+        footnote: 'Executive Takeaway: Standard cryptographic signing (C2PA) drops to 0% after transcoding; Our stack maintains 98%–100% survival for uninterrupted global data pipelines.',
         items: [
           { name: 'Legacy Media Signing (C2PA after transcoding)', value: 0, display: '0.0%', highlight: false },
-          { name: 'JAHE · Lightweight Blind Audit (Full)', value: 98.33, display: '98.33%', highlight: true },
-          { name: 'JAHE · Enterprise Protocol Gate (BCH)', value: 100, display: '100.0%', highlight: true },
-          { name: 'JAHE · AI Face-Swap ZKP (H.264 CRF 20→26)', value: 100, display: '100.0%', highlight: true },
+          { name: 'Our Stack · Lightweight Blind Audit (Full)', value: 98.33, display: '98.33%', highlight: true },
+          { name: 'Our Stack · Enterprise Protocol Gate (BCH)', value: 100, display: '100.0%', highlight: true },
+          { name: 'Our Stack · AI Face-Swap ZKP (H.264 CRF 20→26)', value: 100, display: '100.0%', highlight: true },
         ],
       },
       {
         id: 'reid',
         label: 'Anti-Reconstruction Safety (Lower = Safer)',
         subtitle: 'Probability an attacker recovers real identity after retraining on cloud features (random guess ≈ 12.5%)',
-        footnote: 'Executive Takeaway: Raw uploads or naive post-hoc redaction leave 58%–86% recovery risk; JAHE suppresses identity recovery down to random-guess levels.',
+        footnote: 'Executive Takeaway: Raw uploads or naive post-hoc redaction leave 58%–86% recovery risk; Our stack suppresses identity recovery down to random-guess levels.',
         items: [
           { name: 'Naive Post-Hoc Redaction (Broken under retraining)', value: 85.75, display: '85.8% Risk', highlight: false },
           { name: 'Raw Features Uploaded to Cloud', value: 64.5, display: '64.5% Risk', highlight: false },
-          { name: 'JAHE · Mainstream ViT / CLIP Protection', value: 20.6, display: '20.6% Protected', highlight: true },
-          { name: 'JAHE · Next-Gen Mamba / ConvNeXt', value: 10.5, display: '10.5% Floor', highlight: true },
+          { name: 'Our Stack · Mainstream ViT / CLIP Protection', value: 20.6, display: '20.6% Protected', highlight: true },
+          { name: 'Our Stack · Next-Gen Mamba / ConvNeXt', value: 10.5, display: '10.5% Floor', highlight: true },
         ],
       },
       {
@@ -262,7 +262,7 @@ export const en = {
           { name: 'H.264 Unprotected Baseline (49 frames polluted)', value: 100, display: '100.0% Leak', highlight: false },
           { name: 'AV1 Unprotected Baseline', value: 34.69, display: '34.7% Leak', highlight: false },
           { name: 'H.265 Unprotected Baseline', value: 32.65, display: '32.7% Leak', highlight: false },
-          { name: 'With JAHE Codec Gate (H.264 / H.265 / AV1)', value: 2, display: '0.0% Eliminated', highlight: true },
+          { name: 'With Our Codec Gate (H.264 / H.265 / AV1)', value: 2, display: '0.0% Eliminated', highlight: true },
         ],
       },
       {
@@ -272,9 +272,9 @@ export const en = {
         footnote: 'Executive Takeaway: Removing mask coordinates saves 94.3% bandwidth on edge-cloud inference, while AI face-swap proofs fit under 1 KB—directly lowering cloud egress bills.',
         items: [
           { name: 'Legacy Coordinate-Carrying Audit Packet (100%)', value: 100, display: '4,568 Bytes', highlight: false },
-          { name: 'JAHE · 0-Slot Cloud Audit (-94.3%)', value: 5.7, display: '260 B · 0.0094 ms', highlight: true },
-          { name: 'JAHE · Delta Video Integrity (-75.3%)', value: 3.5, display: '159 B · 2.0 ms', highlight: true },
-          { name: 'JAHE · AI Face-Swap ZKP Core Proof', value: 20.3, display: '928 B (< 1 KB)', highlight: true },
+          { name: 'Our Stack · 0-Slot Cloud Audit (-94.3%)', value: 5.7, display: '260 B · 0.0094 ms', highlight: true },
+          { name: 'Our Stack · Delta Video Integrity (-75.3%)', value: 3.5, display: '159 B · 2.0 ms', highlight: true },
+          { name: 'Our Stack · AI Face-Swap ZKP Core Proof', value: 20.3, display: '928 B (< 1 KB)', highlight: true },
         ],
       },
     ],
@@ -425,7 +425,7 @@ export const en = {
 
   solutions: {
     eyebrow: '07 / Deployment & Integration',
-    title: 'How your industry deploys JAHE',
+    title: 'How your industry deploys our stack',
     subtitle:
       'Drop-in SDKs, standalone audit gateways, codec IP cores, or patent-pool licensing—engineered to fit existing production lines.',
     patentComboPrefix: 'Patent-Pending',
@@ -543,6 +543,6 @@ export const en = {
   footer: {
     tagline: 'Compliant, verifiable, and leak-proof multimodal data (RGB, 3D depth, IMU & VLA features) for embodied AI, robotics, and autonomous fleets.',
     bottomRight: 'PROPRIETARY EMBODIED MULTIMODAL COMPLIANCE IP',
-    copyright: '© 2026 JAHE. ALL RIGHTS RESERVED.',
+    copyright: '© 2026 ALL RIGHTS RESERVED.',
   },
 };
