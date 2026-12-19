@@ -210,7 +210,7 @@ export const benchmarkTabs = [
 
 export const patentsList = [
   {
-    code: 'VP-2026-P0-V38',
+    code: 'CN2026120653554',
     shortId: 'P0 · 母案',
     layer: 'layer-edge',
     layerLabel: '设备采集安全',
@@ -231,7 +231,7 @@ export const patentsList = [
     ],
   },
   {
-    code: 'VP-2026-P1-V16',
+    code: 'CN202612065354X',
     shortId: 'P1 · 专利一',
     layer: 'layer-split',
     layerLabel: '端云大模型安全',
@@ -252,7 +252,7 @@ export const patentsList = [
     ],
   },
   {
-    code: 'VP-2026-P2-V18',
+    code: 'CN2026120653535',
     shortId: 'P2 · 专利二',
     layer: 'layer-blind',
     layerLabel: '跨境零原图验真',
@@ -273,7 +273,7 @@ export const patentsList = [
     ],
   },
   {
-    code: 'VP-2026-P3-V10',
+    code: 'CN2026120653465',
     shortId: 'P3 · 专利三',
     layer: 'layer-blind',
     layerLabel: '行业协议总闸',
@@ -294,7 +294,7 @@ export const patentsList = [
     ],
   },
   {
-    code: 'VP-2026-P4-V10',
+    code: 'CN2026120653501',
     shortId: 'P4 · 专利四',
     layer: 'layer-edge',
     layerLabel: '芯片与视频流防泄密',
@@ -315,7 +315,7 @@ export const patentsList = [
     ],
   },
   {
-    code: 'VP-2026-P5-V10',
+    code: 'CN2026120653499',
     shortId: 'P5 · 专利五',
     layer: 'layer-split',
     layerLabel: '新一代架构与省流网关',
@@ -336,7 +336,7 @@ export const patentsList = [
     ],
   },
   {
-    code: 'VP-2026-P6-V10',
+    code: 'CN2026120653484',
     shortId: 'P6 · 专利六',
     layer: 'layer-blind',
     layerLabel: 'AI 清晰换脸合规',

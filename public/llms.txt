@@ -1,6 +1,6 @@
 # Embodied Multimodal Privacy & Compliance Infrastructure
 
-> Open, modular, zero-original-data privacy and compliance foundation engineered specifically for the multimodal privacy risks of embodied AI—spanning RGB video, 3D depth/point clouds, IMU motion streams, and edge-cloud VLA/Mamba/ViT latent features. Cloud- and silicon-agnostic, runs on commodity CPUs, aligned with EU, US, and APAC statutory compliance frameworks. Patent-pending core architecture (filed Dec 2026).
+> Open, modular, zero-original-data privacy and compliance foundation engineered specifically for the multimodal privacy risks of embodied AI—spanning RGB video, 3D depth/point clouds, IMU motion streams, and edge-cloud VLA/Mamba/ViT latent features. Cloud- and silicon-agnostic, runs on commodity CPUs, aligned with EU, US, and APAC statutory compliance frameworks. Patent-pending core architecture (7 CNIPA invention applications filed 2026-12-17: CN2026120653554, CN202612065354X, CN2026120653535, CN2026120653465, CN2026120653501, CN2026120653499, CN2026120653484).
 
 ## Core Value Proposition
 - **Zero Lock-In**: Compatible with any public/private cloud, camera ISP, or edge CPU; TEE-decoupled so footage remains 100% self-verifiable even when hardware signatures are stripped across borders.

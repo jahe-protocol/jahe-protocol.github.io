@@ -302,7 +302,7 @@ export const en = {
     inquireCta: 'Inquire Licensing',
     list: [
       {
-        code: 'VP-2026-P0-V38', shortId: 'P0 · Anchor', layer: 'layer-edge', layerLabel: 'Device Capture',
+        code: 'CN2026120653554', shortId: 'P0 · Anchor', layer: 'layer-edge', layerLabel: 'Device Capture',
         execTitle: 'Zero-Delay Control & High-Speed Motion Protection',
         execSummary: 'Keeps robot/vehicle real-time obstacle avoidance uninterrupted while preventing fast-motion redaction misses.',
         title: 'Embodied-AI Sensor Outbound Footprint Verification Method & Device',
@@ -319,7 +319,7 @@ export const en = {
         ],
       },
       {
-        code: 'VP-2026-P1-V16', shortId: 'P1', layer: 'layer-split', layerLabel: 'Edge-Cloud AI',
+        code: 'CN202612065354X', shortId: 'P1', layer: 'layer-split', layerLabel: 'Edge-Cloud AI',
         execTitle: 'Anti-Reconstruction Engine for Mainstream ViT Models',
         execSummary: 'Retains spatial interaction accuracy in cloud inference while preventing attackers from reconstructing user faces.',
         title: 'Split-Inference Sparse Key-Value Decoupling Method, Connector & System',
@@ -336,7 +336,7 @@ export const en = {
         ],
       },
       {
-        code: 'VP-2026-P2-V18', shortId: 'P2', layer: 'layer-blind', layerLabel: 'Blind Audit',
+        code: 'CN2026120653535', shortId: 'P2', layer: 'layer-blind', layerLabel: 'Blind Audit',
         execTitle: 'Transcode-Resilient Zero-Original Redaction Proof',
         execSummary: 'Allows overseas clouds to verify redaction and background integrity after compression without seeing raw images.',
         title: 'Redactable Visual Commitment & Blind Verification Method, System & Gateway',
@@ -353,7 +353,7 @@ export const en = {
         ],
       },
       {
-        code: 'VP-2026-P3-V10', shortId: 'P3', layer: 'layer-blind', layerLabel: 'Protocol Gate',
+        code: 'CN2026120653465', shortId: 'P3', layer: 'layer-blind', layerLabel: 'Protocol Gate',
         execTitle: 'Universal Side-Channel Blocking & Multi-Hop Audit Gate',
         execSummary: 'Unifies black-box, mosaic, and blur verification while blocking hidden metadata leaks across multi-hop transfers.',
         title: 'Lossy-Resilient Visual Integrity Side-Channel Blocking Method, Gateway & System',
@@ -370,7 +370,7 @@ export const en = {
         ],
       },
       {
-        code: 'VP-2026-P4-V10', shortId: 'P4', layer: 'layer-edge', layerLabel: 'Codec & Chips',
+        code: 'CN2026120653501', shortId: 'P4', layer: 'layer-edge', layerLabel: 'Codec & Chips',
         execTitle: 'Codec-Level Cross-Frame Face Ghosting Blocker',
         execSummary: 'Runs inside H.264/H.265/AV1 streams without full decoding—6.89× faster and 0.0% cross-frame leakage.',
         title: 'Compressed-Domain Cross-Frame Privacy Pollution Blocking & Multimodal Gate',
@@ -387,7 +387,7 @@ export const en = {
         ],
       },
       {
-        code: 'VP-2026-P5-V10', shortId: 'P5', layer: 'layer-split', layerLabel: 'Next-Gen Cloud',
+        code: 'CN2026120653499', shortId: 'P5', layer: 'layer-split', layerLabel: 'Next-Gen Cloud',
         execTitle: 'Next-Gen Models (Mamba/ConvNeXt) & 94% Bandwidth-Saving Gateway',
         execSummary: 'Eliminates mask coordinate uploads completely; audits each cloud sample in 0.0094 ms.',
         title: 'Cross-Architecture Split-Inference Routing-Texture Decoupling & Audit Gateway',
@@ -404,7 +404,7 @@ export const en = {
         ],
       },
       {
-        code: 'VP-2026-P6-V10', shortId: 'P6', layer: 'layer-blind', layerLabel: 'AI Face-Swap',
+        code: 'CN2026120653484', shortId: 'P6', layer: 'layer-blind', layerLabel: 'AI Face-Swap',
         execTitle: '<1 KB Zero-Knowledge Proof for Crisp AI Face & Plate Swapping',
         execSummary: 'Mathematically proves AI-swapped faces are fully anonymized after video compression—without showing raw frames.',
         title: 'Generative Visual Anonymization Zero-Original Blind Verification Method & Gateway',
