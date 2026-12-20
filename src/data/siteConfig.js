@@ -10,6 +10,6 @@ export const siteConfig = {
   web3formsAccessKey: '9cbb6ffe-02e1-4b01-ad0e-faaea6698e59',
   officialDomainEmail: '', // 绑定域名后填入如 'briefings@jahe.org'，留空则仅显示单向表单
   githubAuditRepo: 'https://github.com/jahe-protocol/vis-sov-audit',
-  locationZh: '中国 · 武汉',
+  locationZh: '中国',
   copyright: '© 2026 ALL RIGHTS RESERVED.',
 };

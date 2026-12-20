@@ -13,7 +13,7 @@ export const zh = {
   metaTitle: '具身智能多模态隐私与合规基础设施',
   brandDisplay: '',
   brandSub: '具身多模态合规',
-  location: '中国 · 武汉',
+  location: '中国',
   nav: [
     { label: '核心价值', href: '#manifesto' },
     { label: '效果对比', href: '#simulator' },
