@@ -1,11 +1,11 @@
 import React from 'react';
 
 /**
- * JAHE — Golden-Ratio Architectural Monogram
+ * Golden-Ratio Architectural Monogram
  * Features laser-cut golden-ratio gaps (S2=12.40), 0.618 horizon crossbar,
  * and thick-to-thin optical blade contrast (S1=20.06 / S3=7.66, slope ±1/φ).
  */
-export default function JaheMark({ className = 'w-8 h-6' }) {
+export default function BrandMark({ className = 'w-8 h-6' }) {
   return (
     <svg
       viewBox="110 88 378 238"

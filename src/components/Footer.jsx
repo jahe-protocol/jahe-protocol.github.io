@@ -1,30 +1,39 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import JaheMark from './JaheMark';
+import BrandMark from './JaheMark';
 
 export default function Footer() {
   const { t } = useLanguage();
 
   return (
-    <footer className="bg-[#09090B] text-[#F5F5F4] border-t border-white/[0.1] pt-16 pb-10 overflow-hidden">
-      <div className="max-w-[1440px] mx-auto px-6 sm:px-12">
-        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-14 border-b border-white/[0.1]">
+    <footer className="bg-[#07080B] text-[#F5F5F4] border-t border-white/[0.08] pt-16 pb-10 overflow-hidden relative">
+      <div
+        className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[560px] h-[260px] pointer-events-none"
+        style={{
+          background: 'radial-gradient(ellipse at bottom, rgba(29,78,216,0.16), transparent 72%)',
+        }}
+      />
+
+      <div className="relative max-w-[1440px] mx-auto px-6 sm:px-12">
+        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-12 border-b border-white/[0.08]">
           <div>
-            <div className="flex items-center gap-2.5 text-[13px] font-medium text-white">
-              <JaheMark className="w-6 h-4 text-white/90" />
+            <div className="flex items-center gap-3 text-[13.5px] font-medium text-white">
+              <span className="inline-flex items-center justify-center w-8 h-7 rounded-lg bg-white/[0.08] border border-white/[0.1]">
+                <BrandMark className="w-5 h-3.5 text-white" />
+              </span>
               <span>{t.brandSub}</span>
             </div>
-            <p className="mt-2.5 text-[13.5px] text-[#A1A1AA] max-w-md">
+            <p className="mt-3 text-[13.5px] text-[#A1A1AA] max-w-md leading-relaxed">
               {t.footer.tagline}
             </p>
           </div>
 
-          <div className="flex flex-wrap gap-8 text-[13px] text-[#A1A1AA]">
+          <div className="flex flex-wrap gap-2">
             {t.nav.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="hover:text-white transition-colors"
+                className="px-3.5 py-1.5 rounded-full text-[12.5px] text-[#A1A1AA] hover:text-white hover:bg-white/[0.07] transition-all"
               >
                 {link.label}
               </a>
@@ -34,7 +43,7 @@ export default function Footer() {
 
         {/* Monumental Architectural Pure Monogram */}
         <div className="py-12 sm:py-16 select-none flex items-center justify-center" dir="ltr">
-          <JaheMark className="w-44 h-28 sm:w-64 sm:h-40 text-white/[0.92] shrink-0" />
+          <BrandMark className="w-44 h-28 sm:w-64 sm:h-40 text-white/[0.9] shrink-0 drop-shadow-[0_0_40px_rgba(59,130,246,0.18)]" />
         </div>
 
         <div className="pt-6 border-t border-white/[0.08] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 font-mono text-[11px] text-[#71717A]">

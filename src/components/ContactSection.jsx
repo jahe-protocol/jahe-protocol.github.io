@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { ArrowUpRight, Copy, Check, RotateCcw } from 'lucide-react';
+import { ArrowUpRight, Copy, Check, RotateCcw, Loader2, ShieldCheck } from 'lucide-react';
 import { siteConfig } from '../data/siteConfig';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -95,57 +95,65 @@ export default function ContactSection() {
     });
   };
 
+  const inputClass =
+    'w-full px-4 py-3 rounded-xl bg-[#F5F5F2]/80 border border-black/[0.08] text-[14px] text-[#0B0D12] placeholder:text-[#A1A1AA] focus:outline-none focus:bg-white focus:border-[#1D4ED8] focus:ring-4 focus:ring-[#1D4ED8]/10 transition-all';
+
   return (
-    <section id="contact" className="py-24 sm:py-36 bg-[#F6F6F4]">
+    <section id="contact" className="py-24 sm:py-32 bg-[#F5F5F2] light-grid">
       <div className="max-w-[1440px] mx-auto px-6 sm:px-12">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-14 items-start">
-          {/* Left Executive Framing — Zero Exposed Personal Email */}
-          <div className="lg:col-span-5">
-            <div className="font-mono text-[10.5px] uppercase tracking-[0.22em] text-[#737373]">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          {/* Left Executive Framing */}
+          <div className="lg:col-span-5 lg:sticky lg:top-28">
+            <div className="font-mono text-[10.5px] uppercase tracking-[0.22em] text-[#1D4ED8] font-medium">
               {t.contact.eyebrow}
             </div>
-            <h2 className="mt-4 text-[30px] sm:text-[40px] font-medium tracking-[-0.03em] leading-[1.15] text-[#0D0D0F] text-balance">
+            <h2 className="mt-4 text-[30px] sm:text-[42px] font-semibold tracking-[-0.035em] leading-[1.14] text-[#0B0D12] text-balance">
               {t.contact.titleLine1}
               <br />
               {t.contact.titleLine2}
             </h2>
-            <p className="mt-5 text-[15px] leading-[1.8] text-[#404040]">
+            <p className="mt-5 text-[15px] leading-[1.82] text-[#52525B]">
               {t.contact.subtitle}
             </p>
 
-            <div className="mt-10 pt-8 border-t border-black/[0.1] space-y-4 text-[13.5px]">
+            <div className="mt-8 rounded-2xl bg-white/80 border border-black/[0.07] p-5 space-y-3.5 text-[13.5px]">
               {siteConfig.officialDomainEmail && (
-                <div className="flex flex-wrap items-center justify-between gap-3">
-                  <span className="text-[#737373]">{t.contact.emailLabel}</span>
+                <div className="flex flex-wrap items-center justify-between gap-3 pb-3.5 border-b border-black/[0.06]">
+                  <span className="text-[#71717A]">{t.contact.emailLabel}</span>
                   <a
                     href={`mailto:${siteConfig.officialDomainEmail}`}
-                    className="font-mono text-[#0D0D0F] hover:text-[#1E40AF] transition-colors font-medium"
+                    className="font-mono text-[#0B0D12] hover:text-[#1D4ED8] transition-colors font-medium"
                     dir="ltr"
                   >
                     {siteConfig.officialDomainEmail}
                   </a>
                 </div>
               )}
-              <div className="flex items-baseline justify-between gap-4">
-                <span className="text-[#737373]">{t.contact.locationLabel}</span>
-                <span className="text-[#0D0D0F]">{t.location}</span>
+              <div className="flex items-center justify-between gap-4">
+                <span className="text-[#71717A]">{t.contact.locationLabel}</span>
+                <span className="font-medium text-[#0B0D12]">{t.location}</span>
+              </div>
+              <div className="pt-3 border-t border-black/[0.06] flex items-center gap-2 text-[12px] text-[#52525B]">
+                <ShieldCheck className="w-4 h-4 text-[#1D4ED8] shrink-0" />
+                <span>HTTPS · Encrypted One-Way Dispatch</span>
               </div>
             </div>
           </div>
 
-          {/* Right One-Way Inquiry Form */}
-          <div className="lg:col-span-7 bg-white border border-black/[0.1] p-8 sm:p-11">
+          {/* Right Elevated Interactive Form Card */}
+          <div className="lg:col-span-7 rounded-3xl surface-card p-7 sm:p-11">
             {status === 'success' ? (
-              <div className="py-10">
-                <div className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#1E40AF]">
+              <div className="animate-panel-in py-10 text-center sm:text-start">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EFF6FF] border border-[#1D4ED8]/20 font-mono text-[11px] uppercase tracking-[0.14em] text-[#1D4ED8] font-medium">
+                  <Check className="w-3.5 h-3.5" />
                   {t.contact.success.tag}
                 </div>
-                <h3 className="mt-3 text-[24px] font-medium text-[#0D0D0F]">
+                <h3 className="mt-4 text-[26px] font-semibold text-[#0B0D12]">
                   {t.contact.success.title}
                 </h3>
-                <p className="mt-3 text-[14.5px] leading-relaxed text-[#525252] max-w-lg">
+                <p className="mt-3 text-[14.5px] leading-relaxed text-[#52525B] max-w-lg">
                   {t.contact.success.body1} {formState.name}. {t.contact.success.body3}{' '}
-                  <span className="font-mono text-[#0D0D0F]">
+                  <span className="font-mono font-medium text-[#0B0D12]">
                     {currentChannel.label}: {formState.handle}
                   </span>
                   .
@@ -154,27 +162,27 @@ export default function ContactSection() {
                   <button
                     type="button"
                     onClick={resetForm}
-                    className="px-5 py-2.5 border border-black/[0.2] text-[13px] font-medium text-[#0D0D0F] hover:bg-[#F6F6F4] transition-colors cursor-pointer"
+                    className="rounded-full px-6 py-2.5 border border-black/[0.15] text-[13px] font-medium text-[#0B0D12] hover:bg-[#F5F5F2] transition-colors cursor-pointer"
                   >
                     {t.contact.success.reset}
                   </button>
                 </div>
               </div>
             ) : status === 'fallback' ? (
-              <div className="py-8">
-                <div className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#1E40AF]">
+              <div className="animate-panel-in py-6">
+                <div className="inline-block px-3 py-1 rounded-full bg-amber-50 border border-amber-200 font-mono text-[11px] uppercase tracking-[0.14em] text-amber-800">
                   {t.contact.fallback.tag}
                 </div>
-                <h3 className="mt-3 text-[22px] font-medium text-[#0D0D0F]">
+                <h3 className="mt-3 text-[22px] font-semibold text-[#0B0D12]">
                   {t.contact.fallback.title}
                 </h3>
-                <p className="mt-3 text-[14px] leading-relaxed text-[#525252]">
+                <p className="mt-2.5 text-[14px] leading-relaxed text-[#52525B]">
                   {t.contact.fallback.body}
                 </p>
 
                 <pre
                   dir="ltr"
-                  className="mt-5 p-4 bg-[#F6F6F4] border border-black/[0.08] font-mono text-[12px] leading-relaxed text-[#262626] whitespace-pre-wrap"
+                  className="mt-5 p-4 rounded-2xl bg-[#F5F5F2] border border-black/[0.08] font-mono text-[12px] leading-relaxed text-[#27272A] whitespace-pre-wrap"
                 >
                   {formatPlainOrder()}
                 </pre>
@@ -183,7 +191,7 @@ export default function ContactSection() {
                   <button
                     type="button"
                     onClick={handleSubmit}
-                    className="inline-flex items-center gap-2 px-6 py-3 bg-[#0D0D0F] hover:bg-[#1E40AF] text-white text-[13.5px] font-medium transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-2 rounded-full px-6 py-3 bg-[#0B0D12] hover:bg-[#1D4ED8] text-white text-[13.5px] font-medium transition-colors cursor-pointer"
                   >
                     <RotateCcw className="w-4 h-4" />
                     {t.contact.fallback.retry}
@@ -191,11 +199,11 @@ export default function ContactSection() {
                   <button
                     type="button"
                     onClick={handleCopyOrder}
-                    className="inline-flex items-center gap-1.5 px-5 py-3 border border-black/[0.2] text-[13px] font-medium text-[#0D0D0F] hover:bg-[#F6F6F4] transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-1.5 rounded-full px-5 py-3 border border-black/[0.15] text-[13px] font-medium text-[#0B0D12] hover:bg-[#F5F5F2] transition-colors cursor-pointer"
                   >
                     {copiedOrder ? (
                       <>
-                        <Check className="w-4 h-4 text-[#1E40AF]" />
+                        <Check className="w-4 h-4 text-[#1D4ED8]" />
                         {chPack.copiedOrder}
                       </>
                     ) : (
@@ -208,17 +216,17 @@ export default function ContactSection() {
                   <button
                     type="button"
                     onClick={() => setStatus('idle')}
-                    className="px-4 py-3 text-[13px] text-[#737373] hover:text-[#0D0D0F] transition-colors cursor-pointer"
+                    className="px-4 py-3 text-[13px] text-[#71717A] hover:text-[#0B0D12] transition-colors cursor-pointer"
                   >
                     {t.contact.fallback.back}
                   </button>
                 </div>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-7">
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-7">
+              <form onSubmit={handleSubmit} className="space-y-6">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
-                    <label className="block text-[12px] font-medium text-[#525252] mb-2">
+                    <label className="block text-[12px] font-semibold text-[#3F3F46] mb-2">
                       {t.contact.fields.name}
                     </label>
                     <input
@@ -227,11 +235,11 @@ export default function ContactSection() {
                       value={formState.name}
                       onChange={(e) => setFormState({ ...formState, name: e.target.value })}
                       placeholder={t.contact.fields.namePh}
-                      className="w-full pb-2.5 bg-transparent border-b border-black/[0.2] text-[14.5px] text-[#0D0D0F] placeholder:text-[#A3A3A3] focus:outline-none focus:border-[#1E40AF]"
+                      className={inputClass}
                     />
                   </div>
                   <div>
-                    <label className="block text-[12px] font-medium text-[#525252] mb-2">
+                    <label className="block text-[12px] font-semibold text-[#3F3F46] mb-2">
                       {t.contact.fields.org}
                     </label>
                     <input
@@ -240,31 +248,40 @@ export default function ContactSection() {
                       value={formState.org}
                       onChange={(e) => setFormState({ ...formState, org: e.target.value })}
                       placeholder={t.contact.fields.orgPh}
-                      className="w-full pb-2.5 bg-transparent border-b border-black/[0.2] text-[14.5px] text-[#0D0D0F] placeholder:text-[#A3A3A3] focus:outline-none focus:border-[#1E40AF]"
+                      className={inputClass}
                     />
                   </div>
                 </div>
 
-                {/* Preferred Contact Channel + Account / Number */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-7">
-                  <div>
-                    <label className="block text-[12px] font-medium text-[#525252] mb-2">
-                      {chPack.channelLabel}
-                    </label>
-                    <select
-                      value={formState.channel}
-                      onChange={(e) => setFormState({ ...formState, channel: e.target.value })}
-                      className="w-full pb-2.5 bg-transparent border-b border-black/[0.2] text-[14.5px] text-[#0D0D0F] focus:outline-none focus:border-[#1E40AF]"
-                    >
-                      {chPack.channels.map((ch) => (
-                        <option key={ch.id} value={ch.id}>
+                {/* Tactile Channel Pill Selector */}
+                <div>
+                  <label className="block text-[12px] font-semibold text-[#3F3F46] mb-2.5">
+                    {chPack.channelLabel}
+                  </label>
+                  <div className="flex flex-wrap gap-2">
+                    {chPack.channels.map((ch) => {
+                      const active = formState.channel === ch.id;
+                      return (
+                        <button
+                          key={ch.id}
+                          type="button"
+                          onClick={() => setFormState({ ...formState, channel: ch.id })}
+                          className={`px-3.5 py-2 rounded-full text-[12.5px] font-medium transition-all cursor-pointer border ${
+                            active
+                              ? 'bg-[#0B0D12] text-white border-[#0B0D12] shadow-sm'
+                              : 'bg-[#F5F5F2]/80 text-[#52525B] border-black/[0.06] hover:bg-white hover:text-[#0B0D12]'
+                          }`}
+                        >
                           {ch.label}
-                        </option>
-                      ))}
-                    </select>
+                        </button>
+                      );
+                    })}
                   </div>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
-                    <label className="block text-[12px] font-medium text-[#525252] mb-2">
+                    <label className="block text-[12px] font-semibold text-[#3F3F46] mb-2">
                       {chPack.handleLabel}
                     </label>
                     <input
@@ -273,30 +290,29 @@ export default function ContactSection() {
                       value={formState.handle}
                       onChange={(e) => setFormState({ ...formState, handle: e.target.value })}
                       placeholder={currentChannel.placeholder}
-                      className="w-full pb-2.5 bg-transparent border-b border-black/[0.2] text-[14.5px] text-[#0D0D0F] placeholder:text-[#A3A3A3] focus:outline-none focus:border-[#1E40AF]"
+                      className={inputClass}
                     />
+                  </div>
+                  <div>
+                    <label className="block text-[12px] font-semibold text-[#3F3F46] mb-2">
+                      {t.contact.fields.type}
+                    </label>
+                    <select
+                      value={formState.type}
+                      onChange={(e) => setFormState({ ...formState, type: e.target.value })}
+                      className={inputClass}
+                    >
+                      {t.contact.inquiryTypes.map((opt) => (
+                        <option key={opt} value={opt}>
+                          {opt}
+                        </option>
+                      ))}
+                    </select>
                   </div>
                 </div>
 
                 <div>
-                  <label className="block text-[12px] font-medium text-[#525252] mb-2">
-                    {t.contact.fields.type}
-                  </label>
-                  <select
-                    value={formState.type}
-                    onChange={(e) => setFormState({ ...formState, type: e.target.value })}
-                    className="w-full pb-2.5 bg-transparent border-b border-black/[0.2] text-[14.5px] text-[#0D0D0F] focus:outline-none focus:border-[#1E40AF]"
-                  >
-                    {t.contact.inquiryTypes.map((opt) => (
-                      <option key={opt} value={opt}>
-                        {opt}
-                      </option>
-                    ))}
-                  </select>
-                </div>
-
-                <div>
-                  <label className="block text-[12px] font-medium text-[#525252] mb-2">
+                  <label className="block text-[12px] font-semibold text-[#3F3F46] mb-2">
                     {t.contact.fields.message}
                   </label>
                   <textarea
@@ -304,7 +320,7 @@ export default function ContactSection() {
                     value={formState.message}
                     onChange={(e) => setFormState({ ...formState, message: e.target.value })}
                     placeholder={t.contact.fields.messagePh}
-                    className="w-full pb-2.5 bg-transparent border-b border-black/[0.2] text-[14.5px] text-[#0D0D0F] placeholder:text-[#A3A3A3] focus:outline-none focus:border-[#1E40AF] resize-none"
+                    className={`${inputClass} resize-none`}
                   />
                 </div>
 
@@ -312,10 +328,19 @@ export default function ContactSection() {
                   <button
                     type="submit"
                     disabled={status === 'submitting'}
-                    className="group inline-flex items-center gap-2 px-7 py-3.5 bg-[#0D0D0F] hover:bg-[#1E40AF] disabled:opacity-60 text-white text-[13.5px] font-medium tracking-wide transition-colors cursor-pointer"
+                    className="group w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full px-8 py-3.5 bg-[#0B0D12] hover:bg-[#1D4ED8] disabled:opacity-60 text-white text-[13.5px] font-semibold tracking-wide shadow-[0_14px_30px_-12px_rgba(11,13,18,0.55)] hover:shadow-[0_16px_34px_-12px_rgba(29,78,216,0.6)] transition-all cursor-pointer"
                   >
-                    {status === 'submitting' ? t.contact.submitting : t.contact.submit}
-                    <ArrowUpRight className="w-4 h-4 stroke-[1.75] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    {status === 'submitting' ? (
+                      <>
+                        <Loader2 className="w-4 h-4 animate-spin" />
+                        {t.contact.submitting}
+                      </>
+                    ) : (
+                      <>
+                        {t.contact.submit}
+                        <ArrowUpRight className="w-4 h-4 stroke-[2] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                      </>
+                    )}
                   </button>
                 </div>
               </form>

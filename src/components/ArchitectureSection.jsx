@@ -11,34 +11,42 @@ export default function ArchitectureSection() {
   return (
     <section
       id="architecture"
-      className="bg-[#09090B] text-[#F5F5F4] instrument-grid"
+      className="bg-[#07080B] text-[#F5F5F4] instrument-grid relative overflow-hidden"
     >
       {/* Full-Bleed Dark Hardware Showcase Banner */}
-      <div className="relative w-full h-[380px] sm:h-[480px] lg:h-[540px] overflow-hidden border-b border-white/[0.08]">
+      <div className="relative w-full h-[380px] sm:h-[460px] lg:h-[520px] overflow-hidden border-b border-white/[0.07]">
         <img
           src="/images/hardware-edge-gateway.jpg"
           alt="Edge Computing Hardware"
-          className="w-full h-full object-cover object-center opacity-90"
+          className="w-full h-full object-cover object-center opacity-85 scale-[1.01]"
         />
         <div
           className="absolute inset-0"
           style={{
             background:
-              'linear-gradient(180deg, rgba(9,9,11,0.35) 0%, rgba(9,9,11,0.22) 45%, rgba(9,9,11,0.97) 100%)',
+              'linear-gradient(180deg, rgba(7,8,11,0.4) 0%, rgba(7,8,11,0.22) 42%, rgba(7,8,11,0.98) 100%)',
+          }}
+        />
+        <div
+          className="absolute inset-0 pointer-events-none"
+          style={{
+            background:
+              'radial-gradient(ellipse 65% 55% at 50% 85%, rgba(29,78,216,0.18), transparent 70%)',
           }}
         />
         <div className="absolute inset-0 max-w-[1440px] mx-auto px-6 sm:px-12 flex flex-col justify-end pb-12 sm:pb-16">
           <Reveal>
-            <div className="font-mono text-[11px] uppercase tracking-[0.22em] text-[#A1A1AA]">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.06] backdrop-blur-md border border-white/[0.12] font-mono text-[10.5px] uppercase tracking-[0.2em] text-[#93C5FD]">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#3B82F6]" />
               {t.architecture.eyebrow}
             </div>
             <h2
-              className="mt-3 font-semibold tracking-[-0.035em] leading-[1.08] text-white max-w-3xl"
+              className="mt-4 font-semibold tracking-[-0.035em] leading-[1.08] text-white max-w-3xl"
               style={{ fontSize: 'clamp(30px, 4.2vw, 56px)' }}
             >
               {t.architecture.headlineLine1}
               <br />
-              {t.architecture.headlineLine2}
+              <span className="text-white/80">{t.architecture.headlineLine2}</span>
             </h2>
           </Reveal>
         </div>
@@ -46,7 +54,7 @@ export default function ArchitectureSection() {
 
       {/* Interactive Layer Specification Matrix */}
       <div className="max-w-[1440px] mx-auto px-6 sm:px-12 py-20 sm:py-28">
-        <div className="grid grid-cols-1 md:grid-cols-3 border border-white/[0.12]">
+        <div className="p-1.5 rounded-2xl sm:rounded-3xl bg-white/[0.035] border border-white/[0.09] grid grid-cols-1 md:grid-cols-3 gap-1.5">
           {layers.map((layer) => {
             const isActive = layer.id === activeId;
             return (
@@ -54,23 +62,25 @@ export default function ArchitectureSection() {
                 key={layer.id}
                 type="button"
                 onClick={() => setActiveId(layer.id)}
-                className={`text-start py-7 px-7 border-b md:border-b-0 md:border-e last:border-e-0 border-white/[0.1] transition-colors cursor-pointer relative ${
-                  isActive ? 'bg-white/[0.06]' : 'hover:bg-white/[0.025]'
+                className={`text-start py-6 px-6 rounded-xl sm:rounded-2xl transition-all duration-300 cursor-pointer relative overflow-hidden ${
+                  isActive
+                    ? 'bg-white/[0.08] border border-white/[0.14] shadow-[0_14px_36px_-16px_rgba(0,0,0,0.8)]'
+                    : 'border border-transparent hover:bg-white/[0.04]'
                 }`}
               >
                 {isActive && (
-                  <span className="absolute top-0 inset-x-0 h-[2px] bg-[#3B82F6]" />
+                  <span className="absolute top-0 inset-x-4 h-[2px] rounded-full bg-gradient-to-r from-[#1D4ED8] via-[#3B82F6] to-[#38BDF8]" />
                 )}
                 <div className="flex items-center justify-between font-mono text-[11px]">
-                  <span className={isActive ? 'text-[#60A5FA]' : 'text-[#71717A]'}>
+                  <span className={isActive ? 'text-[#60A5FA] font-semibold' : 'text-[#71717A]'}>
                     {layer.index}
                   </span>
-                  <span className="text-[#71717A]">
+                  <span className="px-2 py-0.5 rounded-full bg-white/[0.05] text-[#A1A1AA] text-[10px]">
                     {layer.patents.join(' · ')}
                   </span>
                 </div>
                 <div
-                  className={`mt-3 text-[18px] font-medium tracking-tight ${
+                  className={`mt-3 text-[18px] font-semibold tracking-tight ${
                     isActive ? 'text-white' : 'text-[#A1A1AA]'
                   }`}
                 >
@@ -84,44 +94,54 @@ export default function ArchitectureSection() {
           })}
         </div>
 
-        <div className="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-12">
-          <div className="lg:col-span-5 flex flex-col justify-between">
+        <div
+          key={current.id}
+          className="animate-panel-in mt-10 grid grid-cols-1 lg:grid-cols-12 gap-6"
+        >
+          {/* Summary & KPI Card */}
+          <div className="lg:col-span-5 rounded-3xl dark-card p-8 sm:p-10 flex flex-col justify-between">
             <div>
-              <div className="text-[12px] font-medium text-[#60A5FA] tracking-wide">
+              <span className="inline-block px-3 py-1 rounded-full bg-[#3B82F6]/15 border border-[#3B82F6]/25 text-[11.5px] font-mono font-medium text-[#93C5FD]">
                 {t.architecture.coreCapPrefix}: {current.patents.join(' · ')}
-              </div>
-              <p className="mt-5 text-[16px] leading-[1.8] text-[#D4D4D8]">
+              </span>
+              <p className="mt-6 text-[15.5px] leading-[1.85] text-[#D4D4D8]">
                 {current.summary}
               </p>
             </div>
 
-            <div className="mt-10 pt-8 border-t border-white/[0.1] grid grid-cols-2 gap-x-6 gap-y-8">
+            <div className="mt-10 pt-8 border-t border-white/[0.09] grid grid-cols-2 gap-4">
               {current.metrics.map((m) => (
-                <div key={m.label}>
-                  <div className="font-mono text-[28px] sm:text-[34px] font-medium tracking-[-0.03em] text-white tabular">
+                <div
+                  key={m.label}
+                  className="rounded-2xl bg-white/[0.03] border border-white/[0.07] p-4"
+                >
+                  <div className="font-mono text-[26px] sm:text-[32px] font-semibold tracking-[-0.03em] text-white tabular">
                     {m.value}
                   </div>
-                  <div className="mt-1 text-[12.5px] text-[#A1A1AA]">{m.label}</div>
+                  <div className="mt-1 text-[12px] text-[#A1A1AA]">{m.label}</div>
                 </div>
               ))}
             </div>
           </div>
 
-          <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 border-t border-s border-white/[0.12]">
+          {/* 2x2 Capability Bento Cards */}
+          <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
             {current.capabilities.map((cap, idx) => (
               <div
                 key={cap.title}
-                className="p-7 sm:p-8 border-e border-b border-white/[0.12] bg-[#0D0D10]"
+                className="rounded-3xl dark-card p-7 hover:border-[#3B82F6]/35 transition-all duration-300 group flex flex-col justify-between"
               >
-                <div className="font-mono text-[11px] text-[#71717A]">
-                  0{idx + 1}
+                <div>
+                  <span className="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-white/[0.06] border border-white/[0.08] font-mono text-[11px] text-[#93C5FD] group-hover:bg-[#3B82F6]/20 transition-colors">
+                    0{idx + 1}
+                  </span>
+                  <h3 className="mt-5 text-[16.5px] font-semibold text-white leading-snug">
+                    {cap.title}
+                  </h3>
+                  <p className="mt-2.5 text-[13.5px] leading-[1.78] text-[#A1A1AA]">
+                    {cap.desc}
+                  </p>
                 </div>
-                <h3 className="mt-3 text-[16.5px] font-medium text-white leading-snug">
-                  {cap.title}
-                </h3>
-                <p className="mt-3 text-[13.5px] leading-[1.75] text-[#A1A1AA]">
-                  {cap.desc}
-                </p>
               </div>
             ))}
           </div>

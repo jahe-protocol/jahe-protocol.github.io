@@ -3,7 +3,7 @@ import { translations, UN_LANGUAGES } from '../data/translations';
 
 const LanguageContext = createContext(null);
 const VALID_CODES = new Set(UN_LANGUAGES.map((l) => l.code));
-const STORAGE_KEY = 'jahe_lang';
+const STORAGE_KEY = 'site_lang';
 
 function detectClientLanguage() {
   if (typeof window === 'undefined') return 'en';
