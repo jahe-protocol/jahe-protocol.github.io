@@ -7,7 +7,7 @@ export const resourcesPack = {
       'Download our full regulatory-to-mathematics whitepaper or run our Apache-2.0 local verification CLI—switch between EU AI Act, U.S. mobility/BIPA, and China AI Law (Draft) profiles in one flag.',
     wp: {
       badge: 'WHITEPAPER · 2027 EDITION (V1.0)',
-      title: 'Full-Lifecycle Zero-Original Trust & Compliance Infrastructure for Physical AI',
+      title: 'JAHE Protocol: Full-Lifecycle Zero-Original Trust & Compliance Infrastructure for Physical AI',
       desc: 'Maps the 2026–2028 statutory milestones across the EU, United States, and China directly to commodity-CPU mathematical evidence—for CEOs, CISOs, legal counsel, auditors, and SoC architects.',
       inflectionsTitle: 'Three Irreversible Global Regulatory Inflections',
       inflections: [
@@ -86,7 +86,7 @@ export const resourcesPack = {
       '下载面向中国《人工智能法（草案）》与欧美监管周期的中英双语白皮书，或运行 Apache-2.0 开源命令行工具，一行参数切换中/欧/美法域自测（100% 本地执行、零真实人脸）。',
     wp: {
       badge: '技术白皮书 · 2027 版（V1.0）',
-      title: '面向物理 AI 的全生命周期零原图可信与合规底座',
+      title: 'JAHE Protocol：面向物理 AI 的全生命周期零原图可信与合规底座',
       desc: '将中国《人工智能法（草案）》、生成合成内容标识、数据资产入表及欧美监管条款逐一映射至普通 CPU 可复算的数学证据，供企业管理层、法务、律所、会计师与芯片架构师审阅。',
       inflectionsTitle: '直击中、欧、美三大刚性合规拐点',
       inflections: [

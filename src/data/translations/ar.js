@@ -2,9 +2,9 @@ import { en } from './en';
 
 export const ar = {
   ...en,
-  metaTitle: 'البنية التحتية لخصوصية الذكاء المجسّد متعدد الوسائط',
-  brandDisplay: '',
-  brandSub: 'الامتثال متعدد الوسائط',
+  metaTitle: 'JAHE Protocol — البنية الموثوقة القابلة للتحقق والامتثال للذكاء الفيزيائي',
+  brandDisplay: 'JAHE Protocol',
+  brandSub: 'امتثال الذكاء الفيزيائي',
   location: 'متعدد الولايات القضائية · أوروبا / أمريكا / آسيا',
   nav: [
     { label: 'القيمة', href: '#manifesto' },
@@ -54,7 +54,7 @@ export const ar = {
     patentPrefix: 'قيد براءة الاختراع',
     dragHint: 'اسحب للمقارنة',
     legacyTag: 'مخاطر الحلول التقليدية',
-    verifiedTag: 'موثق بالكامل',
+    verifiedTag: 'موثق عبر JAHE',
     scenarios: [
       {
         id: 'compliance', code: 'حالة 01', name: 'تحويل الفيديو والتدقيق عبر الحدود', patents: 'P2 · P3 · P6',
@@ -196,7 +196,7 @@ export const ar = {
 
   footer: {
     tagline: 'بيانات متعددة الوسائط (RGB وعمق 3D و IMU وسمات VLA) ممتثلة وقابلة للتحقق دون تسرب للذكاء المجسّد والقيادة الذاتية.',
-    bottomRight: 'محفظة ملكية فكرية متكاملة للامتثال البصري',
-    copyright: '© 2026 جميع الحقوق محفوظة.',
+    bottomRight: 'JAHE PROTOCOL · محفظة براءات اختراع قيد التسجيل',
+    copyright: '© 2026 JAHE PROTOCOL. جميع الحقوق محفوظة.',
   },
 };

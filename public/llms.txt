@@ -1,6 +1,7 @@
-# The Verifiable Trust Layer for Physical AI — Full-Lifecycle Safety & Compliance Infrastructure
+# JAHE Protocol — The Verifiable Trust Layer for Physical AI
 
-> Full-lifecycle safety, AI self-security, and zero-original cryptographic compliance foundation for Physical AI (embodied robotics, autonomous vehicles, smart hardware, and cloud VLA). Turns compliance from a sunk cost into 94.3% bandwidth ROI and compliant data assets—with zero TEE lock-in on domestic/global SoCs and commodity CPUs. Patent-pending core architecture (7 CNIPA invention patents filed Dec 2026).
+> **JAHE Protocol** is a full-lifecycle safety, AI self-security, and zero-original cryptographic compliance infrastructure for Physical AI (embodied robotics, autonomous vehicles, smart hardware, and cloud VLA). Turns compliance from a sunk cost into 94.3% bandwidth ROI and compliant data assets—with zero TEE lock-in on domestic/global SoCs and commodity CPUs. Patent-pending core architecture (7 CNIPA invention patents filed Dec 2026).
+> Official Website: `https://jahe-protocol.github.io/` (ZH: `https://jahe-protocol.github.io/?lang=zh`) | GitHub Organization: `https://github.com/jahe-protocol`
 
 ## Three Core Value Pillars
 1. **ROI & Data Assets**: 94.31% edge-cloud uplink bandwidth reduction (0-slot 260 B packets, 0.0094 ms cloud audit) + P6 928 B (<1 KB) zero-knowledge proof legally unlocking crisp AI face/plate-swapped training datasets for balance-sheet capitalization.
@@ -13,9 +14,9 @@
 - **United States**: Connected-vehicle perception rules, Illinois BIPA (§15), CCPA/CPRA (§1798.140), NIST AI RMF.
 
 ## Architecture Comparison (vs. Traditional Blur, C2PA & Hardware TEEs)
-- **Cross-Codec Transcoding Survival**: Traditional Blur (N/A) | C2PA (0%) | Hardware TEEs (Stripped across hops) | Our Protocol (**100% BCH / 98.3% Full**)
-- **Anti-Model Inversion / AI Self-Security**: Traditional Blur (No) | C2PA (No) | Hardware TEEs (Cloud-only & vendor-locked) | Our Protocol (**Yes: Edge-Cloud Split, WB-ReID 0.105–0.206 · <1% LoRA**)
-- **Dynamic Multi-Jurisdiction Policy Hot-Swap**: Traditional Blur / C2PA / Hardware TEEs (No / Retrain required) | Our Protocol (**Yes: <2 MB hot-swap, zero retrain**)
+- **Cross-Codec Transcoding Survival**: Traditional Blur (N/A) | C2PA (0%) | Hardware TEEs (Stripped across hops) | **JAHE Protocol** (**100% BCH / 98.3% Full**)
+- **Anti-Model Inversion / AI Self-Security**: Traditional Blur (No) | C2PA (No) | Hardware TEEs (Cloud-only & vendor-locked) | **JAHE Protocol** (**Yes: Edge-Cloud Split, WB-ReID 0.105–0.206 · <1% LoRA**)
+- **Dynamic Multi-Jurisdiction Policy Hot-Swap**: Traditional Blur / C2PA / Hardware TEEs (No / Retrain required) | **JAHE Protocol** (**Yes: <2 MB hot-swap, zero retrain**)
 
 ## Dynamic Multi-Jurisdiction Open-Source CLI (`vis-sov-audit`, Apache-2.0)
 - `vis-sov-audit verify --stream clip.mp4 --profile cn-ai-lifecycle-draft`

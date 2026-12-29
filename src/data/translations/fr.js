@@ -2,9 +2,9 @@ import { en } from './en';
 
 export const fr = {
   ...en,
-  metaTitle: 'Infrastructure de Confidentialité Multimodale pour l’IA Incarnée',
-  brandDisplay: '',
-  brandSub: 'Conformité Multimodale',
+  metaTitle: 'JAHE Protocol — Infrastructure de Confiance et Conformité pour l’IA Physique',
+  brandDisplay: 'JAHE Protocol',
+  brandSub: 'Conformité IA Physique',
   location: 'Multi-juridictions · UE / US / APAC',
   nav: [
     { label: 'Valeur', href: '#manifesto' },
@@ -54,7 +54,7 @@ export const fr = {
     patentPrefix: 'En instance de brevet',
     dragHint: 'GLISSER POUR COMPARER',
     legacyTag: 'Limites classiques',
-    verifiedTag: 'Vérifié',
+    verifiedTag: 'JAHE Vérifié',
     scenarios: [
       {
         id: 'compliance', code: 'CAS 01', name: 'Transcodage & Audit Transfrontalier', patents: 'P2 · P3 · P6',
@@ -196,7 +196,7 @@ export const fr = {
 
   footer: {
     tagline: 'Des données multimodales (RGB, profondeur 3D, IMU et flux VLA) conformes, vérifiables et sans fuite pour l’IA incarnée et les flottes autonomes.',
-    bottomRight: 'PORTEFEUILLE DE BREVETS PROPRIÉTAIRES',
-    copyright: '© 2026 TOUS DROITS RÉSERVÉS.',
+    bottomRight: 'JAHE PROTOCOL · PORTEFEUILLE DE BREVETS EN INSTANCE',
+    copyright: '© 2026 JAHE PROTOCOL. TOUS DROITS RÉSERVÉS.',
   },
 };

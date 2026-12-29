@@ -63,7 +63,7 @@ export default function Navbar() {
             : 'max-w-[1440px] px-6 sm:px-12 h-20 border border-transparent bg-transparent'
         } flex items-center justify-between gap-4`}
       >
-        {/* Geometric Monogram + Subtitle */}
+        {/* Geometric Monogram + Brand Wordmark */}
         <a href="#top" className="flex items-center gap-2.5 group shrink-0">
           <span
             className={`inline-flex items-center justify-center rounded-lg transition-all duration-300 ${
@@ -72,8 +72,13 @@ export default function Navbar() {
           >
             <BrandMark className={scrolled ? 'w-5 h-3.5' : 'w-8 h-6'} />
           </span>
-          <span className="hidden sm:inline text-[12.5px] font-medium tracking-wide text-[#3F3F46] group-hover:text-[#0B0D12] transition-colors">
-            {t.brandSub}
+          <span className="flex items-center gap-2.5">
+            <span className="font-semibold tracking-[0.04em] text-[14px] text-[#0B0D12] group-hover:text-[#1D4ED8] transition-colors whitespace-nowrap">
+              {t.brandDisplay || 'JAHE Protocol'}
+            </span>
+            <span className="hidden xl:inline text-[11.5px] font-medium tracking-wide text-[#71717A] border-s border-black/15 ps-2.5 whitespace-nowrap">
+              {t.brandSub}
+            </span>
           </span>
         </a>
 

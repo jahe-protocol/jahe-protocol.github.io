@@ -2,9 +2,9 @@ import { en } from './en';
 
 export const ru = {
   ...en,
-  metaTitle: 'Инфраструктура мультимодальной приватности для воплощённого ИИ',
-  brandDisplay: '',
-  brandSub: 'Мультимодальный комплаенс',
+  metaTitle: 'JAHE Protocol — Проверяемый слой доверия и комплаенса для физического ИИ',
+  brandDisplay: 'JAHE Protocol',
+  brandSub: 'Комплаенс физического ИИ',
   location: 'Мультиюрисдикция · ЕС / США / АТР',
   nav: [
     { label: 'Ценность', href: '#manifesto' },
@@ -54,7 +54,7 @@ export const ru = {
     patentPrefix: 'Заявки на патент',
     dragHint: 'ДВИГАЙТЕ ДЛЯ СРАВНЕНИЯ',
     legacyTag: 'Риски обычных систем',
-    verifiedTag: 'Проверено',
+    verifiedTag: 'JAHE Проверено',
     scenarios: [
       {
         id: 'compliance', code: 'КЕЙС 01', name: 'Перекодирование и международный аудит', patents: 'P2 · P3 · P6',
@@ -196,7 +196,7 @@ export const ru = {
 
   footer: {
     tagline: 'Законные, проверяемые и защищённые мультимодальные данные (RGB, 3D-глубина, IMU и VLA) для воплощённого ИИ и автономного транспорта.',
-    bottomRight: 'ПОРТФЕЛЬ СОБСТВЕННЫХ ПАТЕНТОВ',
-    copyright: '© 2026 ВСЕ ПРАВА ЗАЩИЩЕНЫ.',
+    bottomRight: 'JAHE PROTOCOL · ПАТЕНТНЫЙ ПОРТФЕЛЬ (PATENT PENDING)',
+    copyright: '© 2026 JAHE PROTOCOL. ВСЕ ПРАВА ЗАЩИЩЕНЫ.',
   },
 };

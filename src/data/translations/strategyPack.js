@@ -20,9 +20,9 @@ export const strategyPack = {
     },
     comparisonMatrix: {
       eyebrow: 'ARCHITECTURE COMPARISON',
-      title: 'How our open protocol outperforms legacy stacks',
+      title: 'How JAHE Protocol outperforms legacy stacks',
       subtitle: 'Direct comparison across transcoding resilience, AI self-security, hardware autonomy, and dynamic multi-jurisdiction readiness.',
-      columns: ['Capability Dimension', 'Traditional Blur', 'C2PA Signing', 'Hardware TEEs', 'Our Protocol'],
+      columns: ['Capability Dimension', 'Traditional Blur', 'C2PA Signing', 'Hardware TEEs', 'JAHE Protocol'],
       rows: [
         {
           dim: 'Cross-Codec Transcoding Survival',
@@ -69,8 +69,8 @@ export const strategyPack = {
       ],
     },
     solutionsOverride: {
-      eyebrow: '07 / Partner With Us — Clear ROI by Industry',
-      title: 'Why leading hardware, silicon, and cloud teams adopt this stack',
+      eyebrow: '07 / Partner With JAHE Protocol — Clear ROI by Industry',
+      title: 'Why leading hardware, silicon, and cloud teams adopt JAHE Protocol',
       subtitle: 'Direct commercial value—from high-sensitivity scene access and 94.3% bandwidth savings to domestic/global SoC differentiation and statutory liability safe harbor.',
       list: [
         {
@@ -166,9 +166,9 @@ export const strategyPack = {
     },
     comparisonMatrix: {
       eyebrow: '四维方案硬核对比矩阵',
-      title: '一套开放协议，全面打穿传统打码、C2PA 与硬件 TEE 局限',
+      title: 'JAHE Protocol：全面打穿传统打码、C2PA 与硬件 TEE 局限',
       subtitle: '围绕抗转码留存、AI 自身安全（防反演）、国产芯片自主可控与动态监管热切换六大核心维度直接对标。',
-      columns: ['能力与合规维度', '传统像素打码', 'C2PA 数字签章', '硬件 TEE 方案', '本开放协议底座'],
+      columns: ['能力与合规维度', '传统像素打码', 'C2PA 数字签章', '硬件 TEE 方案', 'JAHE Protocol'],
       rows: [
         {
           dim: '跨标准视频转码存活率',
@@ -215,8 +215,8 @@ export const strategyPack = {
       ],
     },
     solutionsOverride: {
-      eyebrow: '07 / 四类核心伙伴的商业落点',
-      title: '为什么这四类企业愿意直接买单？',
+      eyebrow: '07 / 与 JAHE Protocol 合作 — 四类伙伴商业落点',
+      title: '为什么这四类企业愿意直接采用 JAHE Protocol？',
       subtitle: '不讲空泛概念——按高敏场景准入、直接砍掉 94.3% 带宽费、国产芯片差异化卖点与法定免责证据链，直击每一类客户的业务刚需。',
       list: [
         {

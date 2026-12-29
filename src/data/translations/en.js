@@ -1,6 +1,6 @@
 export const en = {
-  metaTitle: 'The Verifiable Trust Layer for Physical AI — Full-Lifecycle Safety & Compliance',
-  brandDisplay: '',
+  metaTitle: 'JAHE Protocol — The Verifiable Trust Layer for Physical AI',
+  brandDisplay: 'JAHE Protocol',
   brandSub: 'Physical AI Trust Layer',
   location: 'Multi-Jurisdiction · EU / US / APAC',
   nav: [
@@ -63,7 +63,7 @@ export const en = {
     patentPrefix: 'Patent-Pending',
     dragHint: 'DRAG TO COMPARE',
     legacyTag: 'Legacy Risks',
-    verifiedTag: 'Verified Gate',
+    verifiedTag: 'JAHE Verified',
     scenarios: [
       {
         id: 'compliance',
@@ -542,7 +542,7 @@ export const en = {
 
   footer: {
     tagline: 'Full-lifecycle safety, AI self-security, and zero-original cryptographic compliance for Physical AI—from edge codecs to cloud VLA.',
-    bottomRight: 'PATENT-PENDING FULL-LIFECYCLE TRUST & COMPLIANCE ARCHITECTURE',
-    copyright: '© 2026 ALL RIGHTS RESERVED.',
+    bottomRight: 'JAHE PROTOCOL · PATENT-PENDING FULL-LIFECYCLE TRUST & COMPLIANCE ARCHITECTURE',
+    copyright: '© 2026 JAHE PROTOCOL. ALL RIGHTS RESERVED.',
   },
 };

@@ -2,9 +2,9 @@ import { en } from './en';
 
 export const es = {
   ...en,
-  metaTitle: 'Infraestructura de Privacidad Multimodal para IA Encarnada',
-  brandDisplay: '',
-  brandSub: 'Cumplimiento Multimodal',
+  metaTitle: 'JAHE Protocol — Capa Verificable de Confianza y Cumplimiento para IA Física',
+  brandDisplay: 'JAHE Protocol',
+  brandSub: 'Cumplimiento IA Física',
   location: 'Multijurisdicción · UE / EE. UU. / APAC',
   nav: [
     { label: 'Valor', href: '#manifesto' },
@@ -54,7 +54,7 @@ export const es = {
     patentPrefix: 'Patente en trámite',
     dragHint: 'DESLIZAR PARA COMPARAR',
     legacyTag: 'Riesgos tradicionales',
-    verifiedTag: 'Verificado',
+    verifiedTag: 'JAHE Verificado',
     scenarios: [
       {
         id: 'compliance', code: 'CASO 01', name: 'Transcodificación y Auditoría Global', patents: 'P2 · P3 · P6',
@@ -196,7 +196,7 @@ export const es = {
 
   footer: {
     tagline: 'Datos multimodales (RGB, profundidad 3D, IMU y rasgos VLA) conformes, verificables y sin fugas para IA encarnada y flotas autónomas.',
-    bottomRight: 'CARTERA DE PROPIEDAD INTELECTUAL PROPIA',
-    copyright: '© 2026 TODOS LOS DERECHOS RESERVADOS.',
+    bottomRight: 'JAHE PROTOCOL · CARTERA DE PATENTES EN TRÁMITE',
+    copyright: '© 2026 JAHE PROTOCOL. TODOS LOS DERECHOS RESERVADOS.',
   },
 };

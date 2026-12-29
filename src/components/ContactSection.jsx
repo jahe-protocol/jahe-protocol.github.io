@@ -61,7 +61,7 @@ export default function ContactSection() {
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
           access_key: siteConfig.web3formsAccessKey,
-          subject: `[Inquiry] ${formState.type} — ${formState.org}`,
+          subject: `[JAHE Protocol] ${formState.type} — ${formState.org}`,
           from_name: formState.name,
           language: lang.toUpperCase(),
           name: formState.name,

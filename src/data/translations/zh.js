@@ -10,8 +10,8 @@ import {
 
 export const zh = {
   ...en,
-  metaTitle: '物理 AI 的可验证安全与合规基座 — 全生命周期安全合规底座',
-  brandDisplay: '',
+  metaTitle: 'JAHE Protocol — 物理 AI 的可验证安全与合规基座',
+  brandDisplay: 'JAHE Protocol',
   brandSub: '物理 AI 安全与合规底座',
   location: '中国',
   nav: [
@@ -56,7 +56,7 @@ export const zh = {
     patentPrefix: '专利申请中',
     dragHint: '左右拖动对比',
     legacyTag: '传统方案痛点',
-    verifiedTag: '本体系确定性防护',
+    verifiedTag: 'JAHE 确定性防护',
     scenarios: [
       {
         id: 'compliance', code: '场景 01', name: '视频压缩转码与跨国合规验收', patents: 'P2 · P3 · P6',
@@ -197,7 +197,7 @@ export const zh = {
 
   footer: {
     tagline: '面向具身智能、智驾与多模态大模型的全生命周期安全合规底座，同步支撑国内《人工智能法（草案）》演进、数据入表与欧美出海。',
-    bottomRight: '7 件 CNIPA 发明专利申请中 · 全生命周期安全合规底座',
-    copyright: '© 2026 ALL RIGHTS RESERVED.',
+    bottomRight: 'JAHE PROTOCOL · 7 件 CNIPA 发明专利申请中',
+    copyright: '© 2026 JAHE PROTOCOL. 保留所有权利。',
   },
 };

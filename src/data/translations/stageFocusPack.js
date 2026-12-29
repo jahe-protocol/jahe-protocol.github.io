@@ -20,7 +20,7 @@ export const stageFocusPack = {
       siliconValue: 'Domestic & Global SoC / Commodity CPU Ready',
     },
     selector: {
-      valueEyebrow: '01 / Built for Every Executive Stakeholder',
+      valueEyebrow: '01 / Why JAHE Protocol · Built for Every Executive Stakeholder',
       valueTitle: 'Safety, AI self-security, safe harbor, and measurable ROI',
       valueSubtitle:
         'Compliance should never be a pure cost center or an export-only patch. One open protocol delivers physical safety for CTOs, anti-inversion for CISOs, liability safe harbor for General Counsel, and 94.3% bandwidth ROI for CFOs.',
@@ -182,7 +182,7 @@ export const stageFocusPack = {
       siliconValue: '原生适配国产智驾/端侧芯片与通用 CPU',
     },
     selector: {
-      valueEyebrow: '01 / 四位核心决策人的刚需底座',
+      valueEyebrow: '01 / 为什么选择 JAHE Protocol · 四位核心决策人的刚需底座',
       valueTitle: '不止防罚款：统筹安全、降本、免责与 AI 自身安全',
       valueSubtitle:
         '把“合规成本项”变成兼顾物理安全、算力降本、法务免责与数据变现的基础设施——一套开放协议同时满足国内《人工智能法（草案）》演进与欧美出海验收。',
