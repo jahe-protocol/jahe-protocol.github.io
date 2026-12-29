@@ -1,11 +1,14 @@
 import React, { useState } from 'react';
+import { CheckCircle2 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import JaheMark from './JaheMark';
 
 export default function BenchmarkSection() {
   const { t } = useLanguage();
   const tabs = t.benchmarks.tabs;
   const [activeTab, setActiveTab] = useState(tabs[0].id);
   const current = tabs.find((item) => item.id === activeTab) || tabs[0];
+  const matrix = t.benchmarks.comparisonMatrix;
 
   return (
     <section
@@ -161,6 +164,76 @@ export default function BenchmarkSection() {
             )}
           </div>
         </div>
+
+        {/* 4-Way Architecture Comparison Matrix (Traditional Blur vs C2PA vs Hardware TEEs vs Our Protocol) */}
+        {matrix && (
+          <div className="mt-20 pt-16 border-t border-white/[0.08]">
+            <div className="max-w-3xl pb-10">
+              <div className="font-mono text-[10.5px] uppercase tracking-[0.22em] text-[#60A5FA] font-medium">
+                {matrix.eyebrow}
+              </div>
+              <h3 className="mt-3 text-[26px] sm:text-[34px] font-semibold tracking-[-0.03em] leading-[1.15] text-white">
+                {matrix.title}
+              </h3>
+              <p className="mt-3 text-[14.5px] leading-[1.75] text-[#A1A1AA]">
+                {matrix.subtitle}
+              </p>
+            </div>
+
+            <div className="rounded-3xl dark-card overflow-hidden">
+              <div className="overflow-x-auto">
+                <table className="w-full text-start border-collapse min-w-[780px]">
+                  <thead>
+                    <tr className="border-b border-white/[0.1] bg-white/[0.025]">
+                      <th className="py-4 px-5 text-start font-mono text-[11px] uppercase tracking-[0.14em] text-[#A1A1AA] w-[24%]">
+                        {matrix.columns[0]}
+                      </th>
+                      <th className="py-4 px-4 text-start font-mono text-[11px] uppercase tracking-[0.12em] text-[#71717A] w-[17%]">
+                        {matrix.columns[1]}
+                      </th>
+                      <th className="py-4 px-4 text-start font-mono text-[11px] uppercase tracking-[0.12em] text-[#71717A] w-[17%]">
+                        {matrix.columns[2]}
+                      </th>
+                      <th className="py-4 px-4 text-start font-mono text-[11px] uppercase tracking-[0.12em] text-[#71717A] w-[18%]">
+                        {matrix.columns[3]}
+                      </th>
+                      <th className="py-4 px-5 text-start font-mono text-[11px] uppercase tracking-[0.12em] text-[#93C5FD] bg-[#1D4ED8]/[0.16] border-s border-[#3B82F6]/30 w-[24%]">
+                        <span className="inline-flex items-center gap-2">
+                          <JaheMark className="w-5 h-3.5 text-white shrink-0" />
+                          <span>{matrix.columns[4]}</span>
+                        </span>
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-white/[0.07] text-[13px]">
+                    {matrix.rows.map((row) => (
+                      <tr key={row.dim} className="hover:bg-white/[0.02] transition-colors">
+                        <td className="py-4 px-5 font-medium text-white">
+                          {row.dim}
+                        </td>
+                        <td className="py-4 px-4 text-[#A1A1AA]">
+                          {row.blur}
+                        </td>
+                        <td className="py-4 px-4 text-[#A1A1AA]">
+                          {row.c2pa}
+                        </td>
+                        <td className="py-4 px-4 text-[#A1A1AA]">
+                          {row.tee}
+                        </td>
+                        <td className="py-4 px-5 font-medium text-white bg-[#1D4ED8]/[0.09] border-s border-[#3B82F6]/25">
+                          <span className="inline-flex items-start gap-2">
+                            <CheckCircle2 className="w-4 h-4 text-[#38BDF8] shrink-0 mt-0.5" />
+                            <span>{row.ours}</span>
+                          </span>
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        )}
       </div>
     </section>
   );

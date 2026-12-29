@@ -10,9 +10,9 @@ import {
 
 export const zh = {
   ...en,
-  metaTitle: '具身智能多模态隐私与合规基础设施',
+  metaTitle: '物理 AI 的可验证安全与合规基座 — 全生命周期安全合规底座',
   brandDisplay: '',
-  brandSub: '具身多模态合规',
+  brandSub: '物理 AI 安全与合规底座',
   location: '中国',
   nav: [
     { label: '核心价值', href: '#manifesto' },
@@ -126,9 +126,9 @@ export const zh = {
   },
 
   patents: {
-    eyebrow: '05 / 知识产权护城河',
-    title: '核心发明专利护城河',
-    subtitle: '系统化布局全栈自主知识产权，形成彼此互补的技术与合规护城河。默认展示商业价值，点击任意条目可供您的技术团队展开审阅核心机理与实测数据。',
+    eyebrow: '05 / 自主核心专利壁垒（7 件 CNIPA 发明专利已递交）',
+    title: '7 件 CNIPA 核心发明专利护城河（专利申请中）',
+    subtitle: '同日系统化布局 7 件中国发明专利（已递交国知局，Patent Pending），覆盖端侧物理旁路、压缩域 DPB、端云防反演与生成式 ZKP 全栈链路。默认展示商业价值，点击任意条目可供研发与法务团队展开审阅核心机理与实测数据。',
     filters: [
       { id: 'all', label: '全部核心专利' },
       { id: 'layer-edge', label: '设备采集与编码安全' },
@@ -196,8 +196,8 @@ export const zh = {
   },
 
   footer: {
-    tagline: '直击具身智能 RGB、3D 深度点云、IMU 与端云多模态特征隐私风险，让数据安全出境、合规上云、全程可验。',
-    bottomRight: '全栈自主知识产权底座 · 具身智能多模态合规',
+    tagline: '面向具身智能、智驾与多模态大模型的全生命周期安全合规底座，同步支撑国内《人工智能法（草案）》演进、数据入表与欧美出海。',
+    bottomRight: '7 件 CNIPA 发明专利申请中 · 全生命周期安全合规底座',
     copyright: '© 2026 ALL RIGHTS RESERVED.',
   },
 };

@@ -7,6 +7,7 @@ import { ar } from './ar';
 import { resourcesPack } from './resourcesPack';
 import { stageFocusPack } from './stageFocusPack';
 import { contactChannelsPack } from './contactChannels';
+import { strategyPack } from './strategyPack';
 
 export const UN_LANGUAGES = [
   { code: 'en', short: 'EN', nativeName: 'English' },
@@ -19,7 +20,19 @@ export const UN_LANGUAGES = [
 
 const buildPack = (pack, code) => {
   const focus = stageFocusPack[code] || stageFocusPack.en;
+  const strategy = strategyPack[code] || strategyPack.en;
   const stages = focus.selector.stages || stageFocusPack.en.selector.stages;
+  const decisionCards = focus.selector.decisionCards || stageFocusPack.en.selector.decisionCards;
+
+  const enhancedLayers = pack.architecture.layers.map((layer) => ({
+    ...layer,
+    regulatoryTags: strategy.layerTags[layer.id] || [],
+  }));
+
+  const enhancedSolutions = {
+    ...pack.solutions,
+    ...(strategy.solutionsOverride || {}),
+  };
 
   return {
     ...pack,
@@ -38,11 +51,23 @@ const buildPack = (pack, code) => {
       ctaPrimary: focus.heroCtaPrimary,
       ctaSecondary: focus.heroCtaSecondary,
       metrics: focus.heroMetrics,
+      trustBar: focus.trustBar,
     },
     stageSelector: {
       ...focus.selector,
+      decisionCards,
       stages,
     },
+    architecture: {
+      ...pack.architecture,
+      regulatoryAlignmentLabel: strategy.regulatoryAlignmentLabel,
+      layers: enhancedLayers,
+    },
+    benchmarks: {
+      ...pack.benchmarks,
+      comparisonMatrix: strategy.comparisonMatrix,
+    },
+    solutions: enhancedSolutions,
     resources: resourcesPack[code],
     contactChannels: contactChannelsPack[code] || contactChannelsPack.en,
   };

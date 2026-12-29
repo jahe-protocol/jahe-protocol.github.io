@@ -1,7 +1,7 @@
 export const en = {
-  metaTitle: 'Embodied Multimodal Privacy & Compliance Infrastructure',
+  metaTitle: 'The Verifiable Trust Layer for Physical AI — Full-Lifecycle Safety & Compliance',
   brandDisplay: '',
-  brandSub: 'Multimodal Compliance',
+  brandSub: 'Physical AI Trust Layer',
   location: 'Multi-Jurisdiction · EU / US / APAC',
   nav: [
     { label: 'Value', href: '#manifesto' },
@@ -541,8 +541,8 @@ export const en = {
   },
 
   footer: {
-    tagline: 'Compliant, verifiable, and leak-proof multimodal data (RGB, 3D depth, IMU & VLA features) for embodied AI, robotics, and autonomous fleets.',
-    bottomRight: 'PROPRIETARY EMBODIED MULTIMODAL COMPLIANCE IP',
+    tagline: 'Full-lifecycle safety, AI self-security, and zero-original cryptographic compliance for Physical AI—from edge codecs to cloud VLA.',
+    bottomRight: 'PATENT-PENDING FULL-LIFECYCLE TRUST & COMPLIANCE ARCHITECTURE',
     copyright: '© 2026 ALL RIGHTS RESERVED.',
   },
 };

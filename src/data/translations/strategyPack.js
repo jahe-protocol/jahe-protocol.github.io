@@ -1,0 +1,293 @@
+export const strategyPack = {
+  en: {
+    regulatoryAlignmentLabel: 'REGULATORY ALIGNMENT',
+    layerTags: {
+      'layer-edge': [
+        'Full-Lifecycle Source Prevention',
+        'Critical-AI Physical Safety Isolation',
+        'Data Minimization (GDPR Art. 25 / PIPL)',
+      ],
+      'layer-split': [
+        'AI Self-Security (Anti-White-Box Inversion)',
+        'Tiered Regulation <2 MB Dynamic Hot-Swap',
+        'Zero Cloud Vendor Lock-In',
+      ],
+      'layer-blind': [
+        'Statutory Duty Liability Safe-Harbor Proof',
+        'Transcode-Resilient Content Labeling (EU Art. 50 / China)',
+        'Cross-Border Blind Audit (Zero Raw Images)',
+      ],
+    },
+    comparisonMatrix: {
+      eyebrow: 'ARCHITECTURE COMPARISON',
+      title: 'How our open protocol outperforms legacy stacks',
+      subtitle: 'Direct comparison across transcoding resilience, AI self-security, hardware autonomy, and dynamic multi-jurisdiction readiness.',
+      columns: ['Capability Dimension', 'Traditional Blur', 'C2PA Signing', 'Hardware TEEs', 'Our Protocol'],
+      rows: [
+        {
+          dim: 'Cross-Codec Transcoding Survival',
+          blur: 'N/A (No Proof)',
+          c2pa: '0% (Breaks Immediately)',
+          tee: 'Stripped Across Hops',
+          ours: '100% BCH · 98.3% Full',
+        },
+        {
+          dim: 'Codec DPB Cross-Frame Leak Blocking',
+          blur: 'No (Up to 100% Leak)',
+          c2pa: 'Not Covered',
+          tee: 'Not Covered',
+          ours: '0.0% Blocked · 6.89× Faster',
+        },
+        {
+          dim: 'Crisp AI Face/Plate-Swap Blind Audit',
+          blur: '100% False Rejection',
+          c2pa: 'Breaks on Compression',
+          tee: 'Requires Raw Image',
+          ours: '928 B ZKP · 100% Pass',
+        },
+        {
+          dim: 'Zero-Original Third-Party Safe Harbor',
+          blur: 'No',
+          c2pa: 'Byte-Exact Only',
+          tee: 'Vendor-Locked Silicon',
+          ours: 'Yes (Commodity CPU)',
+        },
+        {
+          dim: 'Anti-Model Inversion / AI Self-Security',
+          blur: 'No (Destroys Utility)',
+          c2pa: 'No',
+          tee: 'Cloud-Only & Vendor-Locked',
+          ours: 'Yes (Edge-Cloud Split, WB-ReID 0.105–0.206 · <1% LoRA)',
+        },
+        {
+          dim: 'Dynamic Multi-Jurisdiction Policy Hot-Swap',
+          blur: 'No / Retrain Required',
+          c2pa: 'No',
+          tee: 'No / Re-Provision Hardware',
+          ours: 'Yes (<2 MB Hot-Swap, Zero Retrain)',
+        },
+      ],
+    },
+    solutionsOverride: {
+      eyebrow: '07 / Partner With Us — Clear ROI by Industry',
+      title: 'Why leading hardware, silicon, and cloud teams adopt this stack',
+      subtitle: 'Direct commercial value—from high-sensitivity scene access and 94.3% bandwidth savings to domestic/global SoC differentiation and statutory liability safe harbor.',
+      list: [
+        {
+          id: 'embodied',
+          badge: 'Embodied AI & Humanoid Robotics OEMs',
+          title: 'The entry passport for homes, hospitals, and sensitive factories',
+          desc: 'Unlock critical-AI deployment in high-sensitivity environments: 0 ms added latency keeps whole-body control and obstacle avoidance intact, while delivering zero-original compliance proofs to regulators and overseas buyers.',
+          patents: ['P0', 'P1', 'P5'],
+          deliverables: [
+            'Edge physical-bypass SDK (0 ms added control-loop overhead)',
+            'RGB-D 3D depth anti-spoofing & high-speed motion leak protection',
+            'Anti-inversion inference plugin for VLA / ViT / Mamba backbones',
+          ],
+          outcomes: [
+            { metric: '0 ms', label: 'Control overhead' },
+            { metric: '+1.29%', label: 'Edge compute cost' },
+            { metric: '100%', label: '3D anti-spoofing' },
+          ],
+        },
+        {
+          id: 'autonomous',
+          badge: 'Connected Vehicles & Autonomous Driving Platforms',
+          title: 'Cut 94.3% uplink bandwidth and unlock crisp AI-swapped training data',
+          desc: 'Slash fleet-to-cloud visual transmission bills directly, legally unlock high-definition AI face/plate-swapped perception datasets via P6 <1 KB ZKP, and satisfy both domestic mobility rules and export audits in one stack.',
+          patents: ['P2', 'P3', 'P6'],
+          deliverables: [
+            'In-vehicle lightweight transcode-resilient signing SDK',
+            'Zero-original third-party & cross-border audit gateway',
+            '928 B (<1 KB) zero-knowledge proof suite for crisp AI face/plate swaps',
+          ],
+          outcomes: [
+            { metric: '94.3%', label: 'Uplink traffic cut' },
+            { metric: '928 B', label: 'Swap ZKP size' },
+            { metric: '100%', label: 'Transcode survival' },
+          ],
+        },
+        {
+          id: 'silicon',
+          badge: 'Edge Vision & Automotive SoC Vendors',
+          title: 'Differentiate domestic & global chips without expensive TEEs',
+          desc: 'No costly proprietary hardware TEE required. Through lightweight IP/SDK licensing, give domestic and general-purpose SoCs native transcode-resilient provenance, compressed-domain DPB leak blocking, and dynamic policy hot-swap.',
+          patents: ['P4', 'P2', 'P3'],
+          deliverables: [
+            'H.264 / H.265 / AV1 compressed-domain DPB gating IP & C++ library',
+            'Zero-TEE-lock-in integrity & content-labeling acceleration module',
+            'Decode-free compliance screening (6.89× faster on commodity CPUs)',
+          ],
+          outcomes: [
+            { metric: '6.89×', label: 'Screening speedup' },
+            { metric: '0.0%', label: 'DPB codec leak' },
+            { metric: 'Zero', label: 'TEE lock-in' },
+          ],
+        },
+        {
+          id: 'cloud-ai',
+          badge: 'Cloud Providers, Enterprise LLMs & Industry Buyers',
+          title: 'Complete your statutory liability safe-harbor & AI self-security chain',
+          desc: 'Deploy a 0.0094 ms slotless cloud audit gateway with white-box anti-inversion defense—completing verifiable statutory due-diligence evidence under EU AI Act, China’s AI Law framework, and enterprise procurement mandates.',
+          patents: ['P1', 'P3', 'P5'],
+          deliverables: [
+            '0.0094 ms / sample 0-slot high-concurrency cloud compliance gateway',
+            '<2 MB multi-jurisdiction dynamic policy hot-swap engine (zero retrain)',
+            'Multi-hop tamper-evident & side-channel reverse audit gate',
+          ],
+          outcomes: [
+            { metric: '0.0094 ms', label: 'Per-sample audit' },
+            { metric: '< 2 MB', label: 'Policy hot-swap' },
+            { metric: '100%', label: '6/6 attack block' },
+          ],
+        },
+      ],
+    },
+  },
+
+  zh: {
+    regulatoryAlignmentLabel: '法规条款映射（REGULATORY ALIGNMENT）',
+    layerTags: {
+      'layer-edge': [
+        '全生命周期源头防治',
+        '关键 AI 物理安全隔离',
+        '数据最小化（PIPL / GDPR）',
+      ],
+      'layer-split': [
+        'AI 自身安全（防白盒反演）',
+        '分级分类监管 <2 MB 动态热切换',
+        '去单一云与硬件绑定',
+      ],
+      'layer-blind': [
+        '法定安全义务免责存证',
+        '生成/合成内容抗转码标识（欧盟 Art. 50 / 中国标识办法）',
+        '跨境无原图审计',
+      ],
+    },
+    comparisonMatrix: {
+      eyebrow: '四维方案硬核对比矩阵',
+      title: '一套开放协议，全面打穿传统打码、C2PA 与硬件 TEE 局限',
+      subtitle: '围绕抗转码留存、AI 自身安全（防反演）、国产芯片自主可控与动态监管热切换六大核心维度直接对标。',
+      columns: ['能力与合规维度', '传统像素打码', 'C2PA 数字签章', '硬件 TEE 方案', '本开放协议底座'],
+      rows: [
+        {
+          dim: '跨标准视频转码存活率',
+          blur: '无防伪凭证',
+          c2pa: '0%（转码即失效）',
+          tee: '跨跳易被剥离',
+          ours: '100% BCH · 98.3% 全量',
+        },
+        {
+          dim: '编码器 DPB 跨帧残影阻断',
+          blur: '否（最高 100% 泄密）',
+          c2pa: '未覆盖',
+          tee: '未覆盖',
+          ours: '0.0% 彻底阻断 · 提速 6.89×',
+        },
+        {
+          dim: '高清 AI 换脸/换牌零原图验真',
+          blur: '100% 误杀拦截',
+          c2pa: '一压缩即崩溃',
+          tee: '需接触原始画面',
+          ours: '928 B 零知识证明 · 100% 放行',
+        },
+        {
+          dim: '去原图第三方尽责免责审计',
+          blur: '不支持',
+          c2pa: '仅限字节完全一致',
+          tee: '绑定单一海外芯片商',
+          ours: '支持（普通 CPU / 国产芯片）',
+        },
+        {
+          dim: '防特征反演 / 守护 AI 自身安全',
+          blur: '否（打黑摧毁精度）',
+          c2pa: '否',
+          tee: '仅限云端且厂商锁定',
+          ours: '是（端云解耦，白盒 Re-ID 0.105–0.206 · <1% LoRA）',
+        },
+        {
+          dim: '多法域 / 分级监管免重训热切换',
+          blur: '否 / 需重新训练',
+          c2pa: '否',
+          tee: '否 / 需重构硬件信任链',
+          ours: '是（<2 MB 策略库零重训热切换）',
+        },
+      ],
+    },
+    solutionsOverride: {
+      eyebrow: '07 / 四类核心伙伴的商业落点',
+      title: '为什么这四类企业愿意直接买单？',
+      subtitle: '不讲空泛概念——按高敏场景准入、直接砍掉 94.3% 带宽费、国产芯片差异化卖点与法定免责证据链，直击每一类客户的业务刚需。',
+      list: [
+        {
+          id: 'embodied',
+          badge: '具身智能 / 人形机器人整机厂',
+          title: '进入家庭、医院、工厂等高敏“关键 AI”场景的准入通行证',
+          desc: '0 ms 附加控制延迟绝不拖慢全身运动控制与实时避障，同时向国内《人工智能法（草案）》监管与欧美渠道买家出具零原图合规自证报告，扫清商业化落地障碍。',
+          patents: ['P0', 'P1', 'P5'],
+          deliverables: [
+            '端侧物理旁路 SDK（实时避障与抓取 0 ms 附加延迟）',
+            'RGB-D 三维深度防广告牌误报 + 高速运动防漏出模块',
+            '端云 VLA / ViT / Mamba 防白盒反演安全推理插件',
+          ],
+          outcomes: [
+            { metric: '0 ms', label: '控制域附加延迟' },
+            { metric: '+1.29%', label: '端侧极低算力开销' },
+            { metric: '100%', label: '3D 真人/平面分离' },
+          ],
+        },
+        {
+          id: 'autonomous',
+          badge: '智能网联汽车 / 自动驾驶平台',
+          title: '直接砍掉 94.3% 车云回传带宽费，合法解锁高清换脸训练数据',
+          desc: '用无槽位协议大幅压降车云上行流量支出，并通过 P6 不足 1 KB 零知识证明合法解锁高清 AI 换脸/换牌感知训练数据，一套架构同步搞定国内智驾合规、数据入表与出海验收。',
+          patents: ['P2', 'P3', 'P6'],
+          deliverables: [
+            '车端抗转码合规存证与生成标识签发 SDK',
+            '第三方与跨境零原图盲审网关（防篡改、防侧信道）',
+            '928 B（<1 KB）高清换脸/换牌零知识确权与入表套件',
+          ],
+          outcomes: [
+            { metric: '94.3%', label: '车云回传带宽直省' },
+            { metric: '928 B', label: '换脸零知识证明' },
+            { metric: '100%', label: '跨转码标识存活' },
+          ],
+        },
+        {
+          id: 'silicon',
+          badge: '端侧视觉 / 智驾 SoC 芯片原厂',
+          title: '无需昂贵专用 TEE，赋予国产与通用芯片原生合规差异化卖点',
+          desc: '通过轻量化 IP/SDK 授权，让国产智驾芯片、安防/无人机 SoC 与边缘盒子原生具备“抗转码存证 + 压缩域 DPB 防泄密 + 动态监管热切换”三大硬核能力，零硬件信任根绑定。',
+          patents: ['P4', 'P2', 'P3'],
+          deliverables: [
+            'H.264 / H.265 / AV1 压缩域 DPB 跨帧防泄密 IP 核与 C++ 库',
+            '去 TEE 依赖的轻量化抗转码内容标识加速模块',
+            '免解码全形态合规校验引擎（普通 CPU 提速 6.89×）',
+          ],
+          outcomes: [
+            { metric: '6.89×', label: '免解码审查提速' },
+            { metric: '0.0%', label: '编码跨帧残影泄密' },
+            { metric: '零绑定', label: '原生适配国产芯片' },
+          ],
+        },
+        {
+          id: 'cloud-ai',
+          badge: '云厂商 / 企业级大模型与行业买家',
+          title: '0.0094 ms 轻量云网关，补齐《人工智能法（草案）》尽责免责证据链',
+          desc: '在云边界以微秒级吞吐完成无原图合规审计与防特征反演防护，守护平台 AI 自身安全；<2 MB 策略库支持分级分类监管热切换，帮助平台与行业甲方建立可审计的法定免责护盾。',
+          patents: ['P1', 'P3', 'P5'],
+          deliverables: [
+            '0.0094 ms/样本 无槽位高并发云端合规审计网关',
+            '<2 MB 多法域/分级分类动态监管策略热切换引擎（免重训）',
+            '多跳流转防篡改与接收端反向侧信道合规审计总闸',
+          ],
+          outcomes: [
+            { metric: '0.0094 ms', label: '单样本云网关审核' },
+            { metric: '< 2 MB', label: '动态监管免重训' },
+            { metric: '100%', label: '6 类隐空间攻防拦截' },
+          ],
+        },
+      ],
+    },
+  },
+};

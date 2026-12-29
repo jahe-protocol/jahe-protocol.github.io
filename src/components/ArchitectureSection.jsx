@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Scale } from 'lucide-react';
 import Reveal from './Reveal';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -7,6 +8,7 @@ export default function ArchitectureSection() {
   const layers = t.architecture.layers;
   const [activeId, setActiveId] = useState(layers[0].id);
   const current = layers.find((l) => l.id === activeId) || layers[0];
+  const regLabel = t.architecture.regulatoryAlignmentLabel || 'REGULATORY ALIGNMENT';
 
   return (
     <section
@@ -62,7 +64,7 @@ export default function ArchitectureSection() {
                 key={layer.id}
                 type="button"
                 onClick={() => setActiveId(layer.id)}
-                className={`text-start py-6 px-6 rounded-xl sm:rounded-2xl transition-all duration-300 cursor-pointer relative overflow-hidden ${
+                className={`text-start py-6 px-6 rounded-xl sm:rounded-2xl transition-all duration-300 cursor-pointer relative overflow-hidden flex flex-col justify-between ${
                   isActive
                     ? 'bg-white/[0.08] border border-white/[0.14] shadow-[0_14px_36px_-16px_rgba(0,0,0,0.8)]'
                     : 'border border-transparent hover:bg-white/[0.04]'
@@ -71,24 +73,44 @@ export default function ArchitectureSection() {
                 {isActive && (
                   <span className="absolute top-0 inset-x-4 h-[2px] rounded-full bg-gradient-to-r from-[#1D4ED8] via-[#3B82F6] to-[#38BDF8]" />
                 )}
-                <div className="flex items-center justify-between font-mono text-[11px]">
-                  <span className={isActive ? 'text-[#60A5FA] font-semibold' : 'text-[#71717A]'}>
-                    {layer.index}
-                  </span>
-                  <span className="px-2 py-0.5 rounded-full bg-white/[0.05] text-[#A1A1AA] text-[10px]">
-                    {layer.patents.join(' · ')}
-                  </span>
+                <div>
+                  <div className="flex items-center justify-between font-mono text-[11px]">
+                    <span className={isActive ? 'text-[#60A5FA] font-semibold' : 'text-[#71717A]'}>
+                      {layer.index}
+                    </span>
+                    <span className="px-2 py-0.5 rounded-full bg-white/[0.05] text-[#A1A1AA] text-[10px]">
+                      {layer.patents.join(' · ')}
+                    </span>
+                  </div>
+                  <div
+                    className={`mt-3 text-[18px] font-semibold tracking-tight ${
+                      isActive ? 'text-white' : 'text-[#A1A1AA]'
+                    }`}
+                  >
+                    {layer.name}
+                  </div>
+                  <div className="mt-1.5 text-[13px] text-[#71717A] leading-relaxed">
+                    {layer.subtitle}
+                  </div>
                 </div>
-                <div
-                  className={`mt-3 text-[18px] font-semibold tracking-tight ${
-                    isActive ? 'text-white' : 'text-[#A1A1AA]'
-                  }`}
-                >
-                  {layer.name}
-                </div>
-                <div className="mt-1.5 text-[13px] text-[#71717A] leading-relaxed">
-                  {layer.subtitle}
-                </div>
+
+                {/* Highlighted Regulatory Alignment Preview Tags */}
+                {layer.regulatoryTags && layer.regulatoryTags.length > 0 && (
+                  <div className="mt-4 pt-3.5 border-t border-white/[0.08] flex flex-wrap gap-1.5">
+                    {layer.regulatoryTags.map((tag) => (
+                      <span
+                        key={tag}
+                        className={`text-[10.5px] px-2 py-0.5 rounded-full border ${
+                          isActive
+                            ? 'bg-[#3B82F6]/15 border-[#3B82F6]/30 text-[#BFDBFE]'
+                            : 'bg-white/[0.03] border-white/[0.08] text-[#A1A1AA]'
+                        }`}
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                )}
               </button>
             );
           })}
@@ -107,9 +129,29 @@ export default function ArchitectureSection() {
               <p className="mt-6 text-[15.5px] leading-[1.85] text-[#D4D4D8]">
                 {current.summary}
               </p>
+
+              {/* Prominent Regulatory Alignment Strip */}
+              {current.regulatoryTags && current.regulatoryTags.length > 0 && (
+                <div className="mt-7 rounded-2xl bg-[#1D4ED8]/[0.12] border border-[#3B82F6]/30 p-4">
+                  <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.16em] text-[#93C5FD] font-semibold">
+                    <Scale className="w-3.5 h-3.5" />
+                    {regLabel}
+                  </div>
+                  <div className="mt-2.5 flex flex-wrap gap-2">
+                    {current.regulatoryTags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="text-[12px] font-medium px-2.5 py-1 rounded-lg bg-[#0B0D12]/70 border border-[#60A5FA]/25 text-white"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
             </div>
 
-            <div className="mt-10 pt-8 border-t border-white/[0.09] grid grid-cols-2 gap-4">
+            <div className="mt-8 pt-8 border-t border-white/[0.09] grid grid-cols-2 gap-4">
               {current.metrics.map((m) => (
                 <div
                   key={m.label}

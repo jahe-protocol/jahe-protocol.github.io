@@ -5,10 +5,14 @@ import { useLanguage } from '../context/LanguageContext';
 import { siteConfig } from '../data/siteConfig';
 
 export default function ResourcesSection() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   const res = t.resources;
-  const [profileId, setProfileId] = useState('eu');
+  const [profileId, setProfileId] = useState(lang === 'zh' ? 'cn' : 'eu');
   const [copiedCmd, setCopiedCmd] = useState(false);
+
+  React.useEffect(() => {
+    setProfileId(lang === 'zh' ? 'cn' : 'eu');
+  }, [lang]);
 
   const currentProfile =
     res.audit.profiles.find((p) => p.id === profileId) || res.audit.profiles[0];
@@ -129,9 +133,23 @@ export default function ResourcesSection() {
                       0{idx + 1}
                     </span>
                   </div>
-                  <p className="mt-2 text-[13.5px] leading-[1.72] text-[#A1A1AA]">
-                    {item.detail}
-                  </p>
+                  {item.points ? (
+                    <ul className="mt-2.5 space-y-2">
+                      {item.points.map((pt) => (
+                        <li
+                          key={pt}
+                          className="flex items-start gap-2 text-[13px] leading-[1.7] text-[#D4D4D8]"
+                        >
+                          <span className="w-1.5 h-1.5 rounded-full bg-[#38BDF8] mt-2 shrink-0" />
+                          <span>{pt}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className="mt-2 text-[13.5px] leading-[1.72] text-[#A1A1AA]">
+                      {item.detail}
+                    </p>
+                  )}
                 </div>
               ))}
             </div>
@@ -256,7 +274,7 @@ export default function ResourcesSection() {
                 <div className="px-4 py-2.5 border-b border-white/[0.07] flex items-center justify-between">
                   <span className="inline-flex items-center gap-2 font-mono text-[10.5px] text-[#71717A]">
                     <Terminal className="w-3.5 h-3.5 text-[#60A5FA]" />
-                    3-LINE QUICK START
+                    DYNAMIC MULTI-JURISDICTION CLI
                   </span>
                   <button
                     type="button"
