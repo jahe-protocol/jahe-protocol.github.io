@@ -193,7 +193,7 @@ export const en = {
           { label: 'Bandwidth Saved', value: '94.3%' },
           { label: 'Cloud Audit Latency', value: '0.0094 ms' },
           { label: 'Policy Pack Footprint', value: '< 2 MB' },
-          { label: 'Edge Compute Overhead', value: '+1.29%' },
+          { label: 'Edge Overhead (Mamba · P5)', value: '+1.29%' },
         ],
       },
       {
@@ -331,7 +331,7 @@ export const en = {
         metrics: [
           { k: 'CLIP Spatial Interaction', v: '0.756 (beats Raw 0.619)' },
           { k: 'White-Box Retrain Re-ID', v: '0.206 (PostHoc 0.581)' },
-          { k: 'Edge Compute Overhead', v: '+2.99%' },
+          { k: 'Edge Overhead (DINOv2 · P1)', v: '+2.99%' },
           { k: 'Sketch Library Size', v: '~1.18 MB' },
         ],
       },
@@ -400,7 +400,7 @@ export const en = {
           { k: '2D-SSM / ConvNeXt Utility', v: '100.0% (Drop 50%)' },
           { k: 'LoRA White-Box Re-ID', v: '0.1050 (PostHoc 0.625)' },
           { k: 'Cloud Audit Latency', v: '0.0094 ms / sample' },
-          { k: 'Payload & Savings', v: '260 B (94.31% saved)' },
+          { k: 'Payload & Savings / Overhead', v: '260 B (-94.31%) · +1.29% Mamba' },
         ],
       },
       {
@@ -503,7 +503,7 @@ export const en = {
     titleLine1: 'Request a briefing',
     titleLine2: 'on compliance & architecture',
     subtitle:
-      'Hardware ready for global markets, yet stalled by diverging EU AI Act, GDPR, or North American privacy scrutiny? No massive enterprise contract required—start with a single lightweight SDK or Docker module in days.',
+      'Whether aligning with China’s AI Law (Draft) and data-asset capitalization, clearing EU AI Act & U.S. mobility audits, or cutting 94.3% uplink bandwidth on domestic/global SoCs—start with a lightweight SDK or Docker evaluation in days.',
     channelModeLabel: 'Fast Onboarding',
     channelModeValue: 'Single-Module SDK / Docker · Ready in Days',
     emailLabel: 'Official Briefings',

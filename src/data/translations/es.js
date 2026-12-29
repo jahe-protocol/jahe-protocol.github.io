@@ -156,7 +156,7 @@ export const es = {
     eyebrow: '08 / Estándares, Evaluación y Reuniones',
     titleLine1: 'Solicite una reunión',
     titleLine2: 'sobre cumplimiento y ahorro',
-    subtitle: 'Si su hardware inteligente o producto robótico busca expandirse al exterior y le preocupan los riesgos legales de privacidad en distintos países, déjenos sus datos y le propondremos una solución modular.',
+    subtitle: 'Ya sea para cumplir el EU AI Act, normativas de EE. UU., el borrador de la Ley IA china o ahorrar un 94,3 % de ancho de banda en CPU/SoC estándar, empiece con un módulo SDK o Docker ligero en días.',
     channelModeLabel: 'Canal',
     channelModeValue: 'Formulario directo (respuesta en 1 día hábil)',
     locationLabel: 'Alcance regulatorio',

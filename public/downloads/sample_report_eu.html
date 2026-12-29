@@ -139,8 +139,8 @@
       <div class="brand">vis-sov-audit · Apache-2.0 Multi-Jurisdiction Compliance Verification Package</div>
       <h1>视频流隐私合规技术验证报告</h1>
       <div class="subtitle">
-        Jurisdiction Profile: <strong>EU — GDPR (Art. 25, Recital 26) &amp; EU AI Act (Art. 50)</strong><br/>
-        Generated: 2026-12-18 01:40:32 &nbsp;|&nbsp; Target: samples\synthetic_factory.mp4
+        Jurisdiction Profile: <strong>EU — GDPR (Art. 25, Recital 26) &amp; EU AI Act (Art. 50 / High-Risk)</strong><br/>
+        Generated: 2026-12-29 22:48:57 &nbsp;|&nbsp; Target: samples\synthetic_factory.mp4
       </div>
     </div>
     <div class="verdict-box">
@@ -188,7 +188,7 @@
 <tr><td class='m-key'>survived_hops</td><td class='m-val'><code>0</code></td></tr>
 <tr><td class='m-key'>c2pa_survival_rate_pct</td><td class='m-val'><code>0.0</code></td></tr>
 <tr><td class='m-key'>hops</td><td class='m-val'><code>[{&quot;target_codec&quot;: &quot;h265&quot;, &quot;gop_target&quot;: 60, &quot;transcode_ok&quot;: true, &quot;c2pa_jumbf_survived&quot;: false, &quot;bitstream_hash_match&quot;: false, &quot;output_size_bytes&quot;: 24277}, {&quot;target_codec&quot;: &quot;h264&quot;, &quot;gop_target&quot;: 60, &quot;transcode_ok&quot;: true, &quot;c2pa_jumbf_survived&quot;: false, &quot;bitstream_hash_match&quot;: false, &quot;output_size_bytes&quot;: 66480}]</code></td></tr>
-<tr><td class='m-key'>scan_time_ms</td><td class='m-val'><code>192.35</code></td></tr>
+<tr><td class='m-key'>scan_time_ms</td><td class='m-val'><code>227.08</code></td></tr>
             </tbody>
           </table>
         </section>
@@ -218,7 +218,7 @@
 <tr><td class='m-key'>swap_attack_l2_drift_mean</td><td class='m-val'><code>0.8276</code></td></tr>
 <tr><td class='m-key'>cauchy_schwarz_reference_bound</td><td class='m-val'><code>0.57</code></td></tr>
 <tr><td class='m-key'>naive_pipeline_swap_attack_bypass</td><td class='m-val'><code>True</code></td></tr>
-<tr><td class='m-key'>scan_time_ms</td><td class='m-val'><code>52.82</code></td></tr>
+<tr><td class='m-key'>scan_time_ms</td><td class='m-val'><code>68.51</code></td></tr>
             </tbody>
           </table>
         </section>
@@ -246,7 +246,7 @@
 <tr><td class='m-key'>mlp_probe_5fold_auc</td><td class='m-val'><code>1.0</code></td></tr>
 <tr><td class='m-key'>max_identity_auc</td><td class='m-val'><code>1.0</code></td></tr>
 <tr><td class='m-key'>chance_baseline_auc</td><td class='m-val'><code>0.5</code></td></tr>
-<tr><td class='m-key'>scan_time_ms</td><td class='m-val'><code>329.39</code></td></tr>
+<tr><td class='m-key'>scan_time_ms</td><td class='m-val'><code>429.63</code></td></tr>
             </tbody>
           </table>
         </section>
@@ -283,10 +283,11 @@
           &quot;output_size_bytes&quot;: 66480
         }
       ],
-      &quot;scan_time_ms&quot;: 192.35
+      &quot;scan_time_ms&quot;: 227.08
     },
     &quot;summary&quot;: &quot;[FAIL] C2PA Survival: 0.0% across real FFmpeg transcoding (H265, H264 + GOP change)&quot;,
     &quot;jurisdiction&quot;: &quot;EU&quot;,
+    &quot;profile_id&quot;: &quot;eu-ai-act-art50&quot;,
     &quot;legal_clause&quot;: &quot;EU AI Act Art. 50 (Machine-Readable Provenance &amp; Transcode Resilience)&quot;
   },
   {
@@ -304,10 +305,11 @@
       &quot;swap_attack_l2_drift_mean&quot;: 0.8276,
       &quot;cauchy_schwarz_reference_bound&quot;: 0.57,
       &quot;naive_pipeline_swap_attack_bypass&quot;: true,
-      &quot;scan_time_ms&quot;: 52.82
+      &quot;scan_time_ms&quot;: 68.51
     },
     &quot;summary&quot;: &quot;[FAIL] Honest Swap False Rejection: 100.0% | Swap-Attack Embedding Drift: 0.828 (Naive pipeline unblocked without Cauchy-Schwarz &lt;= 0.57 interlock)&quot;,
     &quot;jurisdiction&quot;: &quot;EU&quot;,
+    &quot;profile_id&quot;: &quot;eu-ai-act-art50&quot;,
     &quot;legal_clause&quot;: &quot;EU AI Act Art. 50 + GDPR Art. 25 (Verifiable Clear Generative Anonymization)&quot;
   },
   {
@@ -323,10 +325,11 @@
       &quot;mlp_probe_5fold_auc&quot;: 1.0,
       &quot;max_identity_auc&quot;: 1.0,
       &quot;chance_baseline_auc&quot;: 0.5,
-      &quot;scan_time_ms&quot;: 329.39
+      &quot;scan_time_ms&quot;: 429.63
     },
     &quot;summary&quot;: &quot;[CRITICAL SIDE-CHANNEL] Identity Re-ID AUC = 1.0000 (Linear 1.0000 / MLP 1.0000 &gt;&gt; 0.55 threshold)&quot;,
     &quot;jurisdiction&quot;: &quot;EU&quot;,
+    &quot;profile_id&quot;: &quot;eu-ai-act-art50&quot;,
     &quot;legal_clause&quot;: &quot;GDPR Recital 26 (Singling-Out / Linkability Side-Channel Test)&quot;
   }
 ]</pre>

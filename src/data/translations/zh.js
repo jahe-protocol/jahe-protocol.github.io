@@ -160,7 +160,7 @@ export const zh = {
     eyebrow: '08 / 标准评估与高层交流',
     titleLine1: '预约交流',
     titleLine2: '评估合规与降本空间',
-    subtitle: '硬件产品已准备好出海，却卡在欧盟 AI Act / GDPR、北美影像审查或大甲方合规验收？无需重型立项与昂贵 GPU，支持单模块轻量 SDK / Docker 几天快速接入，留下常用联系方式即可开启对接。',
+    subtitle: '无论您正在布局国内《人工智能法（草案）》全生命周期合规与数据资产入表、推进国产芯片/端云 94.3% 降本增效，还是准备欧美出海验收——均无需重型立项与昂贵 GPU，支持单模块 SDK / Docker 几天快速接入，留下联系方式即可开启对接。',
     emailLabel: '官方对接邮箱',
     locationLabel: '研发坐标',
     copyTitle: '复制邮箱',

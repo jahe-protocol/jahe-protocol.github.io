@@ -156,7 +156,7 @@ export const fr = {
     eyebrow: '08 / Standards, Évaluation & Échanges',
     titleLine1: 'Planifiez un échange',
     titleLine2: 'sur votre conformité et vos coûts',
-    subtitle: 'Si votre matériel intelligent ou produit robotique vise l’export et que les risques juridiques liés à la confidentialité vous préoccupent, laissez-nous vos coordonnées pour une solution adaptée à votre étape produit.',
+    subtitle: 'Qu’il s’agisse de l’EU AI Act, des règles américaines, du projet de Loi IA chinois ou d’économiser 94,3 % de bande passante sur CPU/SoC standard, démarrez avec un module SDK ou Docker léger en quelques jours.',
     channelModeLabel: 'Canal',
     channelModeValue: 'Formulaire direct (réponse sous 1 jour ouvré)',
     locationLabel: 'Couverture juridique',
