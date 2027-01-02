@@ -1,19 +1,19 @@
 export const resourcesPack = {
   en: {
-    navLabel: 'Whitepaper & Audit',
-    eyebrow: '06 / 2027 Compliance Whitepaper & Open-Source Verifier',
-    title: '2027 Technical Whitepaper & Dynamic Multi-Jurisdiction CLI',
+    navLabel: 'Audit CLI & Whitepaper',
+    eyebrow: '02 / Open-Source Local Verifier & 2027 Whitepaper',
+    title: 'Verify Locally in 5 Minutes & Download the 2027 Whitepaper',
     subtitle:
-      'Download our full regulatory-to-mathematics whitepaper or run our Apache-2.0 local verification CLI—switch between EU AI Act, U.S. mobility/BIPA, and China AI Law (Draft) profiles in one flag.',
+      'Run our Apache-2.0 local verification CLI without talking to sales—switch between EU AI Act / PLD / Machinery Reg, U.S. mobility/BIPA, and China AI Law (Draft) profiles in one flag, or inspect our full technical whitepaper.',
     wp: {
       badge: 'WHITEPAPER · 2027 EDITION (V1.0)',
-      title: 'JAHE Protocol: Full-Lifecycle Zero-Original Trust & Compliance Infrastructure for Physical AI',
-      desc: 'Maps the 2026–2028 statutory milestones across the EU, United States, and China directly to commodity-CPU mathematical evidence—for CEOs, CISOs, legal counsel, auditors, and SoC architects.',
+      title: 'Tesseal: Full-Lifecycle Zero-Original Trust & Forensic Compliance for Physical AI',
+      desc: 'Maps the 2026–2028 statutory milestones across China, the EU (AI Act, PLD 2024/2853, Machinery Reg 2023/1230), and the U.S. directly to commodity-CPU mathematical evidence—for CEOs, CISOs, legal counsel, auditors, and SoC architects.',
       inflectionsTitle: 'Three Irreversible Global Regulatory Inflections',
       inflections: [
         {
-          region: 'EU AI Act & GDPR',
-          detail: 'Art. 50 mandatory enforcement (Aug 2026) & embedded high-risk AI deadlines (2027–2028) require transcode-resilient provenance and third-party verifiable proof without raw-image retention.',
+          region: 'EU AI Act · New PLD (2024/2853) · Machinery Reg (2023/1230)',
+          detail: 'AI Act Art. 50 enforcement (Aug 2026), New Product Liability Directive burden-of-proof reversal (Dec 2026), and mandatory Machinery Regulation (Jan 2027) demand transcode-resilient forensic proof without raw-image retention.',
         },
         {
           region: 'U.S. Connected Vehicles & BIPA',
@@ -79,28 +79,28 @@ export const resourcesPack = {
   },
 
   zh: {
-    navLabel: '白皮书与验证包',
-    eyebrow: '06 / 2027 技术白皮书与动态多法域开源体检包',
-    title: '完整白皮书下载与一键切换多法域合规体检 CLI',
+    navLabel: '开源体检与白皮书',
+    eyebrow: '02 / 开源本地验真工具与 2027 技术白皮书',
+    title: '5 分钟本地自测开源 CLI，下载完整 2027 白皮书',
     subtitle:
-      '下载面向中国《人工智能法（草案）》与欧美监管周期的中英双语白皮书，或运行 Apache-2.0 开源命令行工具，一行参数切换中/欧/美法域自测（100% 本地执行、零真实人脸）。',
+      '无需先填表找销售——工程师直接在本地运行 Apache-2.0 开源命令行工具，一行参数切换中国《人工智能法（草案）》、欧盟 AI Act / 新 PLD / 机械法规与美国 BIPA 自测，或下载完整技术白皮书。',
     wp: {
       badge: '技术白皮书 · 2027 版（V1.0）',
-      title: 'JAHE Protocol：面向物理 AI 的全生命周期零原图可信与合规底座',
-      desc: '将中国《人工智能法（草案）》、生成合成内容标识、数据资产入表及欧美监管条款逐一映射至普通 CPU 可复算的数学证据，供企业管理层、法务、律所、会计师与芯片架构师审阅。',
+      title: 'Tesseal（契鉴）：面向物理 AI 的全生命周期零原图可信与取证合规底座',
+      desc: '将中国《人工智能法（草案）》、欧盟新《产品责任指令 (PLD)》与《机械法规》、EU AI Act 及数据资产入表要求逐一映射至普通 CPU 可复算的数学证据。',
       inflectionsTitle: '直击中、欧、美三大刚性合规拐点',
       inflections: [
         {
           region: '中国：《人工智能法（草案）》· 内容标识 · 数据资产入表',
           points: [
-            '面向《人工智能法（草案）》就绪：覆盖全生命周期安全风险防治、“关键人工智能”高敏场景（具身/智驾）自证，及防反演/防篡改的 AI 自身安全保障；',
+            '面向《人工智能法（草案）》(2026-12) 就绪：覆盖全生命周期安全风险防治、“关键人工智能”高敏场景（具身/智驾）自证，及防反演/防篡改的 AI 自身安全保障；',
             '破解“生成合成内容标识”抗转码难题：针对视频二次压缩导致 C2PA 失效的痛点，以 P2/P3/P6 实现 98%–100% 抗转码可信存证与换脸零知识证明；',
             '合规解锁数据要素价值：符合个保法（PIPL）与汽车/多模态数据安全要求，支撑企业合规开展数据资产入表与跨境业务。',
           ],
         },
         {
-          region: '欧盟 AI Act 与 GDPR',
-          detail: 'AI Act 第 50 条已强制执法，2027–2028 高风险 AI 大限明确拒绝纸面自证与原图留存，要求抗转码机读标识与可对抗验证的第三方工程证据。',
+          region: '欧盟 AI Act · 新 PLD (2024/2853) · 机械法规 (2023/1230)',
+          detail: 'AI Act 第 50 条已强制执法，2026.12 生效的欧盟新《产品责任指令 (PLD)》引入举证责任倒置（无法自证即推定缺陷），2027.01《机械法规》强制落地，全面要求抗转码司法级取证证据。',
         },
         {
           region: '美国网联车规则与 BIPA',
@@ -158,17 +158,17 @@ export const resourcesPack = {
   },
 
   fr: {
-    navLabel: 'Livre blanc & Audit',
-    eyebrow: '06 / Livre Blanc 2027 & Kit CLI Open-Source',
+    navLabel: 'CLI & Livre blanc',
+    eyebrow: '02 / Kit CLI Open-Source & Livre Blanc 2027',
     title: 'Livre blanc 2027 et outil CLI dynamique multi-juridictions',
-    subtitle: 'Téléchargez le livre blanc complet ou basculez entre les profils UE, États-Unis et Loi IA Chine en une commande Apache-2.0 locale.',
+    subtitle: 'Téléchargez le livre blanc complet ou basculez entre les profils UE (AI Act / PLD / Machines), États-Unis et Loi IA Chine en une commande Apache-2.0 locale.',
     wp: {
       badge: 'LIVRE BLANC · ÉDITION 2027 (V1.0)',
-      title: 'Infrastructure de confiance et conformité cycle complet pour l’IA physique',
-      desc: 'Cartographie les échéances 2026–2028 (UE, États-Unis, Chine) vers des preuves mathématiques vérifiables sur CPU standard.',
+      title: 'Tesseal : Infrastructure de confiance et preuves forensiques pour l’IA physique',
+      desc: 'Cartographie les échéances 2026–2028 (UE AI Act, Directive PLD 2024/2853, Règlement Machines 2023/1230, États-Unis, Chine) vers des preuves mathématiques vérifiables sur CPU standard.',
       inflectionsTitle: 'Trois échéances réglementaires clés',
       inflections: [
-        { region: 'EU AI Act & RGPD', detail: 'L’article 50 et les délais IA à haut risque (2027–2028) exigent une provenance résistante au transcodage sans conservation d’originaux.' },
+        { region: 'EU AI Act · Directive PLD (2024/2853) · Règlement Machines (2023/1230)', detail: 'L’article 50, le renversement de la charge de la preuve (PLD, déc. 2026) et le Règlement Machines (janv. 2027) exigent une provenance résistante au transcodage sans conservation d’originaux.' },
         { region: 'Règles US Véhicules Connectés & BIPA', detail: 'Exige des preuves irréversibles d’anonymisation dès le capteur et le flux vidéo.' },
         {
           region: 'Chine : Loi IA (Projet, déc. 2026) · Marquage · Actifs de données',
@@ -206,17 +206,17 @@ export const resourcesPack = {
   },
 
   es: {
-    navLabel: 'Libro blanco y Auditoría',
-    eyebrow: '06 / Libro Blanco 2027 y CLI Open-Source',
+    navLabel: 'CLI y Libro blanco',
+    eyebrow: '02 / CLI Open-Source y Libro Blanco 2027',
     title: 'Libro blanco 2027 y herramienta CLI multijurisdicción',
-    subtitle: 'Descargue el libro blanco regulatorio o cambie entre perfiles de UE, EE. UU. y Ley IA China en una sola línea Apache-2.0 local.',
+    subtitle: 'Descargue el libro blanco regulatorio o cambie entre perfiles de UE (AI Act / PLD / Máquinas), EE. UU. y Ley IA China en una sola línea Apache-2.0 local.',
     wp: {
       badge: 'LIBRO BLANCO · EDICIÓN 2027 (V1.0)',
-      title: 'Infraestructura integral de confianza y cumplimiento para IA física',
-      desc: 'Vincula los plazos regulatorios 2026–2028 de la UE, EE. UU. y China con evidencia matemática verificable en CPU estándar.',
+      title: 'Tesseal: Infraestructura forense y cumplimiento integral para IA física',
+      desc: 'Vincula los plazos 2026–2028 (EU AI Act, PLD 2024/2853, Reglamento de Máquinas 2023/1230, EE. UU. y China) con evidencia matemática verificable en CPU estándar.',
       inflectionsTitle: 'Tres hitos regulatorios clave',
       inflections: [
-        { region: 'EU AI Act y RGPD', detail: 'El Art. 50 y los plazos de alto riesgo (2027–2028) exigen procedencia resistente a la transcodificación sin retener originales.' },
+        { region: 'EU AI Act · Directiva PLD (2024/2853) · Reg. Máquinas (2023/1230)', detail: 'El Art. 50, la inversión de la carga probatoria de la nueva PLD (dic. 2026) y el Reglamento de Máquinas (ene. 2027) exigen pruebas resistentes a la transcodificación sin retener originales.' },
         { region: 'Normas US Vehículos y BIPA', detail: 'Exige pruebas irreversibles de anonimización en sensor y códec.' },
         {
           region: 'China: Ley IA (Borrador, dic. 2026) · Etiquetado · Activos de Datos',
@@ -254,17 +254,17 @@ export const resourcesPack = {
   },
 
   ru: {
-    navLabel: 'Белая книга и Аудит',
-    eyebrow: '06 / Белая книга 2027 и Open-Source CLI',
+    navLabel: 'CLI и Белая книга',
+    eyebrow: '02 / Open-Source CLI и Белая книга 2027',
     title: 'Техническая белая книга 2027 и динамический CLI-аудит',
-    subtitle: 'Скачайте белую книгу или переключайтесь между профилями ЕС, США и Закона об ИИ Китая одной локальной командой Apache-2.0.',
+    subtitle: 'Скачайте белую книгу или переключайтесь между профилями ЕС (AI Act / PLD / Machinery Reg), США и Закона об ИИ Китая одной локальной командой Apache-2.0.',
     wp: {
       badge: 'БЕЛАЯ КНИГА · ВЫПУСК 2027 (V1.0)',
-      title: 'Инфраструктура доверия и комплаенса полного цикла для физического ИИ',
-      desc: 'Связывает регуляторные сроки 2026–2028 в ЕС, США и Китае с математическими доказательствами, проверяемыми на обычных CPU.',
+      title: 'Tesseal: Инфраструктура доверия и криптоэкспертизы для физического ИИ',
+      desc: 'Связывает сроки 2026–2028 (EU AI Act, EU PLD 2024/2853, Machinery Reg 2023/1230, США и Китай) с математическими доказательствами, проверяемыми на обычных CPU.',
       inflectionsTitle: 'Три ключевых регуляторных рубежа',
       inflections: [
-        { region: 'EU AI Act и GDPR', detail: 'Статья 50 и сроки высокого риска (2027–2028) требуют устойчивой к перекодированию верификации без хранения оригиналов.' },
+        { region: 'EU AI Act · EU PLD (2024/2853) · Machinery Reg (2023/1230)', detail: 'Статья 50, новая директива PLD (дек. 2026, презумпция дефекта без доказательств) и Регламент по машинам (янв. 2027) требуют устойчивой к перекодированию верификации без оригиналов.' },
         { region: 'Правила США для транспорта и BIPA', detail: 'Требуют необратимого доказательства обезличивания на уровне сенсора и видеопотока.' },
         {
           region: 'Китай: Закон об ИИ (проект, дек. 2026) · Маркировка · Дата-активы',
@@ -302,17 +302,17 @@ export const resourcesPack = {
   },
 
   ar: {
-    navLabel: 'الورقة البيضاء والتدقيق',
-    eyebrow: '06 / الورقة البيضاء 2027 وحزمة CLI المفتوحة',
+    navLabel: 'أداة CLI والورقة البيضاء',
+    eyebrow: '02 / حزمة CLI المفتوحة والورقة البيضاء 2027',
     title: 'الورقة البيضاء 2027 وأداة التحقق الديناميكية متعددة الولايات',
-    subtitle: 'حمّل الورقة البيضاء أو بدّل بين ملفات امتثال أوروبا وأمريكا وقانون الذكاء الاصطناعي الصيني بأمر محلي واحد.',
+    subtitle: 'حمّل الورقة البيضاء أو بدّل بين ملفات امتثال أوروبا (AI Act / PLD / لائحة الآلات) وأمريكا وقانون الذكاء الصيني بأمر محلي واحد.',
     wp: {
       badge: 'الورقة البيضاء · إصدار 2027 (V1.0)',
-      title: 'البنية التحتية الكاملة للثقة والامتثال للذكاء الاصطناعي الفيزيائي',
-      desc: 'تربط المواعيد التنظيمية 2026–2028 في الاتحاد الأوروبي والولايات المتحدة والصين بأدلة رياضية قابلة للتحقق على المعالجات القياسية.',
+      title: 'Tesseal: البنية التحتية للثقة والأدلة الجنائية للذكاء الفيزيائي',
+      desc: 'تربط المواعيد التنظيمية 2026–2028 (EU AI Act وتوجيه PLD 2024/2853 ولائحة الآلات 2023/1230 والولايات المتحدة والصين) بأدلة رياضية على المعالجات القياسية.',
       inflectionsTitle: 'ثلاثة مواعيد تنظيمية حاسمة',
       inflections: [
-        { region: 'قانون الذكاء الاصطناعي الأوروبي و GDPR', detail: 'تفرض المادة 50 ومواعيد الذكاء الاصطناعي عالي المخاطر إثباتات تصمد بعد إعادة الترميز دون الاحتفاظ بالأصول.' },
+        { region: 'EU AI Act · توجيه PLD (2024/2853) · لائحة الآلات (2023/1230)', detail: 'تفرض المادة 50 وعكس عبء الإثبات في توجيه المسؤولية عن المنتجات PLD (ديسمبر 2026) ولائحة الآلات (يناير 2027) إثباتات تصمد بعد إعادة الترميز دون الاحتفاظ بالأصول.' },
         { region: 'قواعد المركبات الأمريكية و BIPA', detail: 'تتطلب إثباتات لا رجعة فيها لإخفاء الهوية على مستوى المستشعر وتدفق الفيديو.' },
         {
           region: 'الصين: قانون الذكاء الاصطناعي (مسودة ديسمبر 2026) · وسم المحتوى · الأصول',

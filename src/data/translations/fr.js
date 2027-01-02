@@ -2,20 +2,20 @@ import { en } from './en';
 
 export const fr = {
   ...en,
-  metaTitle: 'JAHE Protocol — Infrastructure de Confiance et Conformité pour l’IA Physique',
-  brandDisplay: 'JAHE Protocol',
-  brandSub: 'Conformité IA Physique',
+  metaTitle: 'Tesseal — Couche de Confiance et Preuves Forensiques pour l’IA Physique',
+  brandDisplay: 'Tesseal',
+  brandSub: 'Confiance Forensique IA',
   location: 'Multi-juridictions · UE / US / APAC',
   nav: [
     { label: 'Valeur', href: '#manifesto' },
     { label: 'Comparatif', href: '#simulator' },
-    { label: 'Défense', href: '#architecture' },
     { label: 'Résultats', href: '#benchmarks' },
-    { label: 'Brevets', href: '#patents' },
+    { label: 'Défense', href: '#architecture' },
     { label: 'Secteurs', href: '#solutions' },
+    { label: 'Brevets', href: '#patents' },
   ],
   patentsBadge: 'BREVETS',
-  bookDemo: 'Demander une démo',
+  bookDemo: 'Audit 15 min',
 
   hero: {
     eyebrow: 'INFRASTRUCTURE DE CONFORMITÉ VISUELLE NOUVELLE GÉNÉRATION',
@@ -48,13 +48,13 @@ export const fr = {
 
   simulator: {
     ...en.simulator,
-    eyebrow: '02 / Comparatif Risques & Valeur',
+    eyebrow: '03 / Comparatif Risques & Valeur',
     title: 'Pourquoi l’anonymisation classique échoue sur le terrain',
     subtitle: 'Basculez entre trois scénarios clés et faites glisser le curseur central pour comparer les limites traditionnelles à la protection déterministe.',
     patentPrefix: 'En instance de brevet',
     dragHint: 'GLISSER POUR COMPARER',
     legacyTag: 'Limites classiques',
-    verifiedTag: 'JAHE Vérifié',
+    verifiedTag: 'Tesseal Vérifié',
     scenarios: [
       {
         id: 'compliance', code: 'CAS 01', name: 'Transcodage & Audit Transfrontalier', patents: 'P2 · P3 · P6',
@@ -111,7 +111,7 @@ export const fr = {
 
   architecture: {
     ...en.architecture,
-    eyebrow: '03 / Trois Lignes de Défense',
+    eyebrow: '05 / Trois Lignes de Défense',
     headlineLine1: 'De la capture embarquée à l’audit mondial.',
     headlineLine2: 'Trois lignes de défense coordonnées.',
     coreCapPrefix: 'Architecture en instance de brevet (Patent Pending)',
@@ -127,7 +127,7 @@ export const fr = {
 
   patents: {
     ...en.patents,
-    eyebrow: '05 / Portefeuille de Propriété Intellectuelle',
+    eyebrow: '07 / Portefeuille de Propriété Intellectuelle',
     title: 'Portefeuille de brevets fondamentaux',
     subtitle: 'Une propriété intellectuelle systématique formant un rempart complet. Cliquez sur une ligne pour consulter les spécifications techniques.',
     filters: [
@@ -145,7 +145,7 @@ export const fr = {
 
   solutions: {
     ...en.solutions,
-    eyebrow: '07 / Déploiement Industriel',
+    eyebrow: '06 / Déploiement Industriel',
     title: 'Intégration rapide selon votre secteur',
     subtitle: 'SDK logiciels, passerelles d’audit indépendantes, blocs IP codec ou licences de brevets.',
     patentComboPrefix: 'En instance de brevet',
@@ -153,12 +153,13 @@ export const fr = {
   },
 
   contact: {
-    eyebrow: '08 / Standards, Évaluation & Échanges',
-    titleLine1: 'Planifiez un échange',
-    titleLine2: 'sur votre conformité et vos coûts',
-    subtitle: 'Qu’il s’agisse de l’EU AI Act, des règles américaines, du projet de Loi IA chinois ou d’économiser 94,3 % de bande passante sur CPU/SoC standard, démarrez avec un module SDK ou Docker léger en quelques jours.',
+    eyebrow: '08 / Audit Gratuit 15 Min & PoC',
+    titleLine1: 'Réservez un audit',
+    titleLine2: 'gratuit de 15 minutes',
+    subtitle: 'EU AI Act, nouvelle Directive PLD (2024/2853), Règlement Machines (2023/1230), projet de Loi IA chinois ou BIPA — démarrez par un module sidecar Docker ou SDK sans toucher vos modèles.',
     channelModeLabel: 'Canal',
-    channelModeValue: 'Formulaire direct (réponse sous 1 jour ouvré)',
+    channelModeValue: 'Formulaire direct (réponse sous 24 h)',
+    emailLabel: 'E-mail direct fondateur',
     locationLabel: 'Couverture juridique',
     copyTitle: 'Copier l’adresse',
     fields: {
@@ -169,12 +170,12 @@ export const fr = {
       message: 'Contexte du projet (Optionnel)', messagePh: 'Décrivez brièvement votre besoin en conformité visuelle...',
     },
     inquiryTypes: [
-      'Essai léger par module (SDK / Docker)',
-      'Briefing architecture technique & conformité',
-      'Licence de brevets et propriété intellectuelle',
-      'Intégration sur mesure & partenariat',
+      'Audit gratuit de 15 min (sans transfert d’images brutes)',
+      'PoC standard de 2–4 semaines sous NDA (Docker / SDK)',
+      'Licence de brevets et co-conception SoC',
+      'Architecture Phase 2 et sur-mesure',
     ],
-    submit: 'Envoyer la demande',
+    submit: 'Réserver un audit 15 min',
     submitting: 'Envoi en cours...',
     success: {
       tag: 'CONFIRMÉ',
@@ -196,7 +197,7 @@ export const fr = {
 
   footer: {
     tagline: 'Des données multimodales (RGB, profondeur 3D, IMU et flux VLA) conformes, vérifiables et sans fuite pour l’IA incarnée et les flottes autonomes.',
-    bottomRight: 'JAHE PROTOCOL · PORTEFEUILLE DE BREVETS EN INSTANCE',
-    copyright: '© 2026 JAHE PROTOCOL. TOUS DROITS RÉSERVÉS.',
+    bottomRight: 'TESSEAL · PORTEFEUILLE DE BREVETS EN INSTANCE',
+    copyright: '© 2027 TESSEAL. TOUS DROITS RÉSERVÉS.',
   },
 };

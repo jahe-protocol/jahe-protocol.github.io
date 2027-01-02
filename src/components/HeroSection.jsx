@@ -80,14 +80,14 @@ export default function HeroSection() {
 
           <div className="mt-9 flex flex-wrap items-center gap-3.5">
             <a
-              href="#stages"
+              href="#contact"
               className="group inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#0B0D12] hover:bg-[#1D4ED8] text-white text-[13.5px] font-medium tracking-wide shadow-[0_14px_30px_-12px_rgba(11,13,18,0.55)] hover:shadow-[0_16px_34px_-12px_rgba(29,78,216,0.6)] transition-all duration-200"
             >
               {t.hero.ctaPrimary}
               <ArrowUpRight className="w-4 h-4 stroke-[2] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </a>
             <a
-              href="#contact"
+              href="#resources"
               className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white/85 backdrop-blur-md hover:bg-white text-[#0B0D12] text-[13.5px] font-medium tracking-wide border border-black/[0.1] shadow-[0_4px_14px_-6px_rgba(11,13,18,0.12)] hover:border-black/[0.2] transition-all duration-200"
             >
               {t.hero.ctaSecondary}

@@ -2,20 +2,20 @@ import { en } from './en';
 
 export const es = {
   ...en,
-  metaTitle: 'JAHE Protocol — Capa Verificable de Confianza y Cumplimiento para IA Física',
-  brandDisplay: 'JAHE Protocol',
-  brandSub: 'Cumplimiento IA Física',
+  metaTitle: 'Tesseal — Capa Verificable de Privacidad y Forense para IA Física',
+  brandDisplay: 'Tesseal',
+  brandSub: 'Confianza Forense IA',
   location: 'Multijurisdicción · UE / EE. UU. / APAC',
   nav: [
     { label: 'Valor', href: '#manifesto' },
     { label: 'Comparativa', href: '#simulator' },
-    { label: 'Defensa', href: '#architecture' },
     { label: 'Resultados', href: '#benchmarks' },
-    { label: 'Patentes', href: '#patents' },
+    { label: 'Defensa', href: '#architecture' },
     { label: 'Sectores', href: '#solutions' },
+    { label: 'Patentes', href: '#patents' },
   ],
   patentsBadge: 'PATENTES',
-  bookDemo: 'Solicitar demo',
+  bookDemo: 'Auditoría 15 min',
 
   hero: {
     eyebrow: 'INFRAESTRUCTURA DE CUMPLIMIENTO VISUAL DE NUEVA GENERACIÓN',
@@ -48,13 +48,13 @@ export const es = {
 
   simulator: {
     ...en.simulator,
-    eyebrow: '02 / Comparativa de Riesgo y Valor',
+    eyebrow: '03 / Comparativa de Riesgo y Valor',
     title: 'Por qué el ocultamiento tradicional falla en operación real',
     subtitle: 'Alterne entre tres escenarios clave y deslice el divisor central para comparar las soluciones tradicionales frente a la protección determinista.',
     patentPrefix: 'Patente en trámite',
     dragHint: 'DESLIZAR PARA COMPARAR',
     legacyTag: 'Riesgos tradicionales',
-    verifiedTag: 'JAHE Verificado',
+    verifiedTag: 'Tesseal Verificado',
     scenarios: [
       {
         id: 'compliance', code: 'CASO 01', name: 'Transcodificación y Auditoría Global', patents: 'P2 · P3 · P6',
@@ -111,7 +111,7 @@ export const es = {
 
   architecture: {
     ...en.architecture,
-    eyebrow: '03 / Tres Líneas de Defensa',
+    eyebrow: '05 / Tres Líneas de Defensa',
     headlineLine1: 'De la captura en el vehículo a la entrega global.',
     headlineLine2: 'Tres líneas de defensa integradas.',
     coreCapPrefix: 'Arquitectura en trámite de patente (Patent Pending)',
@@ -127,7 +127,7 @@ export const es = {
 
   patents: {
     ...en.patents,
-    eyebrow: '05 / Cartera de Propiedad Intelectual',
+    eyebrow: '07 / Cartera de Propiedad Intelectual',
     title: 'Cartera de patentes fundamentales',
     subtitle: 'Propiedad intelectual integral diseñada como foso técnico de cumplimiento. Haga clic en cualquier fila para ver especificaciones técnicas.',
     filters: [
@@ -145,7 +145,7 @@ export const es = {
 
   solutions: {
     ...en.solutions,
-    eyebrow: '07 / Despliegue Industrial',
+    eyebrow: '06 / Despliegue Industrial',
     title: 'Cómo se integra en su industria',
     subtitle: 'SDKs de software, pasarelas de auditoría, núcleos IP de códec o licenciamiento de patentes.',
     patentComboPrefix: 'Patente en trámite',
@@ -153,12 +153,13 @@ export const es = {
   },
 
   contact: {
-    eyebrow: '08 / Estándares, Evaluación y Reuniones',
-    titleLine1: 'Solicite una reunión',
-    titleLine2: 'sobre cumplimiento y ahorro',
-    subtitle: 'Ya sea para cumplir el EU AI Act, normativas de EE. UU., el borrador de la Ley IA china o ahorrar un 94,3 % de ancho de banda en CPU/SoC estándar, empiece con un módulo SDK o Docker ligero en días.',
+    eyebrow: '08 / Auditoría Gratuita 15 Min y PoC',
+    titleLine1: 'Reserve una auditoría',
+    titleLine2: 'gratuita de 15 minutos',
+    subtitle: 'EU AI Act, nueva Directiva PLD (2024/2853), Reglamento de Máquinas (2023/1230), Ley IA China o BIPA — empiece con un módulo sidecar Docker o SDK sin tocar sus modelos.',
     channelModeLabel: 'Canal',
-    channelModeValue: 'Formulario directo (respuesta en 1 día hábil)',
+    channelModeValue: 'Formulario directo (respuesta en 24 h)',
+    emailLabel: 'Correo directo del fundador',
     locationLabel: 'Alcance regulatorio',
     copyTitle: 'Copiar correo',
     fields: {
@@ -169,12 +170,12 @@ export const es = {
       message: 'Contexto del proyecto (Opcional)', messagePh: 'Describa brevemente su escenario de datos visuales...',
     },
     inquiryTypes: [
-      'Prueba ligera por módulo (SDK / Docker)',
-      'Sesión técnica de arquitectura y cumplimiento',
-      'Licenciamiento de patentes y propiedad intelectual',
-      'Integración a medida y alianza',
+      'Auditoría gratuita de 15 min (sin subir datos brutos)',
+      'PoC estándar de 2–4 semanas bajo NDA (Docker / SDK)',
+      'Licenciamiento de patentes y codiseño SoC',
+      'Arquitectura Fase 2 e integración a medida',
     ],
-    submit: 'Solicitar demostración',
+    submit: 'Reservar auditoría de 15 min',
     submitting: 'Enviando solicitud...',
     success: {
       tag: 'CONFIRMADO',
@@ -196,7 +197,7 @@ export const es = {
 
   footer: {
     tagline: 'Datos multimodales (RGB, profundidad 3D, IMU y rasgos VLA) conformes, verificables y sin fugas para IA encarnada y flotas autónomas.',
-    bottomRight: 'JAHE PROTOCOL · CARTERA DE PATENTES EN TRÁMITE',
-    copyright: '© 2026 JAHE PROTOCOL. TODOS LOS DERECHOS RESERVADOS.',
+    bottomRight: 'TESSEAL · CARTERA DE PATENTES EN TRÁMITE',
+    copyright: '© 2027 TESSEAL. TODOS LOS DERECHOS RESERVADOS.',
   },
 };

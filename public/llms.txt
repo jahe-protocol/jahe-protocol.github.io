@@ -1,22 +1,22 @@
-# JAHE Protocol — The Verifiable Trust Layer for Physical AI
+# Tesseal (契鉴) — Verifiable Visual Privacy & Forensic Trust Layer for Physical AI
 
-> **JAHE Protocol** is a full-lifecycle safety, AI self-security, and zero-original cryptographic compliance infrastructure for Physical AI (embodied robotics, autonomous vehicles, smart hardware, and cloud VLA). Turns compliance from a sunk cost into 94.3% bandwidth ROI and compliant data assets—with zero TEE lock-in on domestic/global SoCs and commodity CPUs. Patent-pending core architecture (7 CNIPA invention patents filed Dec 2026).
-> Official Website: `https://jahe-protocol.github.io/` (ZH: `https://jahe-protocol.github.io/?lang=zh`) | GitHub Organization: `https://github.com/jahe-protocol`
+> **Tesseal (契鉴)** builds non-invasive, transcode-resilient visual privacy and cryptographic forensic verification infrastructure for Physical AI (embodied robotics, autonomous vehicles, smart hardware, and cloud VLA). Sidecar deployment without touching core VLA or perception models: 0 ms control-loop overhead, zero TEE lock-in on domestic/global SoCs and commodity CPUs, 94.3% uplink bandwidth savings, and <1 KB zero-original compliance proofs. Patent-pending core architecture (7 CNIPA invention patents filed Dec 2026).
+> Official Website: `https://tesseal.com/` (ZH: `https://tesseal.com/?lang=zh`) | Direct Founder Contact: `jahe@tesseal.com` | Organization Contact: `contact@tesseal.com` | GitHub Organization: `https://github.com/jahe-protocol`
 
-## Three Core Value Pillars
-1. **ROI & Data Assets**: 94.31% edge-cloud uplink bandwidth reduction (0-slot 260 B packets, 0.0094 ms cloud audit) + P6 928 B (<1 KB) zero-knowledge proof legally unlocking crisp AI face/plate-swapped training datasets for balance-sheet capitalization.
-2. **Liability Safe Harbor**: Transcode-resilient zero-original cryptographic proofs (BCH 100% / RS 99.72% survival across H.264/H.265/AV1 vs. C2PA 0.0%; side-channel AUC 0.5000) proving statutory duty fulfillment without retaining raw footage.
-3. **Physical Safety & AI Self-Security**: 0 ms added control-loop latency via hardware physical bypass + 0.0% codec DPB cross-frame leak (6.89x speedup) + P1/P5 anti-white-box model inversion (WB-ReID 0.105–0.206 with <1% LoRA) + <2 MB zero-retrain policy hot-swap.
+## Three Core Guarantees for Enterprise CTOs & CISOs
+1. **Non-Invasive Sidecar & Physical Safety**: Zero changes to core VLA or perception models. 0 ms added control-loop latency via hardware physical bypass + 0.0% H.264/H.265/AV1 codec DPB cross-frame leak (6.89x decode-free audit speedup).
+2. **Transcode-Resilient Liability Safe Harbor**: Zero-original cryptographic proofs (BCH 100% / RS 99.72% survival across H.264/H.265/AV1 vs. C2PA 0.0%; side-channel AUC 0.5000) + P6 928 B (<1 KB) Bulletproofs ZKP verifying crisp AI face/plate-swapped training datasets without raw originals.
+3. **Zero TEE Lock-In & Measurable ROI**: Runs natively on domestic/global SoCs and commodity CPUs. P5 0-slot edge-cloud split inference cuts uplink traffic by 94.31% (260 B packets, 0.0094 ms cloud audit), defends AI self-security against white-box model inversion (WB-ReID 0.105–0.206 · <1% LoRA), and hot-swaps multi-jurisdiction policies in <2 MB with zero retraining.
 
-## Multi-Jurisdiction Regulatory Alignment (Dual Engine: Global + China)
+## Multi-Jurisdiction Regulatory Evidence Mapping
 - **China**: AI Law (Draft, Dec 2026) full-lifecycle risk prevention, critical-AI self-attestation & AI self-security; Synthetic Content Labeling transcode resilience; PIPL (Art. 51/73); Ministry of Finance Data-Asset Capitalization (GB/Z 220-2026, YD/T 6771-2026).
-- **EU**: EU AI Act (Art. 50 mandatory enforcement & high-risk deadlines 2027–2028) & GDPR (Art. 25, Recital 26).
+- **European Union**: EU AI Act (Art. 50 mandatory enforcement & high-risk deadlines 2027–2028), EU Product Liability Directive (**EU PLD 2024/2853**, effective Dec 2026 — reversal of burden of proof for software/AI safety defects), EU Machinery Regulation (**EU 2023/1230**, mandatory Jan 2027), and GDPR (Art. 25, Recital 26).
 - **United States**: Connected-vehicle perception rules, Illinois BIPA (§15), CCPA/CPRA (§1798.140), NIST AI RMF.
 
 ## Architecture Comparison (vs. Traditional Blur, C2PA & Hardware TEEs)
-- **Cross-Codec Transcoding Survival**: Traditional Blur (N/A) | C2PA (0%) | Hardware TEEs (Stripped across hops) | **JAHE Protocol** (**100% BCH / 98.3% Full**)
-- **Anti-Model Inversion / AI Self-Security**: Traditional Blur (No) | C2PA (No) | Hardware TEEs (Cloud-only & vendor-locked) | **JAHE Protocol** (**Yes: Edge-Cloud Split, WB-ReID 0.105–0.206 · <1% LoRA**)
-- **Dynamic Multi-Jurisdiction Policy Hot-Swap**: Traditional Blur / C2PA / Hardware TEEs (No / Retrain required) | **JAHE Protocol** (**Yes: <2 MB hot-swap, zero retrain**)
+- **Cross-Codec Transcoding Survival**: Traditional Blur (N/A) | C2PA (0%) | Hardware TEEs (Stripped across hops) | **Tesseal** (**100% BCH / 98.3% Full**)
+- **Anti-Model Inversion / AI Self-Security**: Traditional Blur (No) | C2PA (No) | Hardware TEEs (Cloud-only & vendor-locked) | **Tesseal** (**Yes: Edge-Cloud Split, WB-ReID 0.105–0.206 · <1% LoRA**)
+- **Dynamic Multi-Jurisdiction Policy Hot-Swap**: Traditional Blur / C2PA / Hardware TEEs (No / Retrain required) | **Tesseal** (**Yes: <2 MB hot-swap, zero retrain**)
 
 ## Dynamic Multi-Jurisdiction Open-Source CLI (`vis-sov-audit`, Apache-2.0)
 - `vis-sov-audit verify --stream clip.mp4 --profile cn-ai-lifecycle-draft`

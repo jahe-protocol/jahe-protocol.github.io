@@ -2,20 +2,20 @@ import { en } from './en';
 
 export const ar = {
   ...en,
-  metaTitle: 'JAHE Protocol — البنية الموثوقة القابلة للتحقق والامتثال للذكاء الفيزيائي',
-  brandDisplay: 'JAHE Protocol',
-  brandSub: 'امتثال الذكاء الفيزيائي',
+  metaTitle: 'Tesseal — طبقة الخصوصية البصرية والأدلة الجنائية للذكاء الفيزيائي',
+  brandDisplay: 'Tesseal',
+  brandSub: 'الثقة الجنائية للذكاء الفيزيائي',
   location: 'متعدد الولايات القضائية · أوروبا / أمريكا / آسيا',
   nav: [
     { label: 'القيمة', href: '#manifesto' },
     { label: 'المقارنة', href: '#simulator' },
-    { label: 'خطوط الدفاع', href: '#architecture' },
     { label: 'النتائج', href: '#benchmarks' },
-    { label: 'براءات الاختراع', href: '#patents' },
+    { label: 'خطوط الدفاع', href: '#architecture' },
     { label: 'القطاعات', href: '#solutions' },
+    { label: 'براءات الاختراع', href: '#patents' },
   ],
   patentsBadge: 'براءات',
-  bookDemo: 'احجز عرضاً',
+  bookDemo: 'فحص 15 دقيقة',
 
   hero: {
     eyebrow: 'البنية التحتية للامتثال وحماية البيانات المرئية للجيل القادم',
@@ -48,13 +48,13 @@ export const ar = {
 
   simulator: {
     ...en.simulator,
-    eyebrow: '02 / مقارنة المخاطر والقيمة',
+    eyebrow: '03 / مقارنة المخاطر والقيمة',
     title: 'لماذا تفشل أساليب الإخفاء التقليدية في الواقع؟',
     subtitle: 'تنقّل بين ثلاثة سيناريوهات عملية واسحب الفاصل لمقارنة مخاطر الحلول التقليدية بحمايتنا الحتمية.',
     patentPrefix: 'قيد براءة الاختراع',
     dragHint: 'اسحب للمقارنة',
     legacyTag: 'مخاطر الحلول التقليدية',
-    verifiedTag: 'موثق عبر JAHE',
+    verifiedTag: 'موثق عبر Tesseal',
     scenarios: [
       {
         id: 'compliance', code: 'حالة 01', name: 'تحويل الفيديو والتدقيق عبر الحدود', patents: 'P2 · P3 · P6',
@@ -111,7 +111,7 @@ export const ar = {
 
   architecture: {
     ...en.architecture,
-    eyebrow: '03 / ثلاثة خطوط دفاع',
+    eyebrow: '05 / ثلاثة خطوط دفاع',
     headlineLine1: 'من الكاميرا إلى التسليم العالمي.',
     headlineLine2: 'ثلاثة خطوط دفاع متكاملة.',
     coreCapPrefix: 'بنية قيد براءة الاختراع (Patent Pending)',
@@ -127,7 +127,7 @@ export const ar = {
 
   patents: {
     ...en.patents,
-    eyebrow: '05 / محفظة الملكية الفكرية',
+    eyebrow: '07 / محفظة الملكية الفكرية',
     title: 'محفظة براءات الاختراع الأساسية',
     subtitle: 'ملكية فكرية متكاملة تشكل درعاً تقنياً للامتثال. انقر على أي صف لاستعراض التفاصيل التقنية والاختبارات المخبرية.',
     filters: [
@@ -145,7 +145,7 @@ export const ar = {
 
   solutions: {
     ...en.solutions,
-    eyebrow: '07 / التطبيق الصناعي',
+    eyebrow: '06 / التطبيق الصناعي',
     title: 'كيف يندمج في قطاعك بسرعة',
     subtitle: 'حزم برمجية SDK، بوابات تدقيق مستقلة، نوى IP للرقائق، أو ترخيص محفظة البراءات.',
     patentComboPrefix: 'قيد براءة الاختراع',
@@ -153,12 +153,13 @@ export const ar = {
   },
 
   contact: {
-    eyebrow: '08 / المعايير والتقييم والجلسات',
-    titleLine1: 'احجز جلسة تعريفية',
-    titleLine2: 'لتقييم الامتثال وخفض التكاليف',
-    subtitle: 'سواء كنت تستعد لقانون الذكاء الاصطناعي الأوروبي أو قواعد أمريكا أو مسودة قانون الذكاء الصيني أو خفض استهلاك النطاق الترددي بنسبة 94.3% على معالجات CPU/SoC، ابدأ بوحدة SDK أو Docker خفيفة خلال أيام.',
+    eyebrow: '08 / فحص مجاني لمدة 15 دقيقة و PoC',
+    titleLine1: 'احجز فحصاً مجانياً',
+    titleLine2: 'لمدة 15 دقيقة لتدفقاتك',
+    subtitle: 'EU AI Act وتوجيه PLD (2024/2853) ولائحة الآلات (2023/1230) ومسودة قانون الذكاء الصيني أو BIPA — ابدأ بوحدة Docker جانبية أو SDK للترميز دون تعديل نماذجك.',
     channelModeLabel: 'طريقة التواصل',
-    channelModeValue: 'نموذج مباشر آمن (الرد خلال يوم عمل)',
+    channelModeValue: 'نموذج مباشر آمن (الرد خلال 24 ساعة)',
+    emailLabel: 'البريد المباشر للمؤسس',
     locationLabel: 'النطاق التنظيمي',
     copyTitle: 'نسخ البريد',
     fields: {
@@ -169,12 +170,12 @@ export const ar = {
       message: 'نبذة عن المشروع (اختياري)', messagePh: 'صف باختصار سيناريو البيانات المرئية لديكم...',
     },
     inquiryTypes: [
-      'تجربة وحدة خفيفة (SDK / Docker)',
-      'جلسة تقييم البنية التقنية والامتثال',
-      'ترخيص براءات الاختراع والملكية الفكرية',
-      'تكامل مخصص وشراكة',
+      'فحص مجاني لمدة 15 دقيقة (بدون رفع أي بيانات خام)',
+      'إثبات مفهوم PoC لمدة 2–4 أسابيع تحت NDA (Docker / SDK)',
+      'ترخيص براءات الاختراع والتعاون على شرائح SoC',
+      'تكامل المرحلة الثانية والتخصيص الكامل',
     ],
-    submit: 'إرسال الطلب',
+    submit: 'احجز فحصاً مجانياً (15 دقيقة)',
     submitting: 'جارٍ الإرسال...',
     success: {
       tag: 'تم الاستلام',
@@ -196,7 +197,7 @@ export const ar = {
 
   footer: {
     tagline: 'بيانات متعددة الوسائط (RGB وعمق 3D و IMU وسمات VLA) ممتثلة وقابلة للتحقق دون تسرب للذكاء المجسّد والقيادة الذاتية.',
-    bottomRight: 'JAHE PROTOCOL · محفظة براءات اختراع قيد التسجيل',
-    copyright: '© 2026 JAHE PROTOCOL. جميع الحقوق محفوظة.',
+    bottomRight: 'TESSEAL · محفظة براءات اختراع قيد التسجيل',
+    copyright: '© 2027 TESSEAL. جميع الحقوق محفوظة.',
   },
 };

@@ -2,20 +2,20 @@ import { en } from './en';
 
 export const ru = {
   ...en,
-  metaTitle: 'JAHE Protocol — Проверяемый слой доверия и комплаенса для физического ИИ',
-  brandDisplay: 'JAHE Protocol',
-  brandSub: 'Комплаенс физического ИИ',
+  metaTitle: 'Tesseal — Проверяемый слой приватности и криптоэкспертизы для физического ИИ',
+  brandDisplay: 'Tesseal',
+  brandSub: 'Доверие физического ИИ',
   location: 'Мультиюрисдикция · ЕС / США / АТР',
   nav: [
     { label: 'Ценность', href: '#manifesto' },
     { label: 'Сравнение', href: '#simulator' },
-    { label: 'Защита', href: '#architecture' },
     { label: 'Результаты', href: '#benchmarks' },
-    { label: 'Патенты', href: '#patents' },
+    { label: 'Защита', href: '#architecture' },
     { label: 'Отрасли', href: '#solutions' },
+    { label: 'Патенты', href: '#patents' },
   ],
   patentsBadge: 'ПАТЕНТЫ',
-  bookDemo: 'Заказать демо',
+  bookDemo: 'Аудит 15 мин',
 
   hero: {
     eyebrow: 'ИНФРАСТРУКТУРА ЗАЩИТЫ И КОМПЛАЕНСА ВИДЕОДАННЫХ НОВОГО ПОКОЛЕНИЯ',
@@ -48,13 +48,13 @@ export const ru = {
 
   simulator: {
     ...en.simulator,
-    eyebrow: '02 / Сравнение рисков и выгоды',
+    eyebrow: '03 / Сравнение рисков и выгоды',
     title: 'Почему обычное размытие не работает в реальной эксплуатации',
     subtitle: 'Переключайте три бизнес-сценария и двигайте ползунок, чтобы сравнить риски традиционных подходов с нашей защитой.',
     patentPrefix: 'Заявки на патент',
     dragHint: 'ДВИГАЙТЕ ДЛЯ СРАВНЕНИЯ',
     legacyTag: 'Риски обычных систем',
-    verifiedTag: 'JAHE Проверено',
+    verifiedTag: 'Tesseal Проверено',
     scenarios: [
       {
         id: 'compliance', code: 'КЕЙС 01', name: 'Перекодирование и международный аудит', patents: 'P2 · P3 · P6',
@@ -111,7 +111,7 @@ export const ru = {
 
   architecture: {
     ...en.architecture,
-    eyebrow: '03 / Три линии защиты',
+    eyebrow: '05 / Три линии защиты',
     headlineLine1: 'От камеры устройства до глобального аудита.',
     headlineLine2: 'Три согласованные линии обороны.',
     coreCapPrefix: 'Патентуемая архитектура (Patent Pending)',
@@ -127,7 +127,7 @@ export const ru = {
 
   patents: {
     ...en.patents,
-    eyebrow: '05 / Патентный портфель',
+    eyebrow: '07 / Патентный портфель',
     title: 'Портфель базовых патентов',
     subtitle: 'Системная интеллектуальная собственность как технологический фундамент. Нажмите на любую строку для просмотра технических деталей.',
     filters: [
@@ -145,7 +145,7 @@ export const ru = {
 
   solutions: {
     ...en.solutions,
-    eyebrow: '07 / Отраслевые решения',
+    eyebrow: '06 / Отраслевые решения',
     title: 'Внедрение в вашей отрасли',
     subtitle: 'SDK, шлюзы аудита, IP-блоки для видеочипов и лицензирование патентного пула.',
     patentComboPrefix: 'Заявки на патент',
@@ -153,12 +153,13 @@ export const ru = {
   },
 
   contact: {
-    eyebrow: '08 / Стандарты, Оценка и Брифинги',
-    titleLine1: 'Запишитесь на брифинг',
-    titleLine2: 'по комплаенсу и снижению затрат',
-    subtitle: 'Соответствие EU AI Act, правилам США, проекту Закона об ИИ Китая и экономия 94,3 % трафика на обычных CPU/SoC — начните с лёгкого SDK или Docker-модуля за несколько дней.',
+    eyebrow: '08 / Бесплатный аудит 15 мин и PoC',
+    titleLine1: 'Запишитесь на бесплатный',
+    titleLine2: '15-минутный аудит потока',
+    subtitle: 'EU AI Act, директива EU PLD (2024/2853), Регламент по машинам (2023/1230), проект Закона об ИИ Китая и BIPA — начните с sidecar Docker или битового SDK без изменения моделей.',
     channelModeLabel: 'Канал связи',
-    channelModeValue: 'Прямая форма (ответ в течение 1 дня)',
+    channelModeValue: 'Прямая форма (ответ в течение 24 ч)',
+    emailLabel: 'Прямой e-mail основателя',
     locationLabel: 'Юрисдикции',
     copyTitle: 'Копировать e-mail',
     fields: {
@@ -169,12 +170,12 @@ export const ru = {
       message: 'Описание задачи (необязательно)', messagePh: 'Кратко опишите сценарий работы с видеоданными...',
     },
     inquiryTypes: [
-      'Лёгкий тест одного модуля (SDK / Docker)',
-      'Брифинг по технической архитектуре и комплаенсу',
-      'Лицензирование патентов и технологий',
-      'Кастомизация и партнёрство',
+      'Бесплатный 15-минутный аудит (без передачи оригиналов)',
+      'Стандартный PoC на 2–4 недели под NDA (Docker / SDK)',
+      'Лицензирование патентов и совместная работа с SoC',
+      'Архитектура Фазы 2 и кастомизация',
     ],
-    submit: 'Отправить запрос',
+    submit: 'Записаться на аудит 15 мин',
     submitting: 'Отправка...',
     success: {
       tag: 'ОТПРАВЛЕНО',
@@ -196,7 +197,7 @@ export const ru = {
 
   footer: {
     tagline: 'Законные, проверяемые и защищённые мультимодальные данные (RGB, 3D-глубина, IMU и VLA) для воплощённого ИИ и автономного транспорта.',
-    bottomRight: 'JAHE PROTOCOL · ПАТЕНТНЫЙ ПОРТФЕЛЬ (PATENT PENDING)',
-    copyright: '© 2026 JAHE PROTOCOL. ВСЕ ПРАВА ЗАЩИЩЕНЫ.',
+    bottomRight: 'TESSEAL · ПАТЕНТНЫЙ ПОРТФЕЛЬ (PATENT PENDING)',
+    copyright: '© 2027 TESSEAL. ВСЕ ПРАВА ЗАЩИЩЕНЫ.',
   },
 };

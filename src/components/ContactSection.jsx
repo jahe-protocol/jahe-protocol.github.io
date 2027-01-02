@@ -1,10 +1,10 @@
 import React, { useState, useEffect } from 'react';
-import { ArrowUpRight, Copy, Check, RotateCcw, Loader2, ShieldCheck } from 'lucide-react';
+import { ArrowUpRight, Copy, Check, RotateCcw, Loader2, ShieldCheck, UserCheck } from 'lucide-react';
 import { siteConfig } from '../data/siteConfig';
 import { useLanguage } from '../context/LanguageContext';
 
 export default function ContactSection() {
-  const { t, lang } = useLanguage();
+  const { t, lang, isRtl } = useLanguage();
   const chPack = t.contactChannels;
 
   const [formState, setFormState] = useState({
@@ -17,6 +17,7 @@ export default function ContactSection() {
   });
   const [status, setStatus] = useState('idle'); // idle | submitting | success | fallback
   const [copiedOrder, setCopiedOrder] = useState(false);
+  const [copiedEmail, setCopiedEmail] = useState(false);
 
   useEffect(() => {
     setFormState((prev) => ({
@@ -51,6 +52,17 @@ export default function ContactSection() {
     }
   };
 
+  const handleCopyEmail = async () => {
+    if (!siteConfig.officialDomainEmail) return;
+    try {
+      await navigator.clipboard.writeText(siteConfig.officialDomainEmail);
+      setCopiedEmail(true);
+      setTimeout(() => setCopiedEmail(false), 2000);
+    } catch {
+      // ignore
+    }
+  };
+
   const handleSubmit = async (e) => {
     e.preventDefault();
     setStatus('submitting');
@@ -61,7 +73,7 @@ export default function ContactSection() {
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
           access_key: siteConfig.web3formsAccessKey,
-          subject: `[JAHE Protocol] ${formState.type} — ${formState.org}`,
+          subject: `[Tesseal] ${formState.type} — ${formState.org}`,
           from_name: formState.name,
           language: lang.toUpperCase(),
           name: formState.name,
@@ -116,26 +128,112 @@ export default function ContactSection() {
               {t.contact.subtitle}
             </p>
 
-            <div className="mt-8 rounded-2xl bg-white/80 border border-black/[0.07] p-5 space-y-3.5 text-[13.5px]">
-              {siteConfig.officialDomainEmail && (
-                <div className="flex flex-wrap items-center justify-between gap-3 pb-3.5 border-b border-black/[0.06]">
-                  <span className="text-[#71717A]">{t.contact.emailLabel}</span>
-                  <a
-                    href={`mailto:${siteConfig.officialDomainEmail}`}
-                    className="font-mono text-[#0B0D12] hover:text-[#1D4ED8] transition-colors font-medium"
-                    dir="ltr"
+            {/* Three-Step Low-Risk Engagement Path Card */}
+            {chPack.engagementSteps && (
+              <div className="mt-7 rounded-2xl surface-card p-5 sm:p-6">
+                <div
+                  className={
+                    isRtl
+                      ? 'text-[12px] text-[#1D4ED8] font-semibold'
+                      : 'font-mono text-[10.5px] uppercase tracking-[0.16em] text-[#1D4ED8] font-semibold'
+                  }
+                >
+                  {chPack.engagementTitle}
+                </div>
+                <ol className="mt-4 space-y-3.5">
+                  {chPack.engagementSteps.map((item) => (
+                    <li key={item.step} className="flex items-start gap-3">
+                      <span className="shrink-0 w-6 h-6 rounded-lg bg-[#EFF6FF] border border-[#1D4ED8]/15 font-mono text-[11px] font-semibold text-[#1D4ED8] flex items-center justify-center mt-0.5">
+                        {item.step}
+                      </span>
+                      <div className="min-w-0">
+                        <div className="text-[13.5px] font-semibold text-[#0B0D12] leading-snug">
+                          {item.title}
+                        </div>
+                        <p className="mt-0.5 text-[12.5px] leading-[1.65] text-[#52525B]">
+                          {item.desc}
+                        </p>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            )}
+
+            {/* Direct Founder Engagement Trust Block + One-Click Copy Email */}
+            <div className="mt-4 rounded-2xl surface-card p-5 sm:p-6 space-y-4 text-[13.5px]">
+              <div className="flex items-start gap-3.5 pb-4 border-b border-black/[0.06]">
+                <span className="shrink-0 w-10 h-10 rounded-xl bg-[#0B0D12] text-white font-mono text-[13px] font-semibold flex items-center justify-center mt-0.5">
+                  <UserCheck className="w-4 h-4 text-[#93C5FD]" />
+                </span>
+                <div className="min-w-0">
+                  <div
+                    className={
+                      isRtl
+                        ? 'text-[12px] text-[#1D4ED8] font-semibold'
+                        : 'font-mono text-[10px] uppercase tracking-[0.15em] text-[#1D4ED8] font-semibold'
+                    }
                   >
-                    {siteConfig.officialDomainEmail}
-                  </a>
+                    {chPack.founderEyebrow}
+                  </div>
+                  <div className="mt-1 text-[14.5px] font-semibold text-[#0B0D12] leading-snug">
+                    <span>{chPack.founderName}</span>
+                    <span className="mx-1.5 text-black/25">·</span>
+                    <span className="font-medium text-[#3F3F46]">{chPack.founderRole}</span>
+                  </div>
+                  <p className="mt-1.5 text-[12px] leading-[1.65] text-[#52525B]">
+                    {chPack.founderMeta}
+                  </p>
+                </div>
+              </div>
+
+              {siteConfig.officialDomainEmail && (
+                <div className="flex flex-wrap items-center justify-between gap-2.5 pb-3.5 border-b border-black/[0.06]">
+                  <span className="text-[#71717A] text-[12.5px]">{t.contact.emailLabel}</span>
+                  <div className="flex items-center gap-2">
+                    <a
+                      href={`mailto:${siteConfig.officialDomainEmail}`}
+                      className="font-mono text-[13px] text-[#0B0D12] hover:text-[#1D4ED8] transition-colors font-medium"
+                      dir="ltr"
+                    >
+                      {siteConfig.officialDomainEmail}
+                    </a>
+                    <button
+                      type="button"
+                      onClick={handleCopyEmail}
+                      title={t.contact.copyTitle}
+                      className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border text-[11px] font-medium transition-colors cursor-pointer ${
+                        isRtl ? '' : 'font-mono'
+                      } ${
+                        copiedEmail
+                          ? 'bg-[#EFF6FF] text-[#1D4ED8] border-[#1D4ED8]/30'
+                          : 'bg-[#F5F5F2] hover:bg-[#0B0D12] text-[#3F3F46] hover:text-white border-black/[0.08]'
+                      }`}
+                    >
+                      {copiedEmail ? (
+                        <>
+                          <Check className="w-3 h-3 text-[#1D4ED8]" />
+                          <span>{chPack.copiedEmail}</span>
+                        </>
+                      ) : (
+                        <>
+                          <Copy className="w-3 h-3" />
+                          <span>{chPack.copyEmail}</span>
+                        </>
+                      )}
+                    </button>
+                  </div>
                 </div>
               )}
-              <div className="flex items-center justify-between gap-4">
+
+              <div className="flex items-center justify-between gap-4 text-[12.5px]">
                 <span className="text-[#71717A]">{t.contact.locationLabel}</span>
                 <span className="font-medium text-[#0B0D12]">{t.location}</span>
               </div>
+
               <div className="pt-3 border-t border-black/[0.06] flex items-center gap-2 text-[12px] text-[#52525B]">
                 <ShieldCheck className="w-4 h-4 text-[#1D4ED8] shrink-0" />
-                <span>HTTPS · Encrypted One-Way Dispatch</span>
+                <span>{chPack.encryptedNote}</span>
               </div>
             </div>
           </div>

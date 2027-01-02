@@ -74,7 +74,7 @@ export default function Navbar() {
           </span>
           <span className="flex items-center gap-2.5">
             <span className="font-semibold tracking-[0.04em] text-[14px] text-[#0B0D12] group-hover:text-[#1D4ED8] transition-colors whitespace-nowrap">
-              {t.brandDisplay || 'JAHE Protocol'}
+              {t.brandDisplay || 'Tesseal'}
             </span>
             <span className="hidden xl:inline text-[11.5px] font-medium tracking-wide text-[#71717A] border-s border-black/15 ps-2.5 whitespace-nowrap">
               {t.brandSub}

@@ -34,14 +34,20 @@ const buildPack = (pack, code) => {
     ...(strategy.solutionsOverride || {}),
   };
 
+  const navByHref = Object.fromEntries(pack.nav.map((item) => [item.href, item]));
+  const orderedNav = [
+    { label: focus.navLabel, href: '#stages' },
+    { label: resourcesPack[code].navLabel, href: '#resources' },
+    navByHref['#simulator'],
+    navByHref['#benchmarks'],
+    navByHref['#architecture'],
+    navByHref['#solutions'],
+    navByHref['#patents'],
+  ].filter(Boolean);
+
   return {
     ...pack,
-    nav: [
-      { label: focus.navLabel, href: '#stages' },
-      ...pack.nav.slice(1, 5),
-      { label: resourcesPack[code].navLabel, href: '#resources' },
-      ...pack.nav.slice(5),
-    ],
+    nav: orderedNav,
     hero: {
       ...pack.hero,
       eyebrow: focus.heroEyebrow,

@@ -10,20 +10,20 @@ import {
 
 export const zh = {
   ...en,
-  metaTitle: 'JAHE Protocol — 物理 AI 的可验证安全与合规基座',
-  brandDisplay: 'JAHE Protocol',
-  brandSub: '物理 AI 安全与合规底座',
+  metaTitle: 'Tesseal（契鉴）— 物理 AI 可验证视觉隐私与密码学取证底座',
+  brandDisplay: 'Tesseal（契鉴）',
+  brandSub: '物理 AI 合规取证底座',
   location: '中国',
   nav: [
     { label: '核心价值', href: '#manifesto' },
     { label: '效果对比', href: '#simulator' },
-    { label: '三道防线', href: '#architecture' },
     { label: '商业收益', href: '#benchmarks' },
-    { label: '专利资产', href: '#patents' },
+    { label: '三道防线', href: '#architecture' },
     { label: '行业方案', href: '#solutions' },
+    { label: '专利资产', href: '#patents' },
   ],
   patentsBadge: '核心专利',
-  bookDemo: '预约交流',
+  bookDemo: '15 分钟免费体检',
 
   hero: {
     eyebrow: '新一代视觉数据合规与防泄密基础设施',
@@ -50,13 +50,13 @@ export const zh = {
   },
 
   simulator: {
-    eyebrow: '02 / 效果与风险对比',
+    eyebrow: '03 / 效果与风险对比',
     title: '为什么传统脱敏防不住真实业务风险？',
-    subtitle: '切换下方三大高频业务场景并拖动中央滑块，直观对比传统做法与本体系在合规、精度与成本上的本质差距。',
+    subtitle: '切换下方三大高频业务场景并拖动中央滑块，直观对比传统做法与契鉴体系在合规、精度与成本上的本质差距。',
     patentPrefix: '专利申请中',
     dragHint: '左右拖动对比',
     legacyTag: '传统方案痛点',
-    verifiedTag: 'JAHE 确定性防护',
+    verifiedTag: '契鉴确定性防护',
     scenarios: [
       {
         id: 'compliance', code: '场景 01', name: '视频压缩转码与跨国合规验收', patents: 'P2 · P3 · P6',
@@ -108,7 +108,7 @@ export const zh = {
   },
 
   architecture: {
-    eyebrow: '03 / 全链路三道防线',
+    eyebrow: '05 / 全链路三道防线',
     headlineLine1: '从设备出门到跨国交付',
     headlineLine2: '三道防线 环环相扣',
     coreCapPrefix: '专利申请中架构（Patent Pending）',
@@ -126,7 +126,7 @@ export const zh = {
   },
 
   patents: {
-    eyebrow: '05 / 自主核心专利壁垒（7 件 CNIPA 发明专利已递交）',
+    eyebrow: '07 / 自主核心专利壁垒（7 件 CNIPA 发明专利已递交）',
     title: '7 件 CNIPA 核心发明专利护城河（专利申请中）',
     subtitle: '同日系统化布局 7 件中国发明专利（已递交国知局，Patent Pending），覆盖端侧物理旁路、压缩域 DPB、端云防反演与生成式 ZKP 全栈链路。默认展示商业价值，点击任意条目可供研发与法务团队展开审阅核心机理与实测数据。',
     filters: [
@@ -148,7 +148,7 @@ export const zh = {
   },
 
   solutions: {
-    eyebrow: '07 / 行业落地与合作模式',
+    eyebrow: '06 / 行业落地与合作模式',
     title: '您所在的行业如何快速落地？',
     subtitle: '无需推翻现有架构，提供软件 SDK、独立审计网关、芯片 IP 核及专利池授权四种灵活合作模式，助力企业快速通过合规审查并降低带宽成本。',
     patentComboPrefix: '申请中专利',
@@ -157,11 +157,11 @@ export const zh = {
   },
 
   contact: {
-    eyebrow: '08 / 标准评估与高层交流',
-    titleLine1: '预约交流',
-    titleLine2: '评估合规与降本空间',
-    subtitle: '无论您正在布局国内《人工智能法（草案）》全生命周期合规与数据资产入表、推进国产芯片/端云 94.3% 降本增效，还是准备欧美出海验收——均无需重型立项与昂贵 GPU，支持单模块 SDK / Docker 几天快速接入，留下联系方式即可开启对接。',
-    emailLabel: '官方对接邮箱',
+    eyebrow: '08 / 15 分钟免费脱敏体检与 PoC 对接',
+    titleLine1: '预约 15 分钟免费脱敏体检',
+    titleLine2: '零风险验证合规与取证效果',
+    subtitle: '无论您正在应对欧盟新《产品责任指令 (PLD)》与《机械法规》、EU AI Act，还是布局国内《人工智能法（草案）》全生命周期合规与数据入表——无需改动核心模型，支持单模块旁路 Docker 网关或码流 SDK 快速起测。',
+    emailLabel: '发起人直连邮箱',
     locationLabel: '研发坐标',
     copyTitle: '复制邮箱',
     fields: {
@@ -169,15 +169,15 @@ export const zh = {
       org: '所在公司 / 机构 *', orgPh: '车企 / 机器人 / 云厂商 / 投资机构',
       email: '工作邮箱 *', emailPh: 'name@company.com',
       type: '合作意向',
-      message: '业务场景简述（选填）', messagePh: '例如：自动驾驶路测数据出海合规、人形机器人室内隐私防护、端云大模型降本防泄密等...',
+      message: '业务场景简述（选填）', messagePh: '例如：智驾数据转码验真与 AI 换脸盲审、出海机器人 DPB 防泄密、数据入表确权等...',
     },
     inquiryTypes: [
-      '单模块轻量化接入评估（SDK / Docker 几天上线）',
-      '技术架构与合规评估交流',
-      '核心专利许可与技术授权',
-      '个性化定制与生态合作',
+      '15 分钟免费脱敏体检（本地开源自测 / 公开样本诊断）',
+      '2–4 周签 NDA 标准 PoC（旁路 Docker 网关 / 码流 SDK）',
+      '核心专利许可与国产/海外 SoC 联合研发',
+      '二期端云拆分架构与个性化定制',
     ],
-    submit: '预约交流',
+    submit: '预约 15 分钟免费脱敏体检',
     submitting: '正在发送预约回执...',
     success: {
       tag: '已收到预约',
@@ -196,8 +196,8 @@ export const zh = {
   },
 
   footer: {
-    tagline: '面向具身智能、智驾与多模态大模型的全生命周期安全合规底座，同步支撑国内《人工智能法（草案）》演进、数据入表与欧美出海。',
-    bottomRight: 'JAHE PROTOCOL · 7 件 CNIPA 发明专利申请中',
-    copyright: '© 2026 JAHE PROTOCOL. 保留所有权利。',
+    tagline: 'Tesseal（契鉴）· 面向物理 AI 与智驾视频的非侵入式隐私保护与抗转码密码学取证底座，支持签署互惠 NDA 与商业主体签约。',
+    bottomRight: 'TESSEAL（契鉴）· 7 件 CNIPA 发明专利申请中',
+    copyright: '© 2027 TESSEAL（契鉴）. 保留所有权利。',
   },
 };

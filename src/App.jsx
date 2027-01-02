@@ -3,12 +3,12 @@ import { LanguageProvider } from './context/LanguageContext';
 import Navbar from './components/Navbar';
 import HeroSection from './components/HeroSection';
 import StageSelectorSection from './components/StageSelectorSection';
-import InteractiveGateSection from './components/InteractiveGateSection';
-import ArchitectureSection from './components/ArchitectureSection';
-import BenchmarkSection from './components/BenchmarkSection';
-import PatentMatrixSection from './components/PatentMatrixSection';
 import ResourcesSection from './components/ResourcesSection';
+import InteractiveGateSection from './components/InteractiveGateSection';
+import BenchmarkSection from './components/BenchmarkSection';
+import ArchitectureSection from './components/ArchitectureSection';
 import SolutionsSection from './components/SolutionsSection';
+import PatentMatrixSection from './components/PatentMatrixSection';
 import ContactSection from './components/ContactSection';
 import Footer from './components/Footer';
 
@@ -20,12 +20,12 @@ export default function App() {
         <main>
           <HeroSection />
           <StageSelectorSection />
-          <InteractiveGateSection />
-          <ArchitectureSection />
-          <BenchmarkSection />
-          <PatentMatrixSection />
           <ResourcesSection />
+          <InteractiveGateSection />
+          <BenchmarkSection />
+          <ArchitectureSection />
           <SolutionsSection />
+          <PatentMatrixSection />
           <ContactSection />
         </main>
         <Footer />

@@ -22,7 +22,7 @@ export default function Footer() {
                 <BrandMark className="w-5 h-3.5 text-white" />
               </span>
               <span className="font-semibold tracking-[0.05em] text-white">
-                {t.brandDisplay || 'JAHE Protocol'}
+                {t.brandDisplay || 'Tesseal'}
               </span>
               <span className="hidden sm:inline text-[12px] text-[#71717A] border-s border-white/15 ps-3">
                 {t.brandSub}
@@ -50,7 +50,7 @@ export default function Footer() {
         <div className="py-12 sm:py-16 select-none flex flex-col items-center justify-center gap-5" dir="ltr">
           <BrandMark className="w-40 h-24 sm:w-56 sm:h-36 text-white/[0.9] shrink-0 drop-shadow-[0_0_40px_rgba(59,130,246,0.18)]" />
           <div className="font-mono text-[13px] sm:text-[15px] font-semibold uppercase tracking-[0.55em] text-white/[0.78] ps-[0.55em]">
-            JAHE PROTOCOL
+            TESSEAL
           </div>
         </div>
 

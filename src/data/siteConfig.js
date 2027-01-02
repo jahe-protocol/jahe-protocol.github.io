@@ -1,15 +1,17 @@
 /**
  * 全局品牌与单向提交配置
- * - 前端零暴露个人邮箱；如已开通专属域名邮箱，填入 officialDomainEmail 即可在表单旁展示。
- * - 将 vis-sov-audit 推送至公开 GitHub 仓库后，更新 githubAuditRepo 即可一键切换源码审查入口。
+ * - 品牌对外统一为 Tesseal（契鉴），官网域名 https://tesseal.com/
+ * - Jahe 仅保留作为发起人个人署名与个人商务邮箱前缀（jahe@tesseal.com）
+ * - GitHub 外部开源仓库链接保持原样不变，避免外链 404
  */
 export const siteConfig = {
-  brandCn: 'JAHE Protocol',
-  brandEn: 'JAHE Protocol',
-  brandSubtitle: '物理 AI 全生命周期安全合规底座',
+  brandCn: 'Tesseal（契鉴）',
+  brandEn: 'Tesseal',
+  brandSubtitle: '物理 AI 可验证安全与合规取证底座',
+  // TODO: 请将下方 web3formsAccessKey 替换为绑定至 jahe@tesseal.com 的正式 Web3Forms Access Key
   web3formsAccessKey: '9cbb6ffe-02e1-4b01-ad0e-faaea6698e59',
-  officialDomainEmail: '', // 绑定域名后填入专属邮箱，留空则仅显示单向表单
+  officialDomainEmail: 'jahe@tesseal.com',
   githubAuditRepo: 'https://github.com/jahe-protocol/vis-sov-audit',
   locationZh: '中国',
-  copyright: '© 2026 JAHE PROTOCOL. ALL RIGHTS RESERVED.',
+  copyright: '© 2027 TESSEAL. ALL RIGHTS RESERVED.',
 };

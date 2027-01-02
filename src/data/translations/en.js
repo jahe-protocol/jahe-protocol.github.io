@@ -1,18 +1,18 @@
 export const en = {
-  metaTitle: 'JAHE Protocol — The Verifiable Trust Layer for Physical AI',
-  brandDisplay: 'JAHE Protocol',
-  brandSub: 'Physical AI Trust Layer',
+  metaTitle: 'Tesseal (契鉴) — Verifiable Visual Privacy & Forensic Trust Layer for Physical AI',
+  brandDisplay: 'Tesseal',
+  brandSub: 'Physical AI Forensic Trust',
   location: 'Multi-Jurisdiction · EU / US / APAC',
   nav: [
     { label: 'Value', href: '#manifesto' },
     { label: 'Comparison', href: '#simulator' },
-    { label: 'Architecture', href: '#architecture' },
     { label: 'Results', href: '#benchmarks' },
-    { label: 'Patents', href: '#patents' },
+    { label: 'Architecture', href: '#architecture' },
     { label: 'Industries', href: '#solutions' },
+    { label: 'Patents', href: '#patents' },
   ],
   patentsBadge: 'IP PORTFOLIO',
-  bookDemo: 'Briefing',
+  bookDemo: '15-Min Audit',
 
   hero: {
     eyebrow: 'NEXT-GENERATION VISUAL DATA COMPLIANCE INFRASTRUCTURE',
@@ -56,14 +56,14 @@ export const en = {
   },
 
   simulator: {
-    eyebrow: '02 / Risk & Value Comparison',
+    eyebrow: '03 / Risk & Value Comparison',
     title: 'Why legacy redaction fails in real operations',
     subtitle:
       'Switch between three critical business scenarios and drag the divider to compare legacy limitations against our deterministic protection.',
     patentPrefix: 'Patent-Pending',
     dragHint: 'DRAG TO COMPARE',
     legacyTag: 'Legacy Risks',
-    verifiedTag: 'JAHE Verified',
+    verifiedTag: 'Tesseal Verified',
     scenarios: [
       {
         id: 'compliance',
@@ -149,7 +149,7 @@ export const en = {
   },
 
   architecture: {
-    eyebrow: '03 / Three Lines of Defense',
+    eyebrow: '05 / Three Lines of Defense',
     headlineLine1: 'From device capture to global delivery',
     headlineLine2: 'Three interlocking lines of defense',
     coreCapPrefix: 'Patent-Pending Architecture',
@@ -281,7 +281,7 @@ export const en = {
   },
 
   patents: {
-    eyebrow: '05 / Intellectual Property Moat',
+    eyebrow: '07 / Intellectual Property Moat',
     title: 'Core invention patent portfolio',
     subtitle:
       'Systematically engineered proprietary IP forming a full-stack compliance moat. Business value is shown by default; expand any row for technical specifications and empirical results.',
@@ -424,7 +424,7 @@ export const en = {
   },
 
   solutions: {
-    eyebrow: '07 / Deployment & Integration',
+    eyebrow: '06 / Deployment & Integration',
     title: 'How your industry deploys our stack',
     subtitle:
       'Drop-in SDKs, standalone audit gateways, codec IP cores, or patent-pool licensing—engineered to fit existing production lines.',
@@ -499,14 +499,14 @@ export const en = {
   },
 
   contact: {
-    eyebrow: '08 / Standards, Evaluation & Briefings',
-    titleLine1: 'Request a briefing',
-    titleLine2: 'on compliance & architecture',
+    eyebrow: '08 / 15-Min Free Stream Audit & PoC',
+    titleLine1: 'Book a 15-minute',
+    titleLine2: 'free stream audit',
     subtitle:
-      'Whether aligning with China’s AI Law (Draft) and data-asset capitalization, clearing EU AI Act & U.S. mobility audits, or cutting 94.3% uplink bandwidth on domestic/global SoCs—start with a lightweight SDK or Docker evaluation in days.',
+      'Whether verifying readiness for EU AI Act / New PLD (2024/2853) / Machinery Regulation (2023/1230), China’s AI Law (Draft), or U.S. BIPA—start with zero-invasion sidecar diagnostics on your own test clip without touching core VLA or perception models.',
     channelModeLabel: 'Fast Onboarding',
-    channelModeValue: 'Single-Module SDK / Docker · Ready in Days',
-    emailLabel: 'Official Briefings',
+    channelModeValue: 'Sidecar Docker / Bitstream SDK · Ready in 1 Day',
+    emailLabel: 'Direct Founder Email',
     locationLabel: 'Jurisdiction Scope',
     copyTitle: 'Copy email',
     fields: {
@@ -517,12 +517,12 @@ export const en = {
       message: 'Project Context (Optional)', messagePh: 'Briefly describe your fleet, robotics, or cloud compliance scenario...',
     },
     inquiryTypes: [
-      'Single-Module Lightweight Trial (SDK / Docker)',
-      'Technical Architecture & Compliance Briefing',
-      'Core Patent-Pending IP Licensing',
-      'Bespoke Integration & Partnership',
+      '15-Min Free Stream Audit (Zero Raw Data Upload)',
+      '2–4 Week Standard PoC Under NDA (Docker Gateway / Bitstream SDK)',
+      'Core Patent-Pending IP Licensing & SoC Co-Design',
+      'Bespoke Architecture & Phase-2 Split Inference',
     ],
-    submit: 'Request Briefing',
+    submit: 'Book 15-Min Free Audit',
     submitting: 'Sending receipt...',
     success: {
       tag: 'RECEIVED',
@@ -541,8 +541,8 @@ export const en = {
   },
 
   footer: {
-    tagline: 'Full-lifecycle safety, AI self-security, and zero-original cryptographic compliance for Physical AI—from edge codecs to cloud VLA.',
-    bottomRight: 'JAHE PROTOCOL · PATENT-PENDING FULL-LIFECYCLE TRUST & COMPLIANCE ARCHITECTURE',
-    copyright: '© 2026 JAHE PROTOCOL. ALL RIGHTS RESERVED.',
+    tagline: 'Non-invasive, transcode-resilient visual privacy and cryptographic forensic verification for Physical AI—0 ms control overhead, zero TEE lock-in.',
+    bottomRight: 'TESSEAL · PATENT-PENDING FORENSIC TRUST ARCHITECTURE',
+    copyright: '© 2027 TESSEAL. ALL RIGHTS RESERVED.',
   },
 };
